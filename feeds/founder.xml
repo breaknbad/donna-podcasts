@@ -6,9 +6,9 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:13:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:44:54 GMT</lastBuildDate>
     <image>
-      <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png</url>
+      <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210</url>
       <title>Founder Feed</title>
       <link>https://github.com/breaknbad/donna-podcasts</link>
     </image>
@@ -17,7 +17,7 @@
     <itunes:owner>
       <itunes:name>Donna</itunes:name>
     </itunes:owner>
-    <itunes:image href="https://breaknbad.github.io/donna-podcasts/covers/founder.png"/>
+    <itunes:image href="https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
