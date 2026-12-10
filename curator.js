@@ -46,28 +46,77 @@ function formatDuration(seconds) {
 }
 
 // ── YouTube via yt-dlp ────────────────────────────────────────────
+// Listing uses --flat-playlist (fast) with approximate dates, which is only
+// good enough to pre-filter. The real upload time comes from a per-video
+// metadata fetch, done only for videos we are about to add.
 
-function fetchChannelVideos(channelHandle, limit = 15) {
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+function ytSettings(config) {
+  return Object.assign(
+    { window_days: 30, min_duration_sec: 300, max_new_per_channel_per_run: 3, scan_per_channel: 20 },
+    config.youtube || {}
+  );
+}
+
+function youtubeFeedIds(config) {
+  return Object.keys(config.feeds).filter(id => Array.isArray(config.feeds[id].channels));
+}
+
+function isValidDate(s) {
+  return !!s && !isNaN(new Date(s).getTime());
+}
+
+function parseYmd(s) {
+  return /^\d{8}$/.test(s || '') ? `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}T12:00:00Z` : null;
+}
+
+function listChannelVideos(channelHandle, limit) {
   try {
     const raw = execSync(
-      `${YTDLP} --flat-playlist --print "%(id)s|||%(title)s|||%(upload_date)s|||%(description)s" --playlist-items 1-${limit} "https://www.youtube.com/@${channelHandle}/videos"`,
-      { encoding: 'utf-8', timeout: 60000, maxBuffer: 10 * 1024 * 1024, stdio: ['pipe', 'pipe', 'pipe'] }
+      `${YTDLP} --no-update --flat-playlist --extractor-args "youtubetab:approximate_date" --print "%(id)s|||%(upload_date)s|||%(duration)s|||%(url)s|||%(title)s" --playlist-items 1-${limit} "https://www.youtube.com/@${channelHandle}/videos"`,
+      { encoding: 'utf-8', timeout: 120000, maxBuffer: 10 * 1024 * 1024, stdio: ['pipe', 'pipe', 'pipe'] }
     );
     return raw.trim().split('\n').filter(Boolean).map(line => {
-      const [id, title, uploadDate, desc] = line.split('|||');
-      const published = uploadDate
-        ? `${uploadDate.slice(0,4)}-${uploadDate.slice(4,6)}-${uploadDate.slice(6,8)}T12:00:00Z`
-        : new Date().toISOString();
+      const [id, uploadDate, duration, url, title] = line.split('|||');
       return {
-        id: id.trim(),
+        id: (id || '').trim(),
+        approxPublished: parseYmd((uploadDate || '').trim()),
+        duration: parseFloat(duration) || 0,
+        isShort: /\/shorts\//.test(url || ''),
         title: (title || '').trim(),
-        published,
-        description: (desc || '').slice(0, 500).trim()
       };
     }).filter(e => e.id && e.title);
   } catch (e) {
-    console.error(`  yt-dlp failed: ${e.message.split('\n')[0]}`);
+    console.error(`  yt-dlp list failed: ${e.message.split('\n')[0]}`);
     return [];
+  }
+}
+
+// Full (non-flat) metadata for one video: exact upload timestamp, duration, description.
+function fetchVideoMeta(videoId) {
+  try {
+    const raw = execSync(
+      `${YTDLP} --no-update --skip-download --no-playlist -j 'https://www.youtube.com/watch?v=${videoId}'`,
+      { encoding: 'utf-8', timeout: 120000, maxBuffer: 50 * 1024 * 1024, stdio: ['pipe', 'pipe', 'pipe'] }
+    );
+    const j = JSON.parse(raw);
+    let published = null;
+    if (j.timestamp) published = new Date(j.timestamp * 1000).toISOString();
+    else if (j.release_timestamp) published = new Date(j.release_timestamp * 1000).toISOString();
+    else published = parseYmd(j.upload_date);
+    return {
+      id: j.id,
+      title: j.title || '',
+      published,
+      duration: Math.round(j.duration || 0),
+      description: (j.description || '').slice(0, 1000).trim(),
+      liveStatus: j.live_status || 'not_live',
+      isShort: /\/shorts\//.test(j.webpage_url || '') || (j.duration || 0) < 61 && (j.height || 0) > (j.width || 0),
+    };
+  } catch (e) {
+    console.error(`  yt-dlp metadata failed for ${videoId}: ${e.message.split('\n')[0]}`);
+    return null;
   }
 }
 
@@ -77,8 +126,8 @@ function downloadAudio(videoId, channelDir) {
   console.log(`  Downloading: ${videoId}...`);
   try {
     execSync(
-      `${YTDLP} -f 'bestaudio[ext=m4a]/bestaudio' --no-playlist -o '${outFile}' 'https://www.youtube.com/watch?v=${videoId}'`,
-      { encoding: 'utf-8', timeout: 300000, stdio: 'pipe' }
+      `${YTDLP} --no-update -f 'bestaudio[ext=m4a]/bestaudio' --no-playlist -o '${outFile}' 'https://www.youtube.com/watch?v=${videoId}'`,
+      { encoding: 'utf-8', timeout: 900000, stdio: 'pipe' }
     );
     return outFile;
   } catch (e) {
@@ -109,7 +158,7 @@ function uploadReleaseAsset(channelId, videoId, filePath) {
       execSync(`${GH} release create ${tag} --title "${channelId} Audio" --notes "Audio files" --repo breaknbad/donna-podcasts`, { stdio: 'pipe' });
     }
     const filename = path.basename(filePath);
-    execSync(`${GH} release upload ${tag} '${filePath}' --clobber --repo breaknbad/donna-podcasts`, { stdio: 'pipe', timeout: 300000 });
+    execSync(`${GH} release upload ${tag} '${filePath}' --clobber --repo breaknbad/donna-podcasts`, { stdio: 'pipe', timeout: 900000 });
     return `https://github.com/breaknbad/donna-podcasts/releases/download/${tag}/${filename}`;
   } catch (e) {
     console.error(`  Upload failed: ${e.message.split('\n')[0]}`);
@@ -121,104 +170,171 @@ function getReleaseAssetUrl(channelId, videoId) {
   return `https://github.com/breaknbad/donna-podcasts/releases/download/${channelId}-audio/${videoId}.m4a`;
 }
 
+// Older runs stored "NA--T12:00:00Z" as the date. For anything added inside the
+// window, look up the real upload time. Anything added before the window was
+// uploaded before it too, so it can never be in the feed and is left alone.
+function repairDates(episodes, s) {
+  const cutoff = Date.now() - s.window_days * DAY_MS;
+  let fixed = 0;
+  for (const ep of episodes) {
+    if (isValidDate(ep.published)) continue;
+    if (!isValidDate(ep.addedAt) || new Date(ep.addedAt).getTime() < cutoff) continue;
+    const meta = fetchVideoMeta(ep.id);
+    if (!meta || !meta.published) continue;
+    ep.published = meta.published;
+    if (!ep.description || ep.description === 'NA') ep.description = meta.description;
+    fixed++;
+  }
+  return fixed;
+}
+
 async function processYouTube(config, backfill = false) {
-  const ytConfig = config.feeds['youtube-audio'];
+  const s = ytSettings(config);
+  const cutoff = Date.now() - s.window_days * DAY_MS;
+  // Approximate dates are coarse ("1 month ago"), so pre-filter with slack.
+  const approxCutoff = cutoff - 3 * DAY_MS;
   let totalNew = 0;
 
-  for (const channel of ytConfig.channels) {
-    console.log(`\nChecking: ${channel.name} (@${channel.youtube_handle})`);
-    const channelDir = path.join(AUDIO_DIR, channel.id);
-    fs.mkdirSync(channelDir, { recursive: true });
+  for (const feedId of youtubeFeedIds(config)) {
+    console.log(`\n== Feed: ${config.feeds[feedId].title} (${feedId})`);
+    for (const channel of config.feeds[feedId].channels) {
+      console.log(`\nChecking: ${channel.name} (@${channel.youtube_handle})`);
+      const channelDir = path.join(AUDIO_DIR, channel.id);
+      fs.mkdirSync(channelDir, { recursive: true });
 
-    const metaFile = path.join(channelDir, 'episodes.json');
-    let episodes = fs.existsSync(metaFile) ? JSON.parse(fs.readFileSync(metaFile, 'utf-8')) : [];
-    const existingIds = new Set(episodes.map(e => e.id));
+      const metaFile = path.join(channelDir, 'episodes.json');
+      let episodes = fs.existsSync(metaFile) ? JSON.parse(fs.readFileSync(metaFile, 'utf-8')) : [];
+      const existingIds = new Set(episodes.map(e => e.id));
 
-    const limit = backfill ? 30 : 5;
-    const entries = fetchChannelVideos(channel.youtube_handle, limit);
-    const newEntries = entries.filter(e => !existingIds.has(e.id));
+      const fixed = repairDates(episodes, s);
+      if (fixed) console.log(`  Repaired ${fixed} missing upload dates`);
 
-    if (newEntries.length === 0) {
-      console.log('  No new videos');
-      continue;
-    }
+      const entries = listChannelVideos(channel.youtube_handle, backfill ? 40 : s.scan_per_channel);
+      const candidates = entries.filter(e =>
+        !existingIds.has(e.id) &&
+        !e.isShort &&
+        !(e.duration && e.duration < s.min_duration_sec) &&
+        !(e.approxPublished && new Date(e.approxPublished).getTime() < approxCutoff)
+      );
 
-    console.log(`  ${newEntries.length} new videos`);
-    for (const entry of newEntries) {
-      console.log(`  Processing: ${entry.title}`);
-      const audioPath = downloadAudio(entry.id, channelDir);
-      if (audioPath) {
+      let added = 0;
+      for (const entry of candidates) {
+        if (added >= s.max_new_per_channel_per_run) {
+          console.log(`  Cap of ${s.max_new_per_channel_per_run} new per run reached, rest next run`);
+          break;
+        }
+        const meta = fetchVideoMeta(entry.id);
+        if (!meta || !meta.published) continue;
+        if (meta.liveStatus !== 'not_live' && meta.liveStatus !== 'was_live') continue;
+        if (meta.isShort || meta.duration < s.min_duration_sec) continue;
+        if (new Date(meta.published).getTime() < cutoff) continue;
+
+        console.log(`  Processing: ${meta.title} (${meta.published.slice(0, 10)})`);
+        const audioPath = downloadAudio(entry.id, channelDir);
+        if (!audioPath) continue;
         const { size, duration } = getFileInfo(audioPath);
         console.log(`  Uploading to GitHub release...`);
         const releaseUrl = uploadReleaseAsset(channel.id, entry.id, audioPath);
+        if (!releaseUrl) continue;
         episodes.push({
           id: entry.id,
-          title: entry.title,
-          published: entry.published,
-          description: entry.description,
+          title: meta.title,
+          published: meta.published,
+          description: meta.description,
           downloaded: true,
           releaseUrl,
           size,
-          duration,
+          duration: duration || meta.duration,
           channel: channel.id,
           channelName: channel.name,
           addedAt: new Date().toISOString(),
         });
+        // The GitHub release is the hosted copy; drop the local file to keep disk small.
+        try { fs.unlinkSync(audioPath); } catch (e) {}
+        added++;
         totalNew++;
       }
-    }
+      if (!added) console.log('  No new videos');
 
-    fs.writeFileSync(metaFile, JSON.stringify(episodes, null, 2));
+      fs.writeFileSync(metaFile, JSON.stringify(episodes, null, 2));
+    }
   }
 
   return totalNew;
 }
 
-function generateYouTubeFeed(config) {
-  const ytConfig = config.feeds['youtube-audio'];
+function generateYouTubeFeed(config, feedId) {
+  const feedConfig = config.feeds[feedId];
+  const s = ytSettings(config);
+  const cutoff = Date.now() - s.window_days * DAY_MS;
+  const base = config.github_pages_base || 'https://breaknbad.github.io/donna-podcasts';
   let allEpisodes = [];
 
-  for (const channel of ytConfig.channels) {
+  for (const channel of feedConfig.channels) {
     const metaFile = path.join(AUDIO_DIR, channel.id, 'episodes.json');
     if (!fs.existsSync(metaFile)) continue;
     const episodes = JSON.parse(fs.readFileSync(metaFile, 'utf-8'));
     allEpisodes = allEpisodes.concat(episodes.map(e => ({
       ...e,
+      channel: e.channel || channel.id,
       channelName: e.channelName || channel.name,
-      image: channel.image
     })));
   }
 
+  allEpisodes = allEpisodes.filter(e =>
+    e.downloaded &&
+    isValidDate(e.published) &&
+    new Date(e.published).getTime() >= cutoff &&
+    !(e.duration && e.duration < s.min_duration_sec)
+  );
   allEpisodes.sort((a, b) => new Date(b.published) - new Date(a.published));
 
-  const coverImage = ytConfig.image || 'https://github.com/breaknbad/donna-podcasts/releases/download/covers/youtube-audio.png';
-
+  const coverImage = feedConfig.image || `${base}/covers/${feedId}.png`;
+  const selfUrl = `${base}/feeds/${feedId}.xml`;
   const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  const fmtDate = (s) => { const d = new Date(s); return isNaN(d) ? '' : `${months[d.getMonth()]} ${d.getDate()}`; };
-  const items = allEpisodes.filter(e => e.downloaded).map(e => {
+  const fmtDate = (d) => `${months[d.getUTCMonth()]} ${d.getUTCDate()}`;
+
+  const items = allEpisodes.map(e => {
     const audioUrl = e.releaseUrl || getReleaseAssetUrl(e.channel, e.id);
-    const dt = fmtDate(e.published);
-    const prefix = dt ? `${e.channelName} — ${dt}` : e.channelName;
+    const pub = new Date(e.published);
+    const desc = (e.description && e.description !== 'NA') ? e.description : e.title;
     return `    <item>
-      <title>${escapeXml(`${prefix} | ${e.title}`)}</title>
-      <description>${escapeXml(e.channelName + ': ' + e.description)}</description>
-      <enclosure url="${escapeXml(audioUrl)}" length="${e.size}" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-${e.id}</guid>
-      <pubDate>${new Date(e.published).toUTCString()}</pubDate>
+      <title>${escapeXml(`${e.channelName} - ${fmtDate(pub)} | ${e.title}`)}</title>
+      <description>${escapeXml(e.channelName + ': ' + desc)}</description>
+      <link>https://www.youtube.com/watch?v=${escapeXml(e.id)}</link>
+      <enclosure url="${escapeXml(audioUrl)}" length="${e.size || 0}" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-${escapeXml(e.id)}</guid>
+      <pubDate>${pub.toUTCString()}</pubDate>
       <itunes:duration>${formatDuration(e.duration || 0)}</itunes:duration>
       <itunes:author>${escapeXml(e.channelName)}</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
     </item>`;
   }).join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${escapeXml(ytConfig.title)}</title>
-    <description>${escapeXml(ytConfig.description)}</description>
+    <title>${escapeXml(feedConfig.title)}</title>
+    <description>${escapeXml(feedConfig.description)}</description>
     <link>https://github.com/breaknbad/donna-podcasts</link>
+    <atom:link href="${escapeXml(selfUrl)}" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
+    <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+    <image>
+      <url>${escapeXml(coverImage)}</url>
+      <title>${escapeXml(feedConfig.title)}</title>
+      <link>https://github.com/breaknbad/donna-podcasts</link>
+    </image>
     <itunes:author>Donna</itunes:author>
-    <itunes:image href="${coverImage}"/>
+    <itunes:summary>${escapeXml(feedConfig.description)}</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Donna</itunes:name>
+    </itunes:owner>
+    <itunes:image href="${escapeXml(coverImage)}"/>
+    <itunes:category text="${escapeXml(feedConfig.category || 'Technology')}"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
 ${items}
   </channel>
 </rss>`;
@@ -324,8 +440,10 @@ ${items}
 // ── Publish ───────────────────────────────────────────────────────
 
 function publish(config) {
-  console.log('\nGenerating AI Feed...');
-  fs.writeFileSync(path.join(FEEDS_DIR, 'youtube-audio.xml'), generateYouTubeFeed(config));
+  for (const feedId of youtubeFeedIds(config)) {
+    console.log(`\nGenerating ${config.feeds[feedId].title} (${feedId}.xml)...`);
+    fs.writeFileSync(path.join(FEEDS_DIR, `${feedId}.xml`), generateYouTubeFeed(config, feedId));
+  }
 
   console.log('Generating Curated feed...');
   fs.writeFileSync(path.join(FEEDS_DIR, 'curated.xml'), generateCuratedFeed(config));

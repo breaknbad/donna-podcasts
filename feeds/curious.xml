@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Curious Feed</title>
+    <description>Science, engineering, and how the world works, as audio. Veritasium, Wendover Productions, Johnny Harris, Real Engineering, Kurzgesagt. Last 30 days.</description>
+    <link>https://github.com/breaknbad/donna-podcasts</link>
+    <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/curious.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 19:11:13 GMT</lastBuildDate>
+    <image>
+      <url>https://breaknbad.github.io/donna-podcasts/covers/curious.png</url>
+      <title>Curious Feed</title>
+      <link>https://github.com/breaknbad/donna-podcasts</link>
+    </image>
+    <itunes:author>Donna</itunes:author>
+    <itunes:summary>Science, engineering, and how the world works, as audio. Veritasium, Wendover Productions, Johnny Harris, Real Engineering, Kurzgesagt. Last 30 days.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Donna</itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://breaknbad.github.io/donna-podcasts/covers/curious.png"/>
+    <itunes:category text="Science"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Veritasium - Dec 7 | Stealth is so much weirder than I thought...</title>
+      <description>Veritasium: Can you hide 20 tonnes of flying metal from radar? Sponsored by Incogni - use code veritasium at https://incogni.com/veritasium to get an exclusive 60% off your annual subscription.
+
+Last year, we launched Elements of Truth on Kickstarter. We’re now in the final stages of production, and Kickstarter rewards are shipping soon. If you missed the campaign, you can order your copy now in the US, and pre-order everywhere else - https://ve42.co/NHER
+If you backed us on Kickstarter, don’t worry, your game will ship before any pre-orders are fulfilled.
+
+If you’re looking for a molecular modelling kit, try Snatoms, a kit I invented where the atoms snap together magnetically - https://ve42.co/SnatomsV 
+
+Sign up for the Veritasium newsletter for weekly science updates - https://ve42.co/Newsletter
+
+Join our Patreon for a chance to get a NASA sticker that went to the edge of space during the eclipse and for early access to work-in-progress videos https://ve42.co/VePatreon
+
+▀▀▀
+Chapters: 
+0:00 How d</description>
+      <link>https://www.youtube.com/watch?v=A_5xGnBny0k</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/veritasium-audio/A_5xGnBny0k.m4a" length="36342533" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-A_5xGnBny0k</guid>
+      <pubDate>Mon, 07 Dec 2026 16:43:48 GMT</pubDate>
+      <itunes:duration>00:37:27</itunes:duration>
+      <itunes:author>Veritasium</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Real Engineering - Dec 5 | A New Way to Achieve Nuclear Fusion: Pacific Fusion</title>
+      <description>Real Engineering: Visit https://hensonshaving.com/realengineering or use code realengineering at checkout to receive 100 free blades with the purchase of a razor
+
+Buy a FormLabs Printer: https://tidd.ly/4y0yqWd
+
+Get your Real Engineering shirts at: https://standard.tv/collections/real-engineering
+
+Credits:
+Producer/Writer/Narrator: Brian McManus
+Head of Production: Mike Ridolfi 
+Editor: Dylan Hennessy 
+Writer/Research: Josi Gold
+Animator: Eli Prenten
+Animator: Stijn Orlans
+Sound and Production Coordinator: Graham Haerther
+
+
+Head of Moral: Shia LeWoof
+Select imagery/video supplied by Getty Images
+
+Thank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John &amp; Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung</description>
+      <link>https://www.youtube.com/watch?v=_wpj-7r_Exs</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/real-engineering-audio/_wpj-7r_Exs.m4a" length="23233322" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-_wpj-7r_Exs</guid>
+      <pubDate>Sat, 05 Dec 2026 16:00:06 GMT</pubDate>
+      <itunes:duration>00:23:57</itunes:duration>
+      <itunes:author>Real Engineering</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Johnny Harris - Dec 5 | The REAL reason the ocean is rising</title>
+      <description>Johnny Harris: A visit to Palau, one of the many Pacific island nations that the rising ocean is beginning to swallow, to see how exactly the ocean has changed, and how that’s changed the lives of those who depend on it.
+
+The Human Element is Johnny Harris’ new show. It examines the biggest forces shaping our lives through the lens of the people most affected.
+
+Watch behind-the-scenes extras to learn how this doc came together. Head to: https://newpress.com/humanelement
+
+Check out all my sources for this video here: https://docs.google.com/document/d/1_ZpCcO1PRHJoEli7dhMQODbnjoxIOHrrp_LUH0DhM4s/edit?usp=sharing
+
+Special thanks to:
+- Robert Krulwich
+- Mark Rober
+- Cleo Abram
+- Z Reitano
+- Jesse Alpert for the camping gear
+- Palau International Coral Reef Center
+- Drew Binsky
+- Sam from Sam’s Tours
+- Remengesau family for the incredible meal
+- Dr. James Porter for the explanation
+- Alex Ferrier from Coral Reef Research Foundation
+- President Surangel Whipps Jr.
+- Lauren Piot
+- Mengiau Sasao
+- Lovelyn I</description>
+      <link>https://www.youtube.com/watch?v=i92uBelzEZc</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/johnny-harris-audio/i92uBelzEZc.m4a" length="39403366" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-i92uBelzEZc</guid>
+      <pubDate>Sat, 05 Dec 2026 13:00:05 GMT</pubDate>
+      <itunes:duration>00:40:36</itunes:duration>
+      <itunes:author>Johnny Harris</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Wendover Productions - Dec 1 | The Decay of the National Park Service</title>
+      <description>Wendover Productions: Get Nebula using my link for 50% off an annual subscription: https://go.nebula.tv/wendover
+
+Instagram: http://Instagram.com/sam.from.wendover
+Twitter: http://www.Twitter.com/WendoverPro
+Sponsorship Enquiries: wendover@standard.tv
+Other emails: sam@wendover.productions
+Reddit: http://Reddit.com/r/WendoverProductions
+
+Writing by Sam Denby
+Editing by Alexander Williard
+Animation by Sara Stoltman and Kate Rusher
+Design by Jasmine Wei
+Sound by Manni Simon and Dony Bullen
+Thumbnail by Simon Buckmaster</description>
+      <link>https://www.youtube.com/watch?v=uyCqyj-MDNg</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/wendover-audio/uyCqyj-MDNg.m4a" length="23902126" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-uyCqyj-MDNg</guid>
+      <pubDate>Tue, 01 Dec 2026 17:43:19 GMT</pubDate>
+      <itunes:duration>00:24:38</itunes:duration>
+      <itunes:author>Wendover Productions</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Kurzgesagt - Dec 1 | Something Is Very Wrong Inside Neptune</title>
+      <description>Kurzgesagt: Avoid your blindspots and get every side of every story at https://ground.news/nutshell. Subscribe for 40% off unlimited access.
+
+The LIMITED EDITION Celestial Triplets Pin Set just dropped on the kurzgesagt shop: https://shop.kgs.link/Triplets ✨ Three glittering pins for the three new stars of 12,026. Keep them all, or share them with the stars in your life. Once they’re gone, they’re gone for good!
+
+Sources &amp; further reading:
+https://sites.google.com/view/sources-neptune/
+
+Despite its soft, blue look, Neptune is one of the scariest and most mysterious planets that we know of, and it may be much weirder than we thought. From oceans of fire and epic cloud canyons stretching for hundreds of kilometers, to its black ice core with a weird magnetic field that makes no sense at all, this planet might be hiding some of the greatest mysteries in our solar system!
+
+What makes Neptune so weird? What&apos;s hiding inside it, and could we even survive the trip to this planet to find out?
+
+
+HOW CAN YOU</description>
+      <link>https://www.youtube.com/watch?v=or7HNFrK3Lg</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/kurzgesagt-audio/or7HNFrK3Lg.m4a" length="13583532" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-or7HNFrK3Lg</guid>
+      <pubDate>Tue, 01 Dec 2026 15:11:25 GMT</pubDate>
+      <itunes:duration>00:14:00</itunes:duration>
+      <itunes:author>Kurzgesagt</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Veritasium - Nov 25 | Are Rogue Waves Real?</title>
+      <description>Veritasium: Do monster waves really exist? Sponsored by KiwiCo - Use code VERITASIUM at https://kiwico.com/veritasium for 50% off your first monthly crate.
+
+Last year, we launched Elements of Truth on Kickstarter. We’re now in the final stages of production, and Kickstarter rewards are shipping soon. If you missed the campaign, you can now pre-order the retail edition through our new website here - https://ve42.co/YTDEcl  
+If you backed us on Kickstarter, don’t worry, your game will ship before any pre-orders are fulfilled.
+
+If you’re looking for a molecular modelling kit, try Snatoms, a kit I invented where the atoms snap together magnetically - https://ve42.co/SnatomsV 
+
+Sign up for the Veritasium newsletter for weekly science updates - https://ve42.co/Newsletter
+
+Join our Patreon for early access to work-in-progress videos and behind-the-scenes extras https://ve42.co/VePatreon 
+
+▀▀▀
+00:00 The Draupner Rogue Wave
+00:52 MaxWave Satellite Survey
+01:53 How Tsunamis Form
+03:12 How Wind Builds Waves</description>
+      <link>https://www.youtube.com/watch?v=WbM7GP7QoEM</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/veritasium-audio/WbM7GP7QoEM.m4a" length="27227785" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-WbM7GP7QoEM</guid>
+      <pubDate>Wed, 25 Nov 2026 14:00:52 GMT</pubDate>
+      <itunes:duration>00:28:04</itunes:duration>
+      <itunes:author>Veritasium</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Wendover Productions - Nov 21 | The Airport Lounge Race</title>
+      <description>Wendover Productions: Thank you to Displate for sponsoring this video. Use code WENDOVER to get up to 42% off during Black Friday: https://displate.com/l/wendover
+Promotions do not apply to Limited Editions and Shards.
+
+Instagram: http://Instagram.com/sam.from.wendover
+Twitter: http://www.Twitter.com/WendoverPro
+Sponsorship Enquiries: wendover@standard.tv
+Other emails: sam@wendover.productions
+Reddit: http://Reddit.com/r/WendoverProductions
+
+Writing by Sam Denby, Tristan Purdy, and Christine Benedetti
+Editing by Alexander Williard
+Animation by Sara Stoltman and Kate Rusher
+Design by Jasmine Wei
+Sound by Manni Simon and Dony Bullen
+Thumbnail by Simon Buckmaster</description>
+      <link>https://www.youtube.com/watch?v=HDfFSvCD8j0</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/wendover-audio/HDfFSvCD8j0.m4a" length="18483739" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-HDfFSvCD8j0</guid>
+      <pubDate>Sat, 21 Nov 2026 18:25:31 GMT</pubDate>
+      <itunes:duration>00:19:03</itunes:duration>
+      <itunes:author>Wendover Productions</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Veritasium - Nov 18 | Randomness is a lie. Let me explain</title>
+      <description>Veritasium: Is anything random? Sponsored by Hostinger. Go to https://hostinger.com/veritasium and use code VERITASIUM for an additional 10% off.
+
+For more on Bell tests, watch our video - https://www.youtube.com/watch?v=NIk_0AW5hFU
+
+You can also check out Matthew Bolan’s video on the maths behind his Minecraft exploit here -  https://www.youtube.com/watch?v=5Icj5TNmBUI
+
+To see the random numbers produced by the quantum experiment in this video, go to https://ve42.co/CURBy
+
+Last year, we launched Elements of Truth on Kickstarter. We’re now in the final stages of production, and Kickstarter rewards are shipping soon. If you missed the campaign, you can now pre-order the retail edition through our new website here - https://ve42.co/YTDEcl  
+If you backed us on Kickstarter, don’t worry, your game will ship before any pre-orders are fulfilled.
+
+If you want to try a digital version of the game you can play it here on YouTube - https://ve42.co/YouTubePlayables
+
+If you’re looking for a molecular modellin</description>
+      <link>https://www.youtube.com/watch?v=uXuQF_PPg5U</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/veritasium-audio/uXuQF_PPg5U.m4a" length="37642537" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-uXuQF_PPg5U</guid>
+      <pubDate>Wed, 18 Nov 2026 20:29:44 GMT</pubDate>
+      <itunes:duration>00:38:48</itunes:duration>
+      <itunes:author>Veritasium</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Founder Feed</title>
+    <description>Business YouTube as audio: scaling a profitable company, selling to businesses, fundraising, and how hardware gets built and shipped. Alex Hormozi, Codie Sanchez, Y Combinator, Strange Parts. Last 30 days.</description>
+    <link>https://github.com/breaknbad/donna-podcasts</link>
+    <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 19:11:13 GMT</lastBuildDate>
+    <image>
+      <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png</url>
+      <title>Founder Feed</title>
+      <link>https://github.com/breaknbad/donna-podcasts</link>
+    </image>
+    <itunes:author>Donna</itunes:author>
+    <itunes:summary>Business YouTube as audio: scaling a profitable company, selling to businesses, fundraising, and how hardware gets built and shipped. Alex Hormozi, Codie Sanchez, Y Combinator, Strange Parts. Last 30 days.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Donna</itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://breaknbad.github.io/donna-podcasts/covers/founder.png"/>
+    <itunes:category text="Business"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Y Combinator - Dec 8 | How Ollama Stays Lean While Serving 10 Million Developers</title>
+      <description>Y Combinator: Ollama (W21) makes it easy to run open-source AI models locally and in the cloud. 
+
+At Startup School Taipei, co-founder Michael Chiang sat down with YC Managing Partner Diana Hu to share how a Kubernetes infrastructure startup became Ollama. They discuss Michael&apos;s path from hardware engineering to building software, how AI helps keep the team lean, and the opportunity to connect Taiwan&apos;s hardware ecosystem with Silicon Valley&apos;s AI community. 
+
+https://ollama.com
+
+Chapters:
+00:00 — The Pivot That Became Ollama
+03:07 — Betting on Open Source AI
+06:07 — 10 Million Developers, 16 People
+09:50 — From Hardware Engineer to Founder
+13:38 — Why Silicon Valley Matters
+17:16 — Taiwan’s Hardware Advantage
+20:24 — The Opportunity in Local AI
+
+Apply to Y Combinator: https://www.ycombinator.com/apply
+Work at a startup: https://www.ycombinator.com/jobs</description>
+      <link>https://www.youtube.com/watch?v=kVrbqGu1NQM</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/kVrbqGu1NQM.m4a" length="23139098" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-kVrbqGu1NQM</guid>
+      <pubDate>Tue, 08 Dec 2026 23:00:12 GMT</pubDate>
+      <itunes:duration>00:23:51</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Strange Parts - Dec 8 | Metal 3D Printing Just Got 30x Cheaper</title>
+      <description>Strange Parts: Thanks to SnowX for sponsoring this video.  To learn more and get one of your own, go to: https://snowpod-real-metal-3d-printing-on-your.kckb.me/scotty60651
+Desktop metal 3d printing that&apos;s actually affordable is finally here! I&apos;ve always been fascinated by metal 3d printing, but it&apos;s never felt like something I could do myself.  Printers were $200k, and needed a dedicated room with all sorts of specialized powder handling and post processing equipment.  That is, until now.  This SnowX SnowPod desktop metal 3d printer is nothing short of incredible, and actually gives BETTER results than the $200k printers I&apos;ve seen.  I got a chance to visit the SnowX R&amp;D lab, and see their machine in action, both inside and out, as well as meet a number of members of their team.
+
+This video was shot at the end of September 2026, and SnowX wanted to make sure you know that they continue to make improvements, including based on feedback I gave during this video.
+
+If your company builds something genuine</description>
+      <link>https://www.youtube.com/watch?v=W0xK2jxiIx4</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/strange-parts-audio/W0xK2jxiIx4.m4a" length="32558593" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-W0xK2jxiIx4</guid>
+      <pubDate>Tue, 08 Dec 2026 17:01:23 GMT</pubDate>
+      <itunes:duration>00:33:33</itunes:duration>
+      <itunes:author>Strange Parts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Y Combinator - Dec 7 | Robotics Hype vs. Reality | YC Paper Club</title>
+      <description>Y Combinator: This week’s Paper Club is all about robotics. A decade ago, a dozen robotics companies raised hundreds of millions of dollars and nearly all of them shut down. We’re now in another wave, so for our first Paper Club in Cambridge we brought together four speakers from academia and industry to sort out what’s different this time. We cover using online exploration to build robot agents, a year’s worth of lessons from trying to control robots with LLMs, training frontier models for dexterous manipulation while deploying robots in the field, and what you learn about sim-to-real by making a humanoid play soccer.
+
+To attend the next Paper Club in SF apply here: 
+https://events.ycombinator.com/yc-paper-club-sf-jan-2027
+
+Chapters:
+00:00 - The state of robotics today
+02:19 - Yilun Du: building intelligent robot agents
+14:42 - Q&amp;A
+18:37 - Hanming Ye and Vincent Song: what worked and what didn&apos;t with LLMs
+25:57 - What&apos;s next for agentic robotics
+32:10 - Q&amp;A
+34:06 - Josh Gruenstein: frontier models</description>
+      <link>https://www.youtube.com/watch?v=JPt21ArQ8Ec</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/JPt21ArQ8Ec.m4a" length="61963546" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-JPt21ArQ8Ec</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:29 GMT</pubDate>
+      <itunes:duration>01:03:51</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Alex Hormozi - Dec 6 | 15 Brutal Business Lessons I Learned in 2026</title>
+      <description>Alex Hormozi: Download your free scaling roadmap here: https://link.acquisition.com/roadmap-leadership
+
+0:00 - Introduction
+0:11 - Lesson 1
+2:12 - Lesson 2
+4:45 - Lesson 3
+6:00 - Lesson 4
+7:34 - Lesson 5
+12:28 - Lesson 6
+15:52 - Lesson 7
+17:59 - Lesson 8
+22:00 - Lesson 9
+23:57 - Lesson 10
+27:08 - Lesson 11
+27:35 - Lesson 12
+31:29 - Lesson 13
+35:23 - Lesson 14
+38:00 - Lesson 15
+
+If you’re new to my channel, my name is Alex Hormozi. I’m the founder and managing partner of Acquisition.com. It’s a family office, which is just a formal way of saying we invest our own money into companies. Our 10 portfolio companies bring in over $250,000,000+ per year. Our ownership stake varies between 20% and 100% of them. Given this is a YT channel, and anyone can claim anything, I’ll give you some stuff you can google to verify below.
+
+How I got here…
+
+21: Graduated Vanderbilt in 3 years Magna Cum Laude, and took a fancy consulting job.
+23 yrs old: Left my fancy consulting job to start a business (a gym).
+24 yrs old:</description>
+      <link>https://www.youtube.com/watch?v=Lrew77330hc</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/alex-hormozi-audio/Lrew77330hc.m4a" length="43892959" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-Lrew77330hc</guid>
+      <pubDate>Sun, 06 Dec 2026 20:00:23 GMT</pubDate>
+      <itunes:duration>00:45:14</itunes:duration>
+      <itunes:author>Alex Hormozi</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Codie Sanchez - Dec 6 | Everything I Learned from Being Around the Top 0.01%</title>
+      <description>Codie Sanchez: Own your life, your money, and more assets with our free 2027 planner - https://contrarianthinking.biz/planner
+
+And, if you&apos;re ready to learn how to BUY a business the SMART way. I’ll walk you through your OWNERSHIP Roadmap. Join Live for free on December 8th →  https://contrarianthinking.biz/billys
+
+I spent 100 hours with some of the top income earners in the world to figure out what separates them from the rest. Most people think it&apos;s luck, but I found out the truth behind the patterns that make them who they are. In this video, I am going to give you the lessons I learned from them and how you can apply those to your life. 
+
+00:00 Intro
+00:46 Daymond John
+02:26 Bryan Johnson
+03:40 Tony Robbins
+05:34 Bill Perkins
+07:25 Jenny Just
+08:56 Bill Gurley
+10:27 Sean Rad
+12:29 Joe Lonsdale
+14:15 Ryan Serhant
+15:30 Allison Ellsworth
+16:50 Dave Ramsey
+18:34 Kendra Scott
+19:27 Joe Liemandt
+20:40 Kelly Loeffler
+21:41 Ankur Jain
+22:53 Outro
+
+-----------------------------------------------------
+Hi</description>
+      <link>https://www.youtube.com/watch?v=_k3mY2g0cEs</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/codie-sanchez-audio/_k3mY2g0cEs.m4a" length="22638637" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-_k3mY2g0cEs</guid>
+      <pubDate>Sun, 06 Dec 2026 16:15:03 GMT</pubDate>
+      <itunes:duration>00:23:20</itunes:duration>
+      <itunes:author>Codie Sanchez</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Y Combinator - Dec 4 | Inside The Startup Connecting Bluetooth To Space</title>
+      <description>Y Combinator: Bluetooth was built to connect devices across a room. But Hubble Network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a tenth of the hardware cost.
+
+In this episode of Built to a Billion, co-founders Alex Haro and Ben Wild tell the story of how they turned an idea many experts thought was impossible into a $1.6 billion company. They share how they proved the technology with drones and weather balloons, launched their first satellites, and made the first-ever connection between an off-the-shelf Bluetooth chip and a satellite in orbit.
+
+Now Hubble is building a network that could connect billions of devices, from shipping containers and fuel tanks to tiny wildlife trackers. At that scale, we could get real-time data from almost anything, anywhere on Earth.
+
+https://hubble.com
+
+Chapters:
+00:00 — What If Bluetooth Could Reach Orbit?
+03:28 — From Life360 and Amazon to Hubble
+05:13 — T</description>
+      <link>https://www.youtube.com/watch?v=O2NZbIlHUB4</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/O2NZbIlHUB4.m4a" length="21674829" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-O2NZbIlHUB4</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:29 GMT</pubDate>
+      <itunes:duration>00:22:20</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Alex Hormozi - Nov 29 | Give Me 21 Minutes and I&apos;ll Make You Disgustingly Good at Making Money</title>
+      <description>Alex Hormozi: Download your free $100M scaling roadmap here: https://link.acquisition.com/roadmap-three-fixes
+
+-----------------------
+ Timestamps
+-----------------------
+
+0:00 - How To Grow Any Business
+0:22 - Step 1
+5:30 - Step 2
+12:16 - Step 3
+17:22 - Step 4
+
+-----------------------
+  Description
+-----------------------
+
+If you’re new to my channel, my name is Alex Hormozi. I’m the founder and managing partner of Acquisition.com. It’s a family office, which is just a formal way of saying we invest our own money into companies. Our 10 portfolio companies bring in over $250,000,000+ per year. Our ownership stake varies between 20% and 100% of them. Given this is a YT channel, and anyone can claim anything, I’ll give you some stuff you can google to verify below.
+
+How I got here…
+
+21: Graduated Vanderbilt in 3 years Magna Cum Laude, and took a fancy consulting job.
+23 yrs old: Left my fancy consulting job to start a business (a gym).
+24 yrs old: Opened 5 gym locations.
+26 yrs old: Closed down 6th gy</description>
+      <link>https://www.youtube.com/watch?v=oUmxbNB6BH0</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/alex-hormozi-audio/oUmxbNB6BH0.m4a" length="20138564" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-oUmxbNB6BH0</guid>
+      <pubDate>Sun, 29 Nov 2026 15:36:48 GMT</pubDate>
+      <itunes:duration>00:20:45</itunes:duration>
+      <itunes:author>Alex Hormozi</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Codie Sanchez - Nov 28 | How To Achieve More In 1 Week Than Most People Do In 12 Months</title>
+      <description>Codie Sanchez: Stop waiting to take the first step in making your business official - https://bizee.com/codie?utm_source=codie-sanchez&amp;utm_medium=creator&amp;utm_campaign=yt-how-to-achieve-more-in-1-week-productivity-2026-11
+
+Warren Buffett&apos;s Top Five Focus Finder Tool - https://contrarianthinking.biz/productivity
+
+Most productivity advice is garbage: Do this, do that, cold plunge, sauna, journal, meditate for 5 hours and then go to work. As a 9-figure CEO, I can confidently tell you that the people winning aren&apos;t doing any of that. In this video, I am going to break down the strategies of the top 1% to get more done in a week than most people do in a year. This video is going to make you ridiculously productive in 2027.
+
+0:00 Intro
+0:39 Start With Pressure
+2:13 Quit More
+4:21 The One Thing
+7:14 1 To Many Principle
+9:16 Mission Over Motivation
+11:26 Design For 80%
+12:50 Sprint
+14:00 Final Advice
+
+-----------------------------------------------------
+Hi... I&apos;m Codie.
+
+If we haven&apos;t met, I build and buy bu</description>
+      <link>https://www.youtube.com/watch?v=APWnk3M9glw</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/codie-sanchez-audio/APWnk3M9glw.m4a" length="13923405" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-APWnk3M9glw</guid>
+      <pubDate>Sat, 28 Nov 2026 16:23:34 GMT</pubDate>
+      <itunes:duration>00:14:21</itunes:duration>
+      <itunes:author>Codie Sanchez</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Alex Hormozi - Nov 22 | It&apos;s Unsexy, But It Will Make You Rich</title>
+      <description>Alex Hormozi: Download your free scaling roadmap here: https://link.acquisition.com/roadmap-speed
+
+If you’re new to my channel, my name is Alex Hormozi. I’m the founder and managing partner of Acquisition.com. It’s a family office, which is just a formal way of saying we invest our own money into companies. Our 10 portfolio companies bring in over $250,000,000+ per year. Our ownership stake varies between 20% and 100% of them. Given this is a YT channel, and anyone can claim anything, I’ll give you some stuff you can google to verify below.
+
+How I got here…
+
+21: Graduated Vanderbilt in 3 years Magna Cum Laude, and took a fancy consulting job.
+23 yrs old: Left my fancy consulting job to start a business (a gym).
+24 yrs old: Opened 5 gym locations.
+26 yrs old: Closed down 6th gym. Lost everything. 
+26 yrs old: Got back to launching gyms (launched 33). Then, lost everything for a 2nd time. 
+26 yrs old: In desperation, started licensing model as a hail mary. It worked. 
+27 yrs old: &quot;Gym Launch&quot; does $3M</description>
+      <link>https://www.youtube.com/watch?v=rRI0iH-cpjg</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/alex-hormozi-audio/rRI0iH-cpjg.m4a" length="15308651" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-rRI0iH-cpjg</guid>
+      <pubDate>Sun, 22 Nov 2026 14:00:33 GMT</pubDate>
+      <itunes:duration>00:15:47</itunes:duration>
+      <itunes:author>Alex Hormozi</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Codie Sanchez - Nov 18 | How To Change Your Entire Life In 24 Hours</title>
+      <description>Codie Sanchez: Take the first step in starting your business - https://bizee.com/codie?utm_source=codie-sanchez&amp;utm_medium=creator&amp;utm_campaign=yt-how-to-fix-your-life-in-one-day-2026-11
+
+Download The Stair Summit System - https://contrarianthinking.biz/summit
+
+Money loves speed, the faster you are to change to more you will make. So today, I am going to tell you how to change your life in one day. I will give you three systems that will teach you what to prioritize, how to plan, and how to execute. 
+
+0:00 Intro
+0:42 The Romantic Lie
+4:21 The Plan
+10:33 How To Execute
+
+#codiesanchez #selfimprovement #business 
+-----------------------------------------------------
+Hi... I&apos;m Codie.
+
+If we haven&apos;t met, I build and buy businesses and help you make money. I used to work on Wall Street and in Private Equity for too many years. Then I realized I&apos;d rather YOU AND I own our businesses locally instead. So I built up Main Street Holding Company, Contrarian Thinking Capital &amp; Co. Now, we own and grow dozens of b</description>
+      <link>https://www.youtube.com/watch?v=16PCOFyqAdg</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/codie-sanchez-audio/16PCOFyqAdg.m4a" length="13295516" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-16PCOFyqAdg</guid>
+      <pubDate>Wed, 18 Nov 2026 17:00:30 GMT</pubDate>
+      <itunes:duration>00:13:42</itunes:duration>
+      <itunes:author>Codie Sanchez</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Strange Parts - Nov 14 | How the Chevy Bolt is Made</title>
+      <description>Strange Parts: Thank you to  @GeneralMotors  for sponsoring this video, and showing us all the things they do to innovate while keeping their workers safe.
+How do you do go from a bare sheet metal car body to a finished electric vehicle you can drive off the line? General Motors let me into their Fairfax Assembly Plant in Kansas City, Kansas, where they build the Chevy Bolt. We got to see the entire process, starting from blank sheet metal to a finished car. In this second part, we&apos;ll take the finished body through paint and final assembly, before taking on a test drive!
+
+If you missed part 1, you can watch it here: https://youtu.be/HpTq9XRGzh8
+
+If your company builds something genuinely interesting - whether it&apos;s a factory, a lab, a workshop, or a manufacturing process you&apos;d love to share with the world - we&apos;d love to hear from you.  Go to http://strangeparts.com/story
+
+Get exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/s</description>
+      <link>https://www.youtube.com/watch?v=Y10q9EQp2NU</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/strange-parts-audio/Y10q9EQp2NU.m4a" length="44945077" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-Y10q9EQp2NU</guid>
+      <pubDate>Sat, 14 Nov 2026 19:14:57 GMT</pubDate>
+      <itunes:duration>00:46:19</itunes:duration>
+      <itunes:author>Strange Parts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>

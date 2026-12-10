@@ -2,7 +2,7 @@
   "feeds": {
     "youtube-audio": {
       "title": "AI Feed",
-      "description": "AI creators converted to podcast audio \u2014 Liam Ottley, Nate Herk, David Ondrej, Alex Finn, and more",
+      "description": "Practical building with AI agents, Claude, and AI coding. Liam Ottley, Nate Herk, David Ondrej, Cole Medin, IndyDevDan. Last 30 days.",
       "channels": [
         {
           "id": "liam-ottley",
@@ -29,23 +29,112 @@
           "youtube_handle": "DavidOndrej"
         },
         {
-          "id": "matt-wolfe",
-          "name": "Matt Wolfe",
-          "youtube_channel_id": "UChpleBmo18P08aKCIgti38g",
+          "id": "cole-medin",
+          "name": "Cole Medin",
+          "youtube_channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
           "image": "",
           "download_audio": true,
-          "youtube_handle": "MattWolfe"
+          "youtube_handle": "ColeMedin"
         },
         {
-          "id": "alex-finn",
-          "name": "Alex Finn",
-          "youtube_channel_id": "UCfQNB91qRP_5ILeu_S_bSkg",
+          "id": "indydevdan",
+          "name": "IndyDevDan",
+          "youtube_channel_id": "UC_x36zCEGilGpB1m-V4gmjg",
           "image": "",
           "download_audio": true,
-          "youtube_handle": "AlexFinnOfficial"
+          "youtube_handle": "indydevdan"
         }
       ],
-      "image": "https://breaknbad.github.io/donna-podcasts/youtube-audio-v2.png"
+      "image": "https://breaknbad.github.io/donna-podcasts/youtube-audio-v2.png",
+      "category": "Technology"
+    },
+    "founder": {
+      "title": "Founder Feed",
+      "description": "Business YouTube as audio: scaling a profitable company, selling to businesses, fundraising, and how hardware gets built and shipped. Alex Hormozi, Codie Sanchez, Y Combinator, Strange Parts. Last 30 days.",
+      "channels": [
+        {
+          "id": "alex-hormozi",
+          "name": "Alex Hormozi",
+          "youtube_channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "AlexHormozi"
+        },
+        {
+          "id": "codie-sanchez",
+          "name": "Codie Sanchez",
+          "youtube_channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "CodieSanchezCT"
+        },
+        {
+          "id": "y-combinator",
+          "name": "Y Combinator",
+          "youtube_channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "ycombinator"
+        },
+        {
+          "id": "strange-parts",
+          "name": "Strange Parts",
+          "youtube_channel_id": "UCO8DQrSp5yEP937qNqTooOw",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "StrangeParts"
+        }
+      ],
+      "image": "https://breaknbad.github.io/donna-podcasts/covers/founder.png",
+      "category": "Business"
+    },
+    "curious": {
+      "title": "Curious Feed",
+      "description": "Science, engineering, and how the world works, as audio. Veritasium, Wendover Productions, Johnny Harris, Real Engineering, Kurzgesagt. Last 30 days.",
+      "channels": [
+        {
+          "id": "veritasium",
+          "name": "Veritasium",
+          "youtube_channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "veritasium"
+        },
+        {
+          "id": "wendover",
+          "name": "Wendover Productions",
+          "youtube_channel_id": "UC9RM-iSvTu1uPJb8X5yp3EQ",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "Wendoverproductions"
+        },
+        {
+          "id": "johnny-harris",
+          "name": "Johnny Harris",
+          "youtube_channel_id": "UCmGSJVG3mCRXVOP4yZrU1Dw",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "johnnyharris"
+        },
+        {
+          "id": "real-engineering",
+          "name": "Real Engineering",
+          "youtube_channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "RealEngineering"
+        },
+        {
+          "id": "kurzgesagt",
+          "name": "Kurzgesagt",
+          "youtube_channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+          "image": "",
+          "download_audio": true,
+          "youtube_handle": "kurzgesagt"
+        }
+      ],
+      "image": "https://breaknbad.github.io/donna-podcasts/covers/curious.png",
+      "category": "Science"
     },
     "curated": {
       "title": "Donna's Picks",
@@ -177,5 +266,11 @@
     "operations",
     "leadership"
   ],
-  "github_pages_base": "https://breaknbad.github.io/donna-podcasts"
+  "github_pages_base": "https://breaknbad.github.io/donna-podcasts",
+  "youtube": {
+    "window_days": 30,
+    "min_duration_sec": 300,
+    "max_new_per_channel_per_run": 3,
+    "scan_per_channel": 20
+  }
 }
