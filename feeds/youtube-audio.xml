@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:13:59 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/youtube-audio-v2.png</url>
       <title>AI Feed</title>
@@ -331,6 +331,33 @@ Eight tech giants including Anthropic, Google, Apple, and OpenAI just backed the
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Cole Medin - Dec 3 | Your AI Prompts Should Feel a Little Delusional (Apparently)</title>
+      <description>Cole Medin: Get started with Eney: https://bit.ly/Eney_ColeMedin2
+Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+&quot;Your prompts should feel a little delusional.&quot; That&apos;s what a lot of people are saying about coding agents right now, and it&apos;s half right, which is kind of crazy on its own!
+
+Asking an agent to make something 100x faster or delete half your codebase would have been a joke not long ago. But a huge goal with nothing checking the work just gets you slop faster, so in this video I cover where delusional prompts actually work, where they don&apos;t, and the tools that let you be way more ambitious with your coding agent!
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- The full AI Software Factory bootcamp recording is in Dynamous:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- The /be-delusional skill (free and open source):
+https://github.com/DannyMac180/sk</description>
+      <link>https://www.youtube.com/watch?v=KNaiEGPfzhc</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/KNaiEGPfzhc.m4a" length="15645152" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-KNaiEGPfzhc</guid>
+      <pubDate>Thu, 03 Dec 2026 01:00:10 GMT</pubDate>
+      <itunes:duration>00:16:07</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Nate Herk - Dec 2 | Unfortunately, Never Hitting Your Claude Limit is Too Easy</title>
       <description>Nate Herk: FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=never-hit-claude-usage-limit&amp;sl=yt_never-hit-claude-usage-limit
 How I built an AI agency from 0 to over 5 million per year: https://www.skool.com/ai-automation-society-plus/about?el=never-hit-claude-usage-limit&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
@@ -425,6 +452,38 @@ I have a very opinionated way of working with AI agents that results in 213 comm
       <pubDate>Mon, 30 Nov 2026 20:29:36 GMT</pubDate>
       <itunes:duration>01:09:14</itunes:duration>
       <itunes:author>David Ondrej</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cole Medin - Nov 30 | How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)</title>
+      <description>Cole Medin: Open a Revolut Business account and get a $200 welcome bonus: https://get.revolut.com/Kjth/nn8ax572
+
+Anthropic just showed how they used Claude Code and their own AI software factory to migrate the most critical part of their infrastructure from Python to Rust. I break down why they needed a factory in the first place, how it works, and the lessons they learned, which apply no matter what you&apos;re building with coding agents!
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Build your own AI software factory with me LIVE this Wednesday (Dec 2) in Dynamous, and Black Friday pricing ends tonight:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- Anthropic&apos;s post:
+https://www.anthropic.com/research/migrating-api-to-rust
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+0:00 Anthropic&apos;s AI Software Factory
+0:35 Why Do We Need a Factory?
+0:58 The Generator-Verifier Gap
+2:16 When Checking Is the Hard Part
+2:38 The Inner Loop and Outer Loop
+3:13 Migrating Their Most Critical System to Rust
+3:30 Tests Passed, Production Didn&apos;t Matc</description>
+      <link>https://www.youtube.com/watch?v=I2uKGtp57r8</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/I2uKGtp57r8.m4a" length="14961320" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-I2uKGtp57r8</guid>
+      <pubDate>Mon, 30 Nov 2026 16:34:02 GMT</pubDate>
+      <itunes:duration>00:15:25</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -558,6 +617,36 @@ TIMESTAMPS</description>
       <pubDate>Fri, 27 Nov 2026 13:50:49 GMT</pubDate>
       <itunes:duration>00:13:42</itunes:duration>
       <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cole Medin - Nov 26 | The Best Defense Against This Wave of AI Attacks: Hack Yourself First (Try This Now)</title>
+      <description>Cole Medin: Get started with Eney: https://bit.ly/Eney_ColeMedin
+Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Attackers are using AI to find and exploit bugs faster than ever, so I used the same approach on one of my own projects before anyone else could. In this video I cover the quick checks attacker agents run first, a free open-source security audit skill, and how to prove and fix what it finds!
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Black Friday: up to 38% off Dynamous through Nov 30, including the live AI Software Factory bootcamp on Dec 2:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- Watch My AI Software Factory Ship Your Ideas LIVE, this Saturday at 9:00 AM CT:
+https://www.youtube.com/live/IsWEWB-Ownk
+
+- Cloudflare&apos;s security audit skill (free and open source):
+https://github.com/cloudflare/security-audit-skill
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~</description>
+      <link>https://www.youtube.com/watch?v=f1gAilgILeI</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/f1gAilgILeI.m4a" length="13255655" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-f1gAilgILeI</guid>
+      <pubDate>Thu, 26 Nov 2026 01:00:06 GMT</pubDate>
+      <itunes:duration>00:13:40</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -1095,6 +1184,27 @@ In this video I break down the five jobs you used to do yourself in every sessio
       <pubDate>Tue, 17 Nov 2026 13:26:00 GMT</pubDate>
       <itunes:duration>00:09:40</itunes:duration>
       <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>IndyDevDan - Nov 16 | Fable 5.2 is CRACKED but THIS goes BEYOND THE MODEL</title>
+      <description>IndyDevDan: Fable 5.2 just dropped and most engineers DON&apos;T need it. Everyone has access to the same frontier intelligence. The model is NOT your edge. The system you build around the model is.
+
+One super agent that does everything is a myth. Sub-agents hit a ceiling. Agent swarms burn more money than they make. The real multi-agent sweet spot? Small agent teams.
+
+🚀 Phase 3 PRE-LAUNCH IS LIVE (What if your agents never stopped?)
+https://agenticengineer.com/infinite-agentic-engineering?y=hYIymEMB9x4
+
+🔥 In Tiny Software Factories (TSF) Lesson 3, IndyDevDan breaks down small agent teams: a handful of specialized agents, each owning one kind of work, led by a single orchestrator. Picture two agents on the same model. One is generic, with default tools and a context window stuffed with every problem. The other has focused tools, focused context, and a focused system prompt loaded with your team&apos;s rules and expertise. The focused agent wins every time, the same way a focused engineer wins.
+
+⚡ Quick Fa</description>
+      <link>https://www.youtube.com/watch?v=hYIymEMB9x4</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/indydevdan-audio/hYIymEMB9x4.m4a" length="26085791" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-hYIymEMB9x4</guid>
+      <pubDate>Mon, 16 Nov 2026 14:00:02 GMT</pubDate>
+      <itunes:duration>00:26:53</itunes:duration>
+      <itunes:author>IndyDevDan</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

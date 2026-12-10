@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:13:59 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png</url>
       <title>Founder Feed</title>
@@ -188,6 +188,46 @@ Chapters:
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Y Combinator - Dec 2 | He Helped Build Grok. Now He’s Betting Against the Labs.</title>
+      <description>Y Combinator: When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build Grok. Now he’s building River AI for founders whose token bills are growing and whose own customer data could help them train a better model. River has raised over $1 billion and recently surpassed $100 million in annual recurring revenue.
+
+In this episode of Lightcone, Jared puts Igor’s idea to the test. With one prompt and $46 in River AI credits, he has Claude fine-tune an open model to invent YC startups. Then he shows Igor two descriptions and asks which company YC actually funded. In Jared’s test, the fine-tuned model writes slightly more convincing fakes than Claude at about a thousandth of the cost to run. Igor also explains how agents could help a five-person startup compete with a company of thousands, and what it would take for an agent to learn from one teammate’s feedback and put it to work for everyone.
+
+https://river.ai
+
+00:00 — Owning AI Instea</description>
+      <link>https://www.youtube.com/watch?v=78uR65ljtUU</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/78uR65ljtUU.m4a" length="47168697" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-78uR65ljtUU</guid>
+      <pubDate>Wed, 02 Dec 2026 17:45:54 GMT</pubDate>
+      <itunes:duration>00:48:37</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Y Combinator - Nov 30 | How To Build The Future: Supabase</title>
+      <description>Y Combinator: Supabase (S20) is a backend-as-a-service built around Postgres and it’s completely changed the way companies manage their data. Today they oversee more than 50 million databases and deploy over a million new ones every week - 70% of which are created by AI agents. In this episode of How to Build the Future, co-founders Paul Copplestone and Ant Wilson sat down with YC’s Jared Friedman and Harj Taggar to talk about the surprising origin story behind Supabase, the four-word tagline that took them to the top of Hacker News before the product even worked, and the three waves of AI that shaped how the company evolved over the past few years.
+
+Chapters:
+00:00 - A million databases a week
+02:31 - Hacking Windows 98 and building dashboards
+04:31 - The pitch deck that said &quot;assemble a YC friendly team&quot;
+06:32 - Where the name came from
+09:25 - Applying to YC, three weeks in
+11:25 - Why Jared funded them
+13:27 - The accidental launch that hit #1
+15:37 - Letting the community pull the roadmap out o</description>
+      <link>https://www.youtube.com/watch?v=B73FE9Pypt0</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/B73FE9Pypt0.m4a" length="52407938" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-B73FE9Pypt0</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:16 GMT</pubDate>
+      <itunes:duration>00:54:01</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Alex Hormozi - Nov 29 | Give Me 21 Minutes and I&apos;ll Make You Disgustingly Good at Making Money</title>
       <description>Alex Hormozi: Download your free $100M scaling roadmap here: https://link.acquisition.com/roadmap-three-fixes
 
@@ -254,6 +294,36 @@ If we haven&apos;t met, I build and buy bu</description>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Y Combinator - Nov 28 | We Built An AI Coworker At YC That You Can Use For Free</title>
+      <description>Y Combinator: In this episode of Full Stack, Josh France and Regan Bell of the YC Labs team walk through how they developed QM, YC’s open source multiplayer agent harness.  
+
+Try QM here: https://labs.ycombinator.com/qm/
+
+Apply to Y Combinator: https://www.ycombinator.com/apply
+Work at a startup: https://www.ycombinator.com/jobs
+
+Chapters:
+
+00:00 - Intro
+00:16 - What’s changed in building at YC over the last 6 months? 
+1:14 - What is QM and what does it let people do? 
+1:47 - Why make QM open source? 
+3:09 - Show us a demo!
+5:17 - How do you control how far it runs?
+7:10 - Can you tokenmaxx responsibly with QM? 
+8:03 - What sort of tasks are YC teams using QM for? 
+9:48 - Band aids and main character syndrome
+12:03 - What does all this mean for builders?</description>
+      <link>https://www.youtube.com/watch?v=2e0fJekCBxk</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/2e0fJekCBxk.m4a" length="13099439" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-2e0fJekCBxk</guid>
+      <pubDate>Sat, 28 Nov 2026 15:00:02 GMT</pubDate>
+      <itunes:duration>00:13:30</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Alex Hormozi - Nov 22 | It&apos;s Unsexy, But It Will Make You Rich</title>
       <description>Alex Hormozi: Download your free scaling roadmap here: https://link.acquisition.com/roadmap-speed
 
@@ -301,6 +371,56 @@ If we haven&apos;t met, I build and buy businesses and help you make money. I us
       <pubDate>Wed, 18 Nov 2026 17:00:30 GMT</pubDate>
       <itunes:duration>00:13:42</itunes:duration>
       <itunes:author>Codie Sanchez</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Alex Hormozi - Nov 16 | The Most Valuable Sales Training You’ll Ever Watch - $100M Sales Team</title>
+      <description>Alex Hormozi: $1M+ Business Owners: Build a sales team that closes without you: https://link.acquisition.com/sales-workshop-masterclass
+
+-----------------------
+  Free Tools
+-----------------------
+
+Download your free scaling roadmap here: https://link.acquisition.com/roadmap-yt-sales
+
+BANT Coach Skill: https://acquisition.com/bant-coach-skill
+
+Call Notes Skill: https://acquisition.com/call-notes-skill
+
+-----------------------
+ Timestamps
+-----------------------
+
+0:00 - Intro
+
+1:10 - Section 1: Sales Strategy
+3:07 - The Top 0.01% Handbook
+8:09 - The Roadmap
+
+10:18 - Section 2: Sales Recruitment
+10:27 - What You Need
+1:15:01 - Who to Look For
+1:36:17 - How to Build the Machine
+1:48:26 - How to Feed the Machine
+
+1:55:03 - Section 3: Sales Training
+1:55:33 - Stranger to SDR: 14-Day Bootcamp
+2:05:29 - When to Ramp
+2:08:26 - When to Cut
+2:11:19 - Career Path: Roles + Perks
+2:15:36 - Career Path: Promotion
+2:16:25 - SDR to Closer
+2:18:32 - Ramping Closers
+
+2:20:37 - Section 4: Sales Management
+2:21:26 - C</description>
+      <link>https://www.youtube.com/watch?v=oVPXgRs0IdI</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/alex-hormozi-audio/oVPXgRs0IdI.m4a" length="195774755" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-oVPXgRs0IdI</guid>
+      <pubDate>Mon, 16 Nov 2026 22:13:05 GMT</pubDate>
+      <itunes:duration>03:21:45</itunes:duration>
+      <itunes:author>Alex Hormozi</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

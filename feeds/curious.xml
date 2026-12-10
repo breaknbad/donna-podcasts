@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/curious.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:11:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:13:59 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/curious.png</url>
       <title>Curious Feed</title>
@@ -109,6 +109,28 @@ Special thanks to:
       <pubDate>Sat, 05 Dec 2026 13:00:05 GMT</pubDate>
       <itunes:duration>00:40:36</itunes:duration>
       <itunes:author>Johnny Harris</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Kurzgesagt - Dec 3 | This AI Company Has No Shame</title>
+      <description>Kurzgesagt: Is AI Slop going to destroy kurzgesagt? Research, factchecking, human effort, creativity, love and time we continuously put into these videos help us improve with every new video we create. Having to learn from our mistakes and putting in extra effort to improve our videos can sometimes be painful, but doing all of this is what helps us work out our creative muscles and improve over time, and this process is something an AI-generated piece of art cannot replace.
+
+Learn much more about our creative processes in the kurzgesagt Space Video Artbook: https://shop.kgs.link/artbook Dive into 200 pages of early sketches, interviews with the birbs behind the scenes, or just get lost in the artwork. Who knows, it might inspire you to create something truly unique.
+
+
+HOW CAN YOU SUPPORT US?
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+This is how we make our living and it would be a pleasure if you support us!
+
+Get Products designed with ❤️ https://shop.kgs.link
+Join the Patreon Bird Army 🐧  https://kgs.link/patr</description>
+      <link>https://www.youtube.com/watch?v=_Jm620Z6wyo</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/kurzgesagt-audio/_Jm620Z6wyo.m4a" length="6240853" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-_Jm620Z6wyo</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:01 GMT</pubDate>
+      <itunes:duration>00:06:26</itunes:duration>
+      <itunes:author>Kurzgesagt</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
