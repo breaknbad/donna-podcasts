@@ -45,7 +45,7 @@
           "youtube_handle": "indydevdan"
         }
       ],
-      "image": "https://breaknbad.github.io/donna-podcasts/youtube-audio-v2.png",
+      "image": "https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210",
       "category": "Technology"
     },
     "founder": {
@@ -85,7 +85,7 @@
           "youtube_handle": "StrangeParts"
         }
       ],
-      "image": "https://breaknbad.github.io/donna-podcasts/covers/founder.png",
+      "image": "https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210",
       "category": "Business"
     },
     "curious": {
@@ -133,7 +133,7 @@
           "youtube_handle": "kurzgesagt"
         }
       ],
-      "image": "https://breaknbad.github.io/donna-podcasts/covers/curious.png",
+      "image": "https://breaknbad.github.io/donna-podcasts/covers/curious.png?v=20261210",
       "category": "Science"
     },
     "curated": {
@@ -251,7 +251,7 @@
           "category": "personal-dev"
         }
       ],
-      "image": "https://breaknbad.github.io/donna-podcasts/donnas-picks-v2.png"
+      "image": "https://breaknbad.github.io/donna-podcasts/covers/donnas-picks.png?v=20261210"
     }
   },
   "interests": [
