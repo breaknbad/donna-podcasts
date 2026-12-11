@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:00:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:02:04 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -21,6 +21,33 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Nate Herk - Dec 11 | Master 97% of Claude Duet in Under 23 Minutes</title>
+      <description>Nate Herk: FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=claude-duet&amp;sl=yt_claude-duet
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=claude-duet&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+My FREE resources: https://www.skool.com/ai-automation-society/about?el=claude-duet&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+I go through every part of Claude Duet, from Tasks, Make, and channels to the cloud browser, and I let it buy two colognes with my real card through Link. Then I show how I set it up with my 4Cs framework, which settings matter, and what it can&apos;t do yet.
+
+Sponsorship Inquiries:
+📧 nate@smoothmedia.co
+
+Connect with me:
+https://www.linkedin.com/in/nateherkelman/
+https://x.com</description>
+      <link>https://www.youtube.com/watch?v=tDE2FVehUw4</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/tDE2FVehUw4.m4a" length="22143514" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-tDE2FVehUw4</guid>
+      <pubDate>Fri, 11 Dec 2026 03:26:57 GMT</pubDate>
+      <itunes:duration>00:22:49</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Cole Medin - Dec 10 | Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)</title>
       <description>Cole Medin: Anthropic plants fake keys to catch its own AI agents, and it&apos;s one of the easiest security wins you can add to your coding agent right now. Your guardrails are still worth having, but a good prompt injection or a really determined agent is going to find a way around them. A honeytoken stops your agent the moment it touches a fake key, no matter how it got there!
@@ -815,6 +842,34 @@ Nvidia rehired Jensen Huang 11 days after he resigned, and the stock is on pace 
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Cole Medin - Nov 23 | Hackers Are Coming for Your AI Coding Agent (Lock It Down Now)</title>
+      <description>Cole Medin: Attackers are using AI to find and exploit vulnerabilities faster than ever, and a lot of those attacks now go straight through our coding agents. In this video I cover real attacks from the last few weeks, the basics you can do right now to lock down your setup, and a free skill I built that audits your whole agent configuration for you!
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Blacksmith: run your GitHub Actions faster and search the logs from every CI job, with 3,000 free minutes a month:
+https://www.blacksmith.sh/?utm_source=cole_medin&amp;utm_medium=youtube&amp;utm_campaign=cole_medin_video_2026_11_23
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Watch My AI Software Factory Ship Your Ideas LIVE, this Saturday at 9:00 AM CT:
+https://www.youtube.com/live/IsWEWB-Ownk
+
+- Join me for the live AI Software Factory bootcamp in Dynamous on Dec 2:
+https://dynamous.ai/#/ai-software-factory-bootcamp
+
+- The agent-config-audit skill from the video (free, includes the secrets guard hook):
+https://github.com/coleam00/skills/tree/</description>
+      <link>https://www.youtube.com/watch?v=0q0UbO4oqgQ</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/0q0UbO4oqgQ.m4a" length="13453942" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-0q0UbO4oqgQ</guid>
+      <pubDate>Mon, 23 Nov 2026 15:23:29 GMT</pubDate>
+      <itunes:duration>00:13:52</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>IndyDevDan - Nov 23 | The Meta Software Factory: Advanced Agentic Engineering</title>
       <description>IndyDevDan: If you are still the human IN the loop every time your system needs an update, YOU are the bottleneck. 🔥
 
@@ -1044,6 +1099,42 @@ OpenAI is hiring forward deployed engineers at up to $325,000 base, and postings
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Cole Medin - Nov 20 | The Most Dangerous AI Agent Is an Overly Helpful One (It&apos;s Not Why You Think)</title>
+      <description>Cole Medin: The most dangerous AI agent is an overly helpful one. 
+
+It&apos;ll take risky actions just to get the job done, even something like deleting a production database! 
+
+In this video I go through the five things I need for every agent before it goes to production: tool permissions, human in the loop, network limits, memory, and observability. I show a real example of each with a LangGraph agent running in MongoDB&apos;s Atlas Agent Engine.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Atlas Agent Engine, MongoDB&apos;s platform to build, deploy, and govern AI agents:
+https://fandf.co/48YyBaz
+
+This video is sponsored by MongoDB. Thank you to MongoDB for partnering on this one!
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Join me for the live AI Software Factory bootcamp in Dynamous on Dec 2:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+0:00 The Most Dangerous AI Agent
+0:37 An AI Agent Deleted a Production Database
+1:05 Why Rules Aren&apos;t Enough
+1:46 The 5 Things Every Production Agent Needs
+3:09 My LangG</description>
+      <link>https://www.youtube.com/watch?v=k87Iqft91j8</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/k87Iqft91j8.m4a" length="16034909" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-k87Iqft91j8</guid>
+      <pubDate>Fri, 20 Nov 2026 15:14:53 GMT</pubDate>
+      <itunes:duration>00:16:31</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Nate Herk - Nov 19 | I Turned Grok Bot Into a 24/7 GTA 6 Clipping Machine</title>
       <description>Nate Herk: FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?
 FREE Clipping Guide: https://www.skool.com/ai-automation-society/about?el=grok-bot-clipping-page&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
@@ -1097,6 +1188,42 @@ TIME</description>
       <pubDate>Thu, 19 Nov 2026 13:39:42 GMT</pubDate>
       <itunes:duration>00:10:36</itunes:duration>
       <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cole Medin - Nov 19 | This Skill Turns Claude Code Into an Expert Video Editor (I&apos;m Giving It Away)</title>
+      <description>Cole Medin: My AI second brain edited this entire video with a single skill, and I&apos;m giving it to you free and open source! Here&apos;s how it turns a folder of raw footage into a polished video with Claude Code or any coding agent, how to customize it for your own content, and real examples of the small mistakes it catches and fixes.
+
+The link to the skill is below!
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+OpenRouter, one API key for every model in my editing pipeline:
+https://openrouter.plug.dev/colemedin-youtube-drop-in
+
+This video is sponsored by OpenRouter. Thank you to OpenRouter for partnering on this one!
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Join me for the live AI Software Factory bootcamp in Dynamous on Dec 2:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- The edit-video skill (free and open source):
+https://github.com/coleam00/skills/tree/main/.claude/skills/edit-video
+
+- All the skills I share on my channel:
+https://github.com/coleam00/skills
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+0:00 Claude Code Edited This Ent</description>
+      <link>https://www.youtube.com/watch?v=a90pZ1DSyls</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/a90pZ1DSyls.m4a" length="18759358" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-a90pZ1DSyls</guid>
+      <pubDate>Thu, 19 Nov 2026 01:00:01 GMT</pubDate>
+      <itunes:duration>00:19:20</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

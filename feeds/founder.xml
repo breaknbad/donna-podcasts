@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:00:36 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:02:04 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210</url>
       <title>Founder Feed</title>
@@ -324,6 +324,31 @@ Chapters:
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Y Combinator - Nov 24 | How To Build A Jet Engine From Scratch</title>
+      <description>Y Combinator: On November 21, 2026, Boom Supersonic (YC W16) fired its prototype engine core for the first time. In this episode of Hard Tech, YC’s Jared Friedman goes inside Boom’s Colorado Superpower Superfactory with founder and CEO Blake Scholl to see how they are building a jet engine from scratch.
+
+The company is developing a shared core for two products: Superpower, a natural-gas turbine for AI data centers, and Symphony, the engine intended for the Overture supersonic airliner. Blake explains why Boom decided to build its own engine and its plan to use turbine revenue and operating data to help develop Overture.
+
+On the factory floor, we explore in-house manufacturing, the challenge of making turbine blades survive extreme heat, and the custom software Boom uses to design and iterate on engine parts.
+
+https://boomsupersonic.com
+
+Chapters:
+00:00 — Boom’s New Engine Core
+01:37 — Why Boom Built Its Own Engine
+03:37 — How AI Could Fund Supersonic Flight
+06:27 — The Turbine Supply Bottleneck
+08:4</description>
+      <link>https://www.youtube.com/watch?v=-ieJwYq4j-o</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/-ieJwYq4j-o.m4a" length="15404033" type="audio/mp4"/>
+      <guid isPermaLink="false">yt--ieJwYq4j-o</guid>
+      <pubDate>Tue, 24 Nov 2026 15:00:08 GMT</pubDate>
+      <itunes:duration>00:15:52</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Alex Hormozi - Nov 22 | It&apos;s Unsexy, But It Will Make You Rich</title>
       <description>Alex Hormozi: Download your free scaling roadmap here: https://link.acquisition.com/roadmap-speed
 
@@ -344,6 +369,34 @@ How I got here…
       <pubDate>Sun, 22 Nov 2026 14:00:33 GMT</pubDate>
       <itunes:duration>00:15:47</itunes:duration>
       <itunes:author>Alex Hormozi</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Y Combinator - Nov 19 | Jacob Coxon vs. Robin Hanson: Should We Slow Down AI?</title>
+      <description>Y Combinator: Should governments intervene to substantially slow the progress of frontier AI? In the inaugural YC debate, Jacob Coxon, an ex-Anthropic and OpenAI researcher, faces off against Robin Hanson, an economist at GMU, about AI takeoff and what government regulation should (or shouldn’t) do about it.
+
+Chapters:
+00:00 - YC Debate Topic: Should We Slow Down AI?
+02:42 - Jacob&apos;s case: Superintelligence by 2028
+07:02 - Models already behaving in ways we don&apos;t understand
+09:18 - Robin&apos;s case: the danger of abstraction
+11:22 - Why new technologies take decades to diffuse
+13:12 - Liability instead of regulation
+14:50 - Why regulating AI is different from regulating drugs
+16:00 - Jacob&apos;s rebuttal: general intelligence is one number
+17:36 - Why normal liability won&apos;t cover extinction risk
+19:52 - Robin&apos;s rebuttal: regulating this means regulating all compute
+21:44 - AI as our descendants
+23:38 - Diminishing returns
+24:40 - Direct exchange: is it just the rate of change?
+26:48 - How long until most cog</description>
+      <link>https://www.youtube.com/watch?v=lwfewYL7X0o</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/lwfewYL7X0o.m4a" length="63592415" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-lwfewYL7X0o</guid>
+      <pubDate>Thu, 19 Nov 2026 15:00:34 GMT</pubDate>
+      <itunes:duration>01:05:32</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -371,6 +424,28 @@ If we haven&apos;t met, I build and buy businesses and help you make money. I us
       <pubDate>Wed, 18 Nov 2026 17:00:30 GMT</pubDate>
       <itunes:duration>00:13:42</itunes:duration>
       <itunes:author>Codie Sanchez</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Y Combinator - Nov 18 | Ramp’s Bet on the 100x Employee</title>
+      <description>Y Combinator: Ramp started with a simple promise: help companies save time and money. Seven years later, it’s a $60 billion platform running the financial operations of tens of thousands of businesses, with more than $2 billion in annual revenue. Now, Ramp is using AI not just inside its products, but to rethink how the company itself works. On this episode of How to Build the Future, Ramp co-founder and CEO joins YC&apos;s Garry Tan to talk about the company’s journey from its earliest days and how AI has made some people at Ramp radically more productive. That shift led Ramp to rethink how work gets done across the organization, and Eric believes it could eventually let even large companies move with the speed of startups again.
+
+00:00 — Ramp, The $60 Billion Financial Platform
+00:46 — Eric’s First Startup
+03:02 — How Paribus Began
+05:39 — Finding the First 10,000 Users
+08:17 — The Idea Behind Ramp
+12:57 — Agents Need the Ability to Act
+14:42 — Ramp’s Next Chapter
+18:28 — Why AI Adoption Is So Uneven
+2</description>
+      <link>https://www.youtube.com/watch?v=0Hvs6-XODgU</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/0Hvs6-XODgU.m4a" length="52699717" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-0Hvs6-XODgU</guid>
+      <pubDate>Wed, 18 Nov 2026 15:00:24 GMT</pubDate>
+      <itunes:duration>00:54:19</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -440,6 +515,36 @@ Get exclusive behind the scenes access to Strange Parts on Patreon and help supp
       <pubDate>Sat, 14 Nov 2026 19:14:57 GMT</pubDate>
       <itunes:duration>00:46:19</itunes:duration>
       <itunes:author>Strange Parts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Codie Sanchez - Nov 11 | I Tried The “Easiest” Ways To Make Money With AI</title>
+      <description>Codie Sanchez: Get the prompts and setup instructions for the five bots used in this video FREE - https://contrarianthinking.biz/ytgrok
+
+Delegate the busywork. Grok Bot gives you a team of Bots that log into your apps, send your follow-ups, update your spreadsheets, and keep working even when your laptop is closed. Grok Bot starts at $30 with an X Premium subscription. To get the templates I built and sign-up, click here - https://contrarianthinking.biz/grokytmain
+
+Today I am going to use Grok Bot to 10x my money. The rules are simple: Once I set up the Grok Bots I can&apos;t do any of the work, I can&apos;t spend more than 100 dollars, and the money only counts in hard cash or savings. Follow if you want to see more content like this.
+
+0:00 Intro
+0:45 Trading Bot
+1:51 Flipping Bots
+10:19 Clipping Bot
+18:11 Marketing Bot
+28:18 Cold Lead Bot
+
+#GrokBot #GrokPartner #aiagents 
+
+-----------------------------------------------------
+Hi... I&apos;m Codie.
+
+If we haven&apos;t met, I build and buy businesses and help you make m</description>
+      <link>https://www.youtube.com/watch?v=yO5O_ngyA_8</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/codie-sanchez-audio/yO5O_ngyA_8.m4a" length="34284184" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-yO5O_ngyA_8</guid>
+      <pubDate>Wed, 11 Nov 2026 16:34:43 GMT</pubDate>
+      <itunes:duration>00:35:20</itunes:duration>
+      <itunes:author>Codie Sanchez</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
