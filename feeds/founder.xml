@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:02:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:02:08 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210</url>
       <title>Founder Feed</title>
@@ -500,6 +500,37 @@ Call Notes Skill: https://acquisition.com/call-notes-skill
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Y Combinator - Nov 14 | The Rise Of AI Coworkers</title>
+      <description>Y Combinator: At SpaceXSI, Lauren Tan and Roman Ugarte are on the core team that took Grok Bot from first line of code to launch in seven weeks. 
+
+It lets you spin up AI teammates with their own identities and logins, and they just keep working in the background. Their marketing team gave a bot its own ad budget. Lauren built an entire feature with her bot in one Slack thread without ever opening Cursor. 
+
+They joined us on the Lightcone to talk about what it’s actually like working next to bots every day, and how the hard part is shifting from doing the work to figuring out what to do and why.
+
+Apply to Y Combinator: https://www.ycombinator.com/apply
+Work at a startup: https://www.ycombinator.com/jobs
+
+Try Grok Bot here: https://bit.ly/4tj7bpv
+
+Chapters:
+
+00:00 — Intro
+03:36 — Giving Bots Real Jobs
+06:49 — One Bot or a Team of Specialists
+10:39 — Sharing Bots Across the Company
+14:46 — Identity and Permissions for AI Coworkers
+18:37 — Bot-to-Bot Collaboration and Trust
+22:35 — The Workflow Behind 4</description>
+      <link>https://www.youtube.com/watch?v=y1-9yeYLJUo</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/y1-9yeYLJUo.m4a" length="58315159" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-y1-9yeYLJUo</guid>
+      <pubDate>Sat, 14 Nov 2026 23:21:16 GMT</pubDate>
+      <itunes:duration>01:00:06</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>Strange Parts - Nov 14 | How the Chevy Bolt is Made</title>
       <description>Strange Parts: Thank you to  @GeneralMotors  for sponsoring this video, and showing us all the things they do to innovate while keeping their workers safe.
 How do you do go from a bare sheet metal car body to a finished electric vehicle you can drive off the line? General Motors let me into their Fairfax Assembly Plant in Kansas City, Kansas, where they build the Chevy Bolt. We got to see the entire process, starting from blank sheet metal to a finished car. In this second part, we&apos;ll take the finished body through paint and final assembly, before taking on a test drive!
@@ -515,36 +546,6 @@ Get exclusive behind the scenes access to Strange Parts on Patreon and help supp
       <pubDate>Sat, 14 Nov 2026 19:14:57 GMT</pubDate>
       <itunes:duration>00:46:19</itunes:duration>
       <itunes:author>Strange Parts</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Codie Sanchez - Nov 11 | I Tried The “Easiest” Ways To Make Money With AI</title>
-      <description>Codie Sanchez: Get the prompts and setup instructions for the five bots used in this video FREE - https://contrarianthinking.biz/ytgrok
-
-Delegate the busywork. Grok Bot gives you a team of Bots that log into your apps, send your follow-ups, update your spreadsheets, and keep working even when your laptop is closed. Grok Bot starts at $30 with an X Premium subscription. To get the templates I built and sign-up, click here - https://contrarianthinking.biz/grokytmain
-
-Today I am going to use Grok Bot to 10x my money. The rules are simple: Once I set up the Grok Bots I can&apos;t do any of the work, I can&apos;t spend more than 100 dollars, and the money only counts in hard cash or savings. Follow if you want to see more content like this.
-
-0:00 Intro
-0:45 Trading Bot
-1:51 Flipping Bots
-10:19 Clipping Bot
-18:11 Marketing Bot
-28:18 Cold Lead Bot
-
-#GrokBot #GrokPartner #aiagents 
-
------------------------------------------------------
-Hi... I&apos;m Codie.
-
-If we haven&apos;t met, I build and buy businesses and help you make m</description>
-      <link>https://www.youtube.com/watch?v=yO5O_ngyA_8</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/codie-sanchez-audio/yO5O_ngyA_8.m4a" length="34284184" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-yO5O_ngyA_8</guid>
-      <pubDate>Wed, 11 Nov 2026 16:34:43 GMT</pubDate>
-      <itunes:duration>00:35:20</itunes:duration>
-      <itunes:author>Codie Sanchez</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

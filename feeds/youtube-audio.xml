@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:02:04 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:02:08 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -21,6 +21,59 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Nate Herk - Dec 11 | I Tested GPT-6.3 Astra. What You Need to Know.</title>
+      <description>Nate Herk: Try Higgsfield with Astra: https://higgsfield.ai/ab/tdbybj
+FREE Scrollcraft Website Design Skill: https://app.aiautomationsociety.ai/optin/scrollcraft/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=gpt-6-3-astra&amp;sl=yt_gpt-6-3-astra
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=gpt-6-3-astra&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+My FREE resources: https://www.skool.com/ai-automation-society/about?el=gpt-6-3-astra&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+I spent all day testing GPT-6.3 Astra, and I even had it edit this entire video. From catching a mistake in my workshop emails to building a 3D game, my seven tests averaged 16 minutes and an estimated $7.48 per run at OpenAI’s API rates.
+
+Thanks to Higgsfield for sponsoring part of t</description>
+      <link>https://www.youtube.com/watch?v=c8Y0PckYY-s</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/c8Y0PckYY-s.m4a" length="10510222" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-c8Y0PckYY-s</guid>
+      <pubDate>Fri, 11 Dec 2026 22:46:48 GMT</pubDate>
+      <itunes:duration>00:10:50</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cole Medin - Dec 11 | My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)</title>
+      <description>Cole Medin: Get started with Claude Code on the Max plan:
+https://clau.de/ColeMedin
+
+I built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I&apos;ve shared a lot of ideas for building one, but I&apos;ve never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new piece built live that keeps running even when my computer is off!
+
+This video is sponsored by Anthropic! #ad @claudeai @claude
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- The full AI Software Factory bootcamp is available in Dynamous:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- Build your own (give this link to Claude Code): the second brain skill, plus my second brain demo from this video to try:
+https://github.com/coleam00/claude-code-second-brain
+
+- The original LLM wiki gist (the structure my memory system is built on):
+https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f
+
+- All of my</description>
+      <link>https://www.youtube.com/watch?v=TNUPV_hMCo0</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/TNUPV_hMCo0.m4a" length="17750721" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-TNUPV_hMCo0</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:07 GMT</pubDate>
+      <itunes:duration>00:18:18</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Nate Herk - Dec 11 | Master 97% of Claude Duet in Under 23 Minutes</title>
       <description>Nate Herk: FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=claude-duet&amp;sl=yt_claude-duet
@@ -1315,6 +1368,41 @@ In this video I break down the five jobs you used to do yourself in every sessio
       <itunes:episodeType>full</itunes:episodeType>
     </item>
     <item>
+      <title>Cole Medin - Nov 16 | 5 Types of AI Software Factories Clearly Explained</title>
+      <description>Cole Medin: AI software factories are all the rage right now, but there&apos;s a lot of confusion about what they actually are. Here are the five most common types with the pros and cons of each, so you can find the right balance of control and autonomy for what you&apos;re building!
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Thank you to LangChain for sponsoring this video! Try LangSmith with $50 in credit using my code ColeM:
+https://www.langchain.com/referral/cole-medin?utm_medium=creator&amp;utm_source=youtube&amp;utm_campaign=q3-2026_cole-medin-integrated-1_aw
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Join me for the live AI Software Factory bootcamp in Dynamous on Dec 2:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- The AI Software Factory (open source):
+https://github.com/coleam00/ai-software-factory
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+0:00 The 5 Types of AI Software Factories
+1:02 What a Software Factory Actually Is
+2:50 1. The Dark Factory
+4:57 LangChain (Sponsor)
+6:18 2. The Fleet Factory
+7:50 How Much Human in the Loop?
+10:11 3</description>
+      <link>https://www.youtube.com/watch?v=r5iPi8RL7A8</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/r5iPi8RL7A8.m4a" length="19244860" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-r5iPi8RL7A8</guid>
+      <pubDate>Mon, 16 Nov 2026 23:51:15 GMT</pubDate>
+      <itunes:duration>00:19:50</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
       <title>IndyDevDan - Nov 16 | Fable 5.2 is CRACKED but THIS goes BEYOND THE MODEL</title>
       <description>IndyDevDan: Fable 5.2 just dropped and most engineers DON&apos;T need it. Everyone has access to the same frontier intelligence. The model is NOT your edge. The system you build around the model is.
 
@@ -1438,34 +1526,6 @@ In this video, I give Isaac,  the sourcing guy, a full AI makeover by in</desc
       <pubDate>Thu, 12 Nov 2026 15:12:42 GMT</pubDate>
       <itunes:duration>00:15:45</itunes:duration>
       <itunes:author>Liam Ottley</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Nate Herk - Nov 11 | How Alex Hormozi and His Team ACTUALLY Use AI</title>
-      <description>Nate Herk: How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=hormozi-ai&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
-My FREE resources: https://www.skool.com/ai-automation-society/about?el=hormozi-ai&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
-
-My Tools💻
-FREE MONTH voice to text: https://get.glaido.com/nate
-Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
-
-I went through over 200 of Alex Hormozi’s videos and posts to break down how he uses AI in his business. We cover his workflows for content, sales, and customer support, why he capped his team’s AI budget, and the $350,000 automation mistake he warned about. 
-
-You’ll learn how to decide what’s worth automating, where humans still do a better job, and how to aim AI at the problems holding your business back.
-
-Sponsorship Inquiries:
-📧 nate@smoothmedia.co
-
-Connect with me:
-https://www.linkedin.com/in/nateherkelman/
-https://</description>
-      <link>https://www.youtube.com/watch?v=dlkZr61G6vA</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/dlkZr61G6vA.m4a" length="11428782" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-dlkZr61G6vA</guid>
-      <pubDate>Wed, 11 Nov 2026 12:44:29 GMT</pubDate>
-      <itunes:duration>00:11:47</itunes:duration>
-      <itunes:author>Nate Herk</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
