@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/curious.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:01:55 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/curious.png?v=20261210</url>
       <title>Curious Feed</title>
@@ -21,6 +21,37 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Real Engineering - Dec 12 | The Insane Engineering of Nokia 3310</title>
+      <description>Real Engineering: Get 6 months of Onshape Professional for free with this link: https://Onshape.pro/RealEngineering
+
+Buy a FormLabs Printer: https://tidd.ly/4y0yqWd
+
+Get your Real Engineering shirts at: https://standard.tv/collections/real-engineering
+
+Credits:
+Producer/Writer/Narrator: Brian McManus
+Head of Production: Mike Ridolfi 
+Editor: Dylan Hennessy 
+Writer/Research: Josi Gold
+Animator: Eli Prenten
+Animator: Stijn Orlans
+Sound and Production Coordinator: Graham Haerther
+
+
+Head of Moral: Shia LeWoof
+Select imagery/video supplied by Getty Images
+
+Thank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John &amp; Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung</description>
+      <link>https://www.youtube.com/watch?v=A2jVyZbmw7A</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/real-engineering-audio/A2jVyZbmw7A.m4a" length="13042760" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-A2jVyZbmw7A</guid>
+      <pubDate>Sat, 12 Dec 2026 16:04:26 GMT</pubDate>
+      <itunes:duration>00:13:26</itunes:duration>
+      <itunes:author>Real Engineering</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Veritasium - Dec 7 | Stealth is so much weirder than I thought...</title>
       <description>Veritasium: Can you hide 20 tonnes of flying metal from radar? Sponsored by Incogni - use code veritasium at https://incogni.com/veritasium to get an exclusive 60% off your annual subscription.

@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:01:55 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -1467,65 +1467,6 @@ In this video David Ondrej shows how to build your own open source version of Gr
       <pubDate>Sun, 15 Nov 2026 23:15:15 GMT</pubDate>
       <itunes:duration>00:56:54</itunes:duration>
       <itunes:author>David Ondrej</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>David Ondrej - Nov 12 | My $1,000 Fable 5.2 Workflow (just copy me)</title>
-      <description>David Ondrej: 🔥 Try Cloudroom for free: https://cloudroom.dev/try/yt-my-1-000-fable-5-2-workflow-just-copy-me 
-
-Join New Society today: https://www.skool.com/new-society
-
-I&apos;M HIRING! See open positions: https://www.davidondrej.com/hiring
-
-Follow me on Instagram - https://www.instagram.com/davidondrej1/
-Follow me on Twitter - https://x.com/DavidOndrej1
-
-Subscribe if you&apos;re serious about AI.
-
-In this video David Ondrej shares what he learned from spending over $1,000 on Fable 5.2 via Claude Code subscriptions, and how he uses it with the new Gemini 4 Carbon.</description>
-      <link>https://www.youtube.com/watch?v=dSHSsMY8u88</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/david-ondrej-audio/dSHSsMY8u88.m4a" length="29773764" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-dSHSsMY8u88</guid>
-      <pubDate>Thu, 12 Nov 2026 23:10:04 GMT</pubDate>
-      <itunes:duration>00:30:41</itunes:duration>
-      <itunes:author>David Ondrej</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Liam Ottley - Nov 12 | I Built a Business Owner His Own Jarvis with Claude Code</title>
-      <description>Liam Ottley: 🗞️ Join 100K+ founders on my AI-for-business newsletter: https://liamottley.com/join
-🛠 Want me to rebuild YOUR business with AI? https://aimakeover.com
-
-Link to grab the AIOS template: https://liamottley.com/aios
-
-💻 MY TECH STACK
-Viktor (AI employees): https://ref.viktor.com/liam-ottley
-Railway (agent &amp; web hosting): https://railway.com?referralCode=liam
-Apify (web scraping): https://apify.com?fpr=makeover
-CodeRabbit (code review): https://coderabbit.link/liam-ottley-qcqw
-Glaido (voice transcription): https://get.glaido.com/liam-ottley
-
-Work w/ Isaac:
-Imprint Genius: https://imprintgenius.com
-Instagram: https://instagram.com/thesourcingguy
-YouTube: https://youtube.com/@thesourcingguy
-
-📲 FOLLOW ME
-Instagram: https://instagram.com/liamottley
-LinkedIn: https://www.linkedin.com/in/liamottley
-X: https://twitter.com/liamottley_
-
-Some links above are affiliate links. Using them supports the channel at no extra cost.
-
-In this video, I give Isaac,  the sourcing guy, a full AI makeover by in</description>
-      <link>https://www.youtube.com/watch?v=UbVSJW1uxmM</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/liam-ottley-audio/UbVSJW1uxmM.m4a" length="15283303" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-UbVSJW1uxmM</guid>
-      <pubDate>Thu, 12 Nov 2026 15:12:42 GMT</pubDate>
-      <itunes:duration>00:15:45</itunes:duration>
-      <itunes:author>Liam Ottley</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

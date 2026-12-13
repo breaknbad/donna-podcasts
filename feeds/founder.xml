@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:01:55 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210</url>
       <title>Founder Feed</title>
@@ -21,6 +21,21 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Strange Parts - Dec 12 | You&apos;ve never seen a 3d printer like this one</title>
+      <description>Strange Parts: Thanks to Onshape for sponsoring this video. If you&apos;re part of an engineering team evaluating CAD tools or looking to modernize your product development process, apply to the Onshape Discovery Program. Qualified companies can get access to Onshape Professional free for up to six months and experience the cloud-native CAD and PDM platform built for the future of engineering. Apply here: https://onshape.pro/strangeparts
+Thanks to Impossible Objects for sponsoring this video.  To learn more, go to https://impossible-objects.com
+
+Is this the world&apos;s fastest 3D printer? Impossible Objects says it can crank out carbon fiber parts in batches averaging about one part every 10 seconds, using a process that works nothing like any 3D printer you&apos;ve probably ever seen - inkjet heads printing with water, powdered PEEK, an oven, a press, and a sandblaster. I went to Northbrook, IL and Rochester, NY to see how it works, from their open R&amp;D machine to the high-speed CBAM 25, and then we pulled some pa</description>
+      <link>https://www.youtube.com/watch?v=abv1sWhdeZs</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/strange-parts-audio/abv1sWhdeZs.m4a" length="38525745" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-abv1sWhdeZs</guid>
+      <pubDate>Sat, 12 Dec 2026 18:15:21 GMT</pubDate>
+      <itunes:duration>00:39:42</itunes:duration>
+      <itunes:author>Strange Parts</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Y Combinator - Dec 8 | How Ollama Stays Lean While Serving 10 Million Developers</title>
       <description>Y Combinator: Ollama (W21) makes it easy to run open-source AI models locally and in the cloud. 
