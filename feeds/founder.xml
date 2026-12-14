@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:02:04 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210</url>
       <title>Founder Feed</title>
@@ -21,6 +21,29 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Codie Sanchez - Dec 13 | The System I Use to Create $1M Ideas</title>
+      <description>Codie Sanchez: Free Boring Business Scorecard: find the right boring business for you → https://bizee.com/codie?utm_source=codie-sanchez&amp;utm_medium=organic&amp;utm_campaign=yt_dec_2026_1 then form your LLC with Bizee (starts at $0 + state fees).
+
+Own Your 2027 - https://info.contrarianthinking.co/lm-own-your-2027?utm_source=youtube&amp;utm_medium=cs&amp;utm_campaign=own2027&amp;utm_content=lead-mag
+
+You know the feeling of a creative block... staring at a blank page, trying to come up with a genius original idea. Then, you look at your feed, and it seems like everyone else is always coming up with the best and brightest new idea. What if I told you that being creative was actually a system, one that you can learn and use to never run out of creative ideas? In this video, I will show you that system so that you never run out of original ideas that can make you a lot of money. 
+
+0:00 You&apos;ve been here
+0:32 Where TF do ideas come from?
+4:17 The paradox of the artist
+6:07 Be your own bully
+7:41 Find the creative scene
+9:</description>
+      <link>https://www.youtube.com/watch?v=IP-6bzLLBmw</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/codie-sanchez-audio/IP-6bzLLBmw.m4a" length="12765940" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-IP-6bzLLBmw</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:32 GMT</pubDate>
+      <itunes:duration>00:13:09</itunes:duration>
+      <itunes:author>Codie Sanchez</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Strange Parts - Dec 12 | You&apos;ve never seen a 3d printer like this one</title>
       <description>Strange Parts: Thanks to Onshape for sponsoring this video. If you&apos;re part of an engineering team evaluating CAD tools or looking to modernize your product development process, apply to the Onshape Discovery Program. Qualified companies can get access to Onshape Professional free for up to six months and experience the cloud-native CAD and PDM platform built for the future of engineering. Apply here: https://onshape.pro/strangeparts

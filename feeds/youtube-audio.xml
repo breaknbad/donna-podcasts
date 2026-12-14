@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:02:04 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -21,6 +21,36 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Nate Herk - Dec 13 | 15 Mind Blowing Ways to Use Claude in 2027</title>
+      <description>Nate Herk: 6 FREE Clay skills to land your first clients: https://dub.sh/4HTmLIR
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=15-claude-use-cases&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+My FREE resources: https://www.skool.com/ai-automation-society/about?el=15-claude-use-cases&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+Here are 15 real ways people are using Claude, from tripling their Wi-Fi speed and landing a job after a layoff to haggling for a car and recovering photos from a corrupt SD card. For each one, I show what they did and give you the exact prompt to try it yourself.
+
+Sponsorship Inquiries:
+📧 nate@smoothmedia.co
+
+Connect with me:
+https://www.linkedin.com/in/nateherkelman/
+https://x.com/nateherk
+https://www.instagram.com/nateherk/
+
+TIMEST</description>
+      <link>https://www.youtube.com/watch?v=8ccw0DznyRQ</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/8ccw0DznyRQ.m4a" length="14455872" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-8ccw0DznyRQ</guid>
+      <pubDate>Sun, 13 Dec 2026 15:15:57 GMT</pubDate>
+      <itunes:duration>00:14:54</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Nate Herk - Dec 11 | I Tested GPT-6.3 Astra. What You Need to Know.</title>
       <description>Nate Herk: Try Higgsfield with Astra: https://higgsfield.ai/ab/tdbybj
