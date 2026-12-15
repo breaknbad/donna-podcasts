@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:02:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:01:59 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -21,6 +21,53 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Nate Herk - Dec 14 | The AI Business I&apos;d Start in 2027 With $0</title>
+      <description>Nate Herk: FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=ai-services-opportunity-2027&amp;sl=yt_ai-services-opportunity-2027
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=ai-services-opportunity-2027&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+My FREE resources: https://www.skool.com/ai-automation-society/about?el=ai-services-opportunity-2027&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+My FREE YouTube courses:
+Claude Code for Non-Coders (6 Hour Course): https://www.youtube.com/watch?v=jdbOVepEtUE
+Build &amp; Sell with Claude Code (10+ Hour Course): https://www.youtube.com/watch?v=mpALXah_PBg
+Build &amp; Sell with Codex (5+ Hour Course): https://www.youtube.com/watch?v=X-pbJWKmwi0
+Bui</description>
+      <link>https://www.youtube.com/watch?v=A7vPE_5yWxE</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/A7vPE_5yWxE.m4a" length="15319977" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-A7vPE_5yWxE</guid>
+      <pubDate>Mon, 14 Dec 2026 17:02:39 GMT</pubDate>
+      <itunes:duration>00:15:47</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>IndyDevDan - Dec 14 | Engineers... Don&apos;t Get EXPLOITED: My Post Quantum Cryptography Guide</title>
+      <description>IndyDevDan: Engineers... Anthropic and OpenAI just cracked the fabric of modern software security. They won&apos;t tell us what their models found, but every major tech company unanimously issued one urgent warning: migrate to post quantum cryptography immediately.
+
+🔥 Attackers are already harvesting your encrypted traffic right now to decrypt it later. The timeline didn&apos;t stay at 2029. Frontier AI models are finding flaws in classical encryption today, and what frontier models can do today, cheap workhorse models will do tomorrow. Don&apos;t get exploited. Move at agentic speed.
+
+🎥 VIDEO REFERENCES
+• Post-Quantum Cryptography Migrator FREE Skill: https://github.com/disler/post-quantum-cryptography-migrator
+• My M5 Ultra 512GB Mac Studio STATS: https://youtu.be/NiFJ-ooQJIo
+
+🏭 GET THE POST-QUANTUM TINY SOFTWARE FACTORY
+https://agenticengineer.com/infinite-agentic-engineering?y=rOdwPZjrRAQ
+
+🚀 In this video, IndyDevDan gives you the full post quantum migration guide. We break down why classical RSA and ell</description>
+      <link>https://www.youtube.com/watch?v=rOdwPZjrRAQ</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/indydevdan-audio/rOdwPZjrRAQ.m4a" length="26455617" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-rOdwPZjrRAQ</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:19 GMT</pubDate>
+      <itunes:duration>00:27:16</itunes:duration>
+      <itunes:author>IndyDevDan</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Nate Herk - Dec 13 | 15 Mind Blowing Ways to Use Claude in 2027</title>
       <description>Nate Herk: 6 FREE Clay skills to land your first clients: https://dub.sh/4HTmLIR

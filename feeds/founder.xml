@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:02:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:01:59 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210</url>
       <title>Founder Feed</title>
@@ -21,6 +21,30 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Alex Hormozi - Dec 14 | Business Isn&apos;t Hard. It&apos;s Misunderstood.</title>
+      <description>Alex Hormozi: Download your free scaling roadmap here: https://link.acquisition.com/roadmap-mozi6
+
+If you’re new to my channel, my name is Alex Hormozi. I’m the founder and managing partner of Acquisition.com. It’s a family office, which is just a formal way of saying we invest our own money into companies. Our 10 portfolio companies bring in over $250,000,000+ per year. Our ownership stake varies between 20% and 100% of them. Given this is a YT channel, and anyone can claim anything, I’ll give you some stuff you can google to verify below.
+
+How I got here…
+
+21: Graduated Vanderbilt in 3 years Magna Cum Laude, and took a fancy consulting job.
+23 yrs old: Left my fancy consulting job to start a business (a gym).
+24 yrs old: Opened 5 gym locations.
+26 yrs old: Closed down 6th gym. Lost everything. 
+26 yrs old: Got back to launching gyms (launched 33). Then, lost everything for a 2nd time. 
+26 yrs old: In desperation, started licensing model as a hail mary. It worked. 
+27 yrs old: &quot;Gym Launch&quot; does $3M</description>
+      <link>https://www.youtube.com/watch?v=tHSsOquoU5U</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/alex-hormozi-audio/tHSsOquoU5U.m4a" length="36903415" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-tHSsOquoU5U</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:05 GMT</pubDate>
+      <itunes:duration>00:38:02</itunes:duration>
+      <itunes:author>Alex Hormozi</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Codie Sanchez - Dec 13 | The System I Use to Create $1M Ideas</title>
       <description>Codie Sanchez: Free Boring Business Scorecard: find the right boring business for you → https://bizee.com/codie?utm_source=codie-sanchez&amp;utm_medium=organic&amp;utm_campaign=yt_dec_2026_1 then form your LLC with Bizee (starts at $0 + state fees).
@@ -534,56 +558,6 @@ Call Notes Skill: https://acquisition.com/call-notes-skill
       <pubDate>Mon, 16 Nov 2026 22:13:05 GMT</pubDate>
       <itunes:duration>03:21:45</itunes:duration>
       <itunes:author>Alex Hormozi</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Y Combinator - Nov 14 | The Rise Of AI Coworkers</title>
-      <description>Y Combinator: At SpaceXSI, Lauren Tan and Roman Ugarte are on the core team that took Grok Bot from first line of code to launch in seven weeks. 
-
-It lets you spin up AI teammates with their own identities and logins, and they just keep working in the background. Their marketing team gave a bot its own ad budget. Lauren built an entire feature with her bot in one Slack thread without ever opening Cursor. 
-
-They joined us on the Lightcone to talk about what it’s actually like working next to bots every day, and how the hard part is shifting from doing the work to figuring out what to do and why.
-
-Apply to Y Combinator: https://www.ycombinator.com/apply
-Work at a startup: https://www.ycombinator.com/jobs
-
-Try Grok Bot here: https://bit.ly/4tj7bpv
-
-Chapters:
-
-00:00 — Intro
-03:36 — Giving Bots Real Jobs
-06:49 — One Bot or a Team of Specialists
-10:39 — Sharing Bots Across the Company
-14:46 — Identity and Permissions for AI Coworkers
-18:37 — Bot-to-Bot Collaboration and Trust
-22:35 — The Workflow Behind 4</description>
-      <link>https://www.youtube.com/watch?v=y1-9yeYLJUo</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/y1-9yeYLJUo.m4a" length="58315159" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-y1-9yeYLJUo</guid>
-      <pubDate>Sat, 14 Nov 2026 23:21:16 GMT</pubDate>
-      <itunes:duration>01:00:06</itunes:duration>
-      <itunes:author>Y Combinator</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Strange Parts - Nov 14 | How the Chevy Bolt is Made</title>
-      <description>Strange Parts: Thank you to  @GeneralMotors  for sponsoring this video, and showing us all the things they do to innovate while keeping their workers safe.
-How do you do go from a bare sheet metal car body to a finished electric vehicle you can drive off the line? General Motors let me into their Fairfax Assembly Plant in Kansas City, Kansas, where they build the Chevy Bolt. We got to see the entire process, starting from blank sheet metal to a finished car. In this second part, we&apos;ll take the finished body through paint and final assembly, before taking on a test drive!
-
-If you missed part 1, you can watch it here: https://youtu.be/HpTq9XRGzh8
-
-If your company builds something genuinely interesting - whether it&apos;s a factory, a lab, a workshop, or a manufacturing process you&apos;d love to share with the world - we&apos;d love to hear from you.  Go to http://strangeparts.com/story
-
-Get exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/s</description>
-      <link>https://www.youtube.com/watch?v=Y10q9EQp2NU</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/strange-parts-audio/Y10q9EQp2NU.m4a" length="44945077" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-Y10q9EQp2NU</guid>
-      <pubDate>Sat, 14 Nov 2026 19:14:57 GMT</pubDate>
-      <itunes:duration>00:46:19</itunes:duration>
-      <itunes:author>Strange Parts</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
