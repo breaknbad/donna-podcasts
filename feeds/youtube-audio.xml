@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:01:59 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:00:33 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -1517,33 +1517,6 @@ Making money online with Claude AI doesn&apos;t start with a team of agents or s
       <pubDate>Mon, 16 Nov 2026 13:25:09 GMT</pubDate>
       <itunes:duration>00:18:17</itunes:duration>
       <itunes:author>Nate Herk</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>David Ondrej - Nov 15 | I Reverse-Engineered Grok Bot and Made It Free</title>
-      <description>David Ondrej: 🔥 Get Your Own VPS: https://hostinger.com/davidondrej
-
-Cloudroom: https://cloudroom.dev/try/yt-i-reverse-engineered-grok-bot-and-made-it-free 
-
-I&apos;M HIRING! See open positions: https://www.davidondrej.com/hiring
-
-SuperBot (open-source Grok Bot): https://github.com/davidondrej/superbot
-
-Join New Society today: https://www.skool.com/new-society
-
-Follow me on Instagram - https://www.instagram.com/davidondrej1/
-Follow me on Twitter - https://x.com/DavidOndrej1
-
-Subscribe if you&apos;re serious about AI.
-
-In this video David Ondrej shows how to build your own open source version of Grok Bot by reverse engineering it and using Claude Code and Cloudroom with Opus 5.5 to build it from scratch in Rust, and self-host it on your own VPS.</description>
-      <link>https://www.youtube.com/watch?v=7-Tj5qaOUbc</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/david-ondrej-audio/7-Tj5qaOUbc.m4a" length="55220463" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-7-Tj5qaOUbc</guid>
-      <pubDate>Sun, 15 Nov 2026 23:15:15 GMT</pubDate>
-      <itunes:duration>00:56:54</itunes:duration>
-      <itunes:author>David Ondrej</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
