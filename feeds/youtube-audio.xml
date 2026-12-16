@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:00:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:01:54 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -21,6 +21,65 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Cole Medin - Dec 15 | Why AI Agents Break in Production (And How to Make Them Unbreakable)</title>
+      <description>Cole Medin: Evals are just unit tests for your agents. That&apos;s the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing.
+
+(Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face being blurry every once and a while for a split second!)
+
+The real signal is what happens in production, sometimes weeks later: did the PR actually get merged, did the ticket actually get resolved? We get into when you really need durable execution (and when you don&apos;t yet), how orchestration and agent memory fit together, and the simple setup that lets your agents improve themselves!
+
+Thanks to Inngest for sponsoring this interview!
+https://inngest.link/cole-medin-yt
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- The full AI Software Factory bootcamp is available in Dynamous:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- Inngest is open source (GitHub):
+https://github.com/inngest/inngest
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+0:00</description>
+      <link>https://www.youtube.com/watch?v=doT2Ngir3KA</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/doT2Ngir3KA.m4a" length="40633184" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-doT2Ngir3KA</guid>
+      <pubDate>Tue, 15 Dec 2026 22:23:26 GMT</pubDate>
+      <itunes:duration>00:41:52</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nate Herk - Dec 15 | I Tested ChatGPT&apos;s Skydive. What You Need to Know.</title>
+      <description>Nate Herk: FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=skydive&amp;sl=yt_skydive
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+My FREE resources: https://www.skool.com/ai-automation-society/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+I had Skydive build a city in Codex, paint my face in Canva, and put it on a billboard inside the game. I also had it analyze my last five YouTube videos to see when letting AI control my Mac by voice actually saves time.
+
+Sponsorship Inquiries:
+📧 nate@smoothmedia.co
+
+Connect with me:
+https://www.linkedin.com/in/nateherkelman/
+https://x.com/nateherk
+https://www.instagram.com/</description>
+      <link>https://www.youtube.com/watch?v=eDxivJuAP6k</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/eDxivJuAP6k.m4a" length="21957268" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-eDxivJuAP6k</guid>
+      <pubDate>Tue, 15 Dec 2026 15:57:46 GMT</pubDate>
+      <itunes:duration>00:22:38</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Nate Herk - Dec 14 | The AI Business I&apos;d Start in 2027 With $0</title>
       <description>Nate Herk: FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=ai-services-opportunity-2027&amp;sl=yt_ai-services-opportunity-2027

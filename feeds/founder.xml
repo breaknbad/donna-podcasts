@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:00:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:01:54 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210</url>
       <title>Founder Feed</title>
@@ -21,6 +21,35 @@
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Y Combinator - Dec 15 | How DoorDash Is Building For The Agentic Era</title>
+      <description>Y Combinator: DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations in two weeks that would once have taken a team an entire quarter.
+
+In this conversation from Startup School Taipei, co-founder Andy Fang joins Garry to talk about how DoorDash found an edge against Uber by focusing on suburban customers and restaurant choice, and why he thinks the lean startup playbook needs to change. 
+
+https://doordash.com
+
+Chapters:
+00:00 — The website built in 45 minutes that became DoorDash
+04:27 — Learning from failure, trusting your gut
+08:17 — Betting on the suburbs
+11:38 — Customer obsession vs. copying competitors
+14:48 — Test demand before you scale
+17:55 — How AI is changing engineering at DoorDash
+21:00 — Smaller teams, bigger token budgets
+24:00 — AI ROI and build vs. buy
+27:03 — DoorDash’s approach to AI ordering agents
+
+Apply to Y Combinator: https://www.ycombinator.com/apply</description>
+      <link>https://www.youtube.com/watch?v=cg-hhrSNXtg</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/y-combinator-audio/cg-hhrSNXtg.m4a" length="28504143" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-cg-hhrSNXtg</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:13 GMT</pubDate>
+      <itunes:duration>00:29:22</itunes:duration>
+      <itunes:author>Y Combinator</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Alex Hormozi - Dec 14 | Business Isn&apos;t Hard. It&apos;s Misunderstood.</title>
       <description>Alex Hormozi: Download your free scaling roadmap here: https://link.acquisition.com/roadmap-mozi6
