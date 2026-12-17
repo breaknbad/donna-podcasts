@@ -9,7 +9,8 @@ Learning from the Watch app (feedback.json and saved.json, written by watch_stor
 through Wit's /api/watch/* routes):
   - thumbed-down and watched videos are dropped
   - a channel with 3+ downs is dropped; fewer downs lower that channel and its category
-  - long videos watched to the end raise that channel and category a little
+  - long videos watched to the end raise that channel and category a little; a
+    "Learned something" watch counts double and counts at any length
   - saved links go on top as category "Saved", kept ones (Keep button) first; kept
     items never age out and are not dropped for watched or down
 Every item's "why" line is written by Claude in one batched call per build (cached per
@@ -300,7 +301,8 @@ def saved_items():
 
 
 def feedback_weights(fb, seen, src_by_ch, dur_cache):
-    """Per-channel and per-category multipliers from downs (lower) and long full watches (a bit higher)."""
+    """Per-channel and per-category multipliers from downs (lower) and watches (a bit higher,
+    learn more than fun)."""
     ch_w, cat_w = {}, {}
     down_by_ch = dict((k, int(v)) for k, v in fb.get("down_channels", {}).items())
     # A video thumbs-down counts against its channel even if the app left channel_id out.
@@ -318,12 +320,25 @@ def feedback_weights(fb, seen, src_by_ch, dur_cache):
         cat = src_by_ch.get(ch, {}).get("category")
         if cat:
             cat_w[cat] = cat_w.get(cat, 1.0) * (0.95 ** n)
+    # "Learned something" counts double and counts at any length; "Just fun" (or an old
+    # Done with no kind) counts once, and only for long watches.
+    kinds = {}
+    for ev in fb.get("events", []):
+        if ev.get("type") == "watched":
+            kinds[ev.get("id")] = ev.get("kind") or ""
     long_watch = {}
     for vid in set(fb.get("watched", [])):
         secs = dur_cache.get(vid)
         ch = seen.get(vid)
-        if ch and secs and secs >= 20 * 60:
-            long_watch[ch] = long_watch.get(ch, 0) + 1
+        if not ch:
+            continue
+        long_one = bool(secs and secs >= 20 * 60)
+        if kinds.get(vid) == "learn":
+            n = 2 if long_one else 1
+        else:
+            n = 1 if long_one else 0
+        if n:
+            long_watch[ch] = long_watch.get(ch, 0) + n
     for ch, n in long_watch.items():
         ch_w[ch] = ch_w.get(ch, 1.0) * min(1.2, 1 + 0.05 * n)
         cat = src_by_ch.get(ch, {}).get("category")

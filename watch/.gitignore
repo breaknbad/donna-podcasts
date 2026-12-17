@@ -6,3 +6,5 @@ saved.json
 .state.lock
 .rebuild.lock
 .rebuild-pending
+history.json
+takeaways.log

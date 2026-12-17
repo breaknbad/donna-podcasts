@@ -1,16 +1,21 @@
 {
-  "updated": "2026-12-17T19:28:13Z",
+  "updated": "2026-12-17T20:26:43Z",
   "items": [
     {
       "id": "mY9lemOtqmU",
       "title": "The latest from our biology team",
       "channel": "Anthropic",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
-      "category": "AI",
+      "category": "Saved",
       "published": "2026-12-17T17:24:23Z",
       "thumb": "https://i.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
       "minutes": 10,
-      "why": "Hear how Anthropic's biology team is putting Claude to work on research, ahead of a major announcement."
+      "why": "Hear how Anthropic's biology team is putting Claude to work on research, ahead of a major announcement.",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "published_known": true,
+      "saved_at": "2026-12-17T20:01:42+00:00",
+      "kept": true
     },
     {
       "id": "CwIWk3SXcvw",
@@ -91,7 +96,7 @@
     },
     {
       "id": "yrnQaijeZJc",
-      "title": "Chess Final Boss (He's Back)",
+      "title": "Magnus Carlsen Has Returned (It's Terrifying)",
       "channel": "GothamChess",
       "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
       "category": "Chess",
@@ -156,6 +161,17 @@
       "why": "How the Battle of Madrid stopped Franco's quick 1936 victory and shaped the rest of the Spanish Civil War."
     },
     {
+      "id": "PZLC3WKuvK8",
+      "title": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
+      "channel": "Cole Medin",
+      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "category": "AI",
+      "published": "2026-12-17T01:00:10Z",
+      "thumb": "https://i.ytimg.com/vi/PZLC3WKuvK8/hqdefault.jpg",
+      "minutes": 13,
+      "why": "Why faster AI coding rarely turns into shipped apps, and what actually gets a project across the finish line."
+    },
+    {
       "id": "COi3px3Y33g",
       "title": "I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them)",
       "channel": "Nate Herk",
@@ -165,6 +181,17 @@
       "thumb": "https://i.ytimg.com/vi/COi3px3Y33g/hqdefault.jpg",
       "minutes": 8,
       "why": "What happened when Claude was told to make no mistakes 100 times, and why that instruction backfires."
+    },
+    {
+      "id": "doT2Ngir3KA",
+      "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+      "channel": "Cole Medin",
+      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "category": "AI",
+      "published": "2026-12-15T22:23:26Z",
+      "thumb": "https://i.ytimg.com/vi/doT2Ngir3KA/hqdefault.jpg",
+      "minutes": 42,
+      "why": "Inngest's founder on treating agent evals like unit tests and using durable execution so agents survive production failures."
     },
     {
       "id": "AllWWwExd4s",
@@ -418,17 +445,6 @@
       "thumb": "https://i.ytimg.com/vi/kVrbqGu1NQM/hqdefault.jpg",
       "minutes": 24,
       "why": "How Ollama stayed a 16-person team while serving 10 million developers, and what lean building looks like."
-    },
-    {
-      "id": "WsdgTvE8N4A",
-      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
-      "channel": "Two Minute Papers",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "category": "AI",
-      "published": "2026-12-16T10:26:22Z",
-      "thumb": "https://i.ytimg.com/vi/WsdgTvE8N4A/hqdefault.jpg",
-      "minutes": 8,
-      "why": "Covers DeepSeek's new V4.1 Flash model release, drawing on the official release notes and early user reports."
     },
     {
       "id": "W0xK2jxiIx4",
