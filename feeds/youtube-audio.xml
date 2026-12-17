@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:01:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:01:48 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -21,6 +21,26 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Nate Herk - Dec 16 | I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them)</title>
+      <description>Nate Herk: FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=make-no-mistakes&amp;sl=yt_make-no-mistakes
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=make-no-mistakes&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+My FREE resources: https://www.skool.com/ai-automation-society/about?el=make-no-mistakes&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+I told Claude Code to make no mistakes 100 times in a row. Same prompt every round: add one new feature to a simple gym tracker app, make no mistakes, then confirm everything works and list any problems you found. A second Claude checked every claim against what the app could actually do. For a long time the reports were honest. Then it started hiding the</description>
+      <link>https://www.youtube.com/watch?v=COi3px3Y33g</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/COi3px3Y33g.m4a" length="8080592" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-COi3px3Y33g</guid>
+      <pubDate>Wed, 16 Dec 2026 14:12:24 GMT</pubDate>
+      <itunes:duration>00:08:20</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Cole Medin - Dec 15 | Why AI Agents Break in Production (And How to Make Them Unbreakable)</title>
       <description>Cole Medin: Evals are just unit tests for your agents. That&apos;s the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing.
@@ -1499,82 +1519,6 @@ In this video I break down the five jobs you used to do yourself in every sessio
       <guid isPermaLink="false">yt-8Pg6G5h05hk</guid>
       <pubDate>Tue, 17 Nov 2026 13:26:00 GMT</pubDate>
       <itunes:duration>00:09:40</itunes:duration>
-      <itunes:author>Nate Herk</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Cole Medin - Nov 16 | 5 Types of AI Software Factories Clearly Explained</title>
-      <description>Cole Medin: AI software factories are all the rage right now, but there&apos;s a lot of confusion about what they actually are. Here are the five most common types with the pros and cons of each, so you can find the right balance of control and autonomy for what you&apos;re building!
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-- Thank you to LangChain for sponsoring this video! Try LangSmith with $50 in credit using my code ColeM:
-https://www.langchain.com/referral/cole-medin?utm_medium=creator&amp;utm_source=youtube&amp;utm_campaign=q3-2026_cole-medin-integrated-1_aw
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-- Join me for the live AI Software Factory bootcamp in Dynamous on Dec 2:
-https://dynamous.ai/ai-software-factory-bootcamp
-
-- The AI Software Factory (open source):
-https://github.com/coleam00/ai-software-factory
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-0:00 The 5 Types of AI Software Factories
-1:02 What a Software Factory Actually Is
-2:50 1. The Dark Factory
-4:57 LangChain (Sponsor)
-6:18 2. The Fleet Factory
-7:50 How Much Human in the Loop?
-10:11 3</description>
-      <link>https://www.youtube.com/watch?v=r5iPi8RL7A8</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/r5iPi8RL7A8.m4a" length="19244860" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-r5iPi8RL7A8</guid>
-      <pubDate>Mon, 16 Nov 2026 23:51:15 GMT</pubDate>
-      <itunes:duration>00:19:50</itunes:duration>
-      <itunes:author>Cole Medin</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>IndyDevDan - Nov 16 | Fable 5.2 is CRACKED but THIS goes BEYOND THE MODEL</title>
-      <description>IndyDevDan: Fable 5.2 just dropped and most engineers DON&apos;T need it. Everyone has access to the same frontier intelligence. The model is NOT your edge. The system you build around the model is.
-
-One super agent that does everything is a myth. Sub-agents hit a ceiling. Agent swarms burn more money than they make. The real multi-agent sweet spot? Small agent teams.
-
-🚀 Phase 3 PRE-LAUNCH IS LIVE (What if your agents never stopped?)
-https://agenticengineer.com/infinite-agentic-engineering?y=hYIymEMB9x4
-
-🔥 In Tiny Software Factories (TSF) Lesson 3, IndyDevDan breaks down small agent teams: a handful of specialized agents, each owning one kind of work, led by a single orchestrator. Picture two agents on the same model. One is generic, with default tools and a context window stuffed with every problem. The other has focused tools, focused context, and a focused system prompt loaded with your team&apos;s rules and expertise. The focused agent wins every time, the same way a focused engineer wins.
-
-⚡ Quick Fa</description>
-      <link>https://www.youtube.com/watch?v=hYIymEMB9x4</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/indydevdan-audio/hYIymEMB9x4.m4a" length="26085791" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-hYIymEMB9x4</guid>
-      <pubDate>Mon, 16 Nov 2026 14:00:02 GMT</pubDate>
-      <itunes:duration>00:26:53</itunes:duration>
-      <itunes:author>IndyDevDan</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Nate Herk - Nov 16 | The SIMPLEST Way To Make Money Online With Claude AI in 2026</title>
-      <description>Nate Herk: My FREE resources: https://www.skool.com/ai-automation-society/about?el=simplest-way-claude&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
-FREE Scrollcraft Website Design Skill: https://app.aiautomationsociety.ai/optin/scrollcraft/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=simplest-way-claude&amp;sl=yt_simplest-way-claude
-How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=simplest-way-claude&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
-
-My Tools💻
-FREE MONTH of Glaido: https://get.glaido.com/nate
-Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
-
-Making money online with Claude AI doesn&apos;t start with a team of agents or some huge AI system. The simplest way I know in 2026 is way smaller: 4 steps where you pick one type of client, let Claude build the thing they already pay for, and get paid as you learn more. I&apos;ll build one live in a couple of prompts and show you t</description>
-      <link>https://www.youtube.com/watch?v=XSehihyKFqw</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/XSehihyKFqw.m4a" length="17743562" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-XSehihyKFqw</guid>
-      <pubDate>Mon, 16 Nov 2026 13:25:09 GMT</pubDate>
-      <itunes:duration>00:18:17</itunes:duration>
       <itunes:author>Nate Herk</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>

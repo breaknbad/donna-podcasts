@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/founder.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:01:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:01:48 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/founder.png?v=20261210</url>
       <title>Founder Feed</title>
@@ -537,56 +537,6 @@ If we haven&apos;t met, I build and buy businesses and help you make money. I us
       <pubDate>Wed, 18 Nov 2026 15:00:24 GMT</pubDate>
       <itunes:duration>00:54:19</itunes:duration>
       <itunes:author>Y Combinator</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Alex Hormozi - Nov 16 | The Most Valuable Sales Training You’ll Ever Watch - $100M Sales Team</title>
-      <description>Alex Hormozi: $1M+ Business Owners: Build a sales team that closes without you: https://link.acquisition.com/sales-workshop-masterclass
-
------------------------
-  Free Tools
------------------------
-
-Download your free scaling roadmap here: https://link.acquisition.com/roadmap-yt-sales
-
-BANT Coach Skill: https://acquisition.com/bant-coach-skill
-
-Call Notes Skill: https://acquisition.com/call-notes-skill
-
------------------------
- Timestamps
------------------------
-
-0:00 - Intro
-
-1:10 - Section 1: Sales Strategy
-3:07 - The Top 0.01% Handbook
-8:09 - The Roadmap
-
-10:18 - Section 2: Sales Recruitment
-10:27 - What You Need
-1:15:01 - Who to Look For
-1:36:17 - How to Build the Machine
-1:48:26 - How to Feed the Machine
-
-1:55:03 - Section 3: Sales Training
-1:55:33 - Stranger to SDR: 14-Day Bootcamp
-2:05:29 - When to Ramp
-2:08:26 - When to Cut
-2:11:19 - Career Path: Roles + Perks
-2:15:36 - Career Path: Promotion
-2:16:25 - SDR to Closer
-2:18:32 - Ramping Closers
-
-2:20:37 - Section 4: Sales Management
-2:21:26 - C</description>
-      <link>https://www.youtube.com/watch?v=oVPXgRs0IdI</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/alex-hormozi-audio/oVPXgRs0IdI.m4a" length="195774755" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-oVPXgRs0IdI</guid>
-      <pubDate>Mon, 16 Nov 2026 22:13:05 GMT</pubDate>
-      <itunes:duration>03:21:45</itunes:duration>
-      <itunes:author>Alex Hormozi</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/curious.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:01:54 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:01:48 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/curious.png?v=20261210</url>
       <title>Curious Feed</title>
@@ -21,6 +21,31 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Wendover Productions - Dec 16 | China’s Growing Influence in the Amazon</title>
+      <description>Wendover Productions: Get Nebula using my link for 50% off an annual subscription: https://go.nebula.tv/wendover
+
+Instagram: http://Instagram.com/sam.from.wendover
+Twitter: http://www.Twitter.com/WendoverPro
+Sponsorship Enquiries: wendover@standard.tv
+Other emails: sam@wendover.productions
+Reddit: http://Reddit.com/r/WendoverProductions
+
+Writing by Sam Denby
+Editing by Alexander Williard
+Animation by Gabriel Ferreras and Kate Rusher
+Design by Jasmine Wei
+Sound by Manni Simon and Dony Bullen
+Thumbnail by Simon Buckmaster</description>
+      <link>https://www.youtube.com/watch?v=s03YMVDpryA</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/wendover-audio/s03YMVDpryA.m4a" length="18745416" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-s03YMVDpryA</guid>
+      <pubDate>Wed, 16 Dec 2026 16:30:09 GMT</pubDate>
+      <itunes:duration>00:19:19</itunes:duration>
+      <itunes:author>Wendover Productions</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Kurzgesagt - Dec 15 | The Most Terrifying Virus on Earth</title>
       <description>Kurzgesagt: Sources &amp; further reading:
