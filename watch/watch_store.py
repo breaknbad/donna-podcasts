@@ -608,7 +608,8 @@ def save_link(body):
     url = str(body.get("url") or "").strip()
     if not url:
         return 400, {"ok": False, "error": "need url"}
-    item = resolve(url, (body.get("title") or "").strip() or None)
+    title = re.sub(r"\s+[-|]\s+YouTube$", "", (body.get("title") or "").strip())  # Safari tab titles end in " - YouTube"
+    item = resolve(url, title or None)
     item["saved_at"] = _ts(body.get("ts"))
     if not item.get("published_known"):
         item["published"] = item["saved_at"]
