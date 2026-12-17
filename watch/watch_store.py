@@ -1,0 +1,330 @@
+#!/usr/bin/python3
+"""Watch feed state: thumbs-downs, watches and saved links from the Watch iPad app.
+
+Used by Wit's /api/watch/* routes (jarvis/watch_feed.py loads this file) and by
+build_watch.py. Two private files live next to it (gitignored, never published):
+
+  feedback.json  {"down": [id], "watched": [id], "down_channels": {channel_id: n},
+                  "channel_names": {channel_id: name}, "events": [{type, id, channel_id, channel, ts}]}
+  saved.json     {"items": [feed item, ...]}   newest first, same shape as watch.json items
+                  plus "url", "kind" ("youtube" | "x" | "web") and "saved_at".
+
+Both processes that answer the routes (Brain and the health inbox) can write, so
+every read-modify-write holds an exclusive file lock.
+"""
+import fcntl
+import hashlib
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.parse
+import urllib.request
+from contextlib import contextmanager
+from datetime import datetime, timedelta, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+FEEDBACK = os.path.join(HERE, "feedback.json")
+SAVED = os.path.join(HERE, "saved.json")
+LOCK = os.path.join(HERE, ".state.lock")
+REBUILD = os.path.join(HERE, "rebuild_soon.py")
+SAVED_DAYS = 30
+MAX_EVENTS = 2000
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Safari/605.1.15"
+
+
+def _now_iso():
+    return datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def _load(path, default):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def _save(path, data):
+    tmp = path + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+    os.replace(tmp, path)
+
+
+@contextmanager
+def _locked():
+    with open(LOCK, "a") as lf:
+        fcntl.flock(lf, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(lf, fcntl.LOCK_UN)
+
+
+def load_feedback():
+    fb = _load(FEEDBACK, {})
+    fb.setdefault("down", [])
+    fb.setdefault("watched", [])
+    fb.setdefault("down_channels", {})
+    fb.setdefault("channel_names", {})
+    fb.setdefault("events", [])
+    return fb
+
+
+# ---------------------------------------------------------------- feedback
+
+def record_feedback(body):
+    """POST /api/watch/feedback. Returns (status, reply)."""
+    typ = str(body.get("type") or "").strip()
+    vid = str(body.get("id") or "").strip()
+    if typ not in ("down", "watched", "undown") or not vid:
+        return 400, {"ok": False, "error": "need type down|watched|undown and id"}
+    ch = str(body.get("channel_id") or "").strip()
+    name = str(body.get("channel") or "").strip()
+    ts = str(body.get("ts") or "") or _now_iso()
+    with _locked():
+        fb = load_feedback()
+        if not ch:  # the app may leave it out; look it up from what the build has seen
+            ch = _channel_for(vid) or ""
+        if typ == "down":
+            if vid not in fb["down"]:
+                fb["down"].append(vid)
+                if ch:
+                    fb["down_channels"][ch] = int(fb["down_channels"].get(ch, 0)) + 1
+        elif typ == "undown":
+            if vid in fb["down"]:
+                fb["down"].remove(vid)
+                if ch and int(fb["down_channels"].get(ch, 0)) > 0:
+                    fb["down_channels"][ch] = int(fb["down_channels"][ch]) - 1
+                    if fb["down_channels"][ch] <= 0:
+                        del fb["down_channels"][ch]
+        else:
+            if vid not in fb["watched"]:
+                fb["watched"].append(vid)
+        if ch and name:
+            fb["channel_names"][ch] = name
+        fb["events"].append({"type": typ, "id": vid, "channel_id": ch, "channel": name, "ts": ts})
+        fb["events"] = fb["events"][-MAX_EVENTS:]
+        _save(FEEDBACK, fb)
+    return 200, {"ok": True}
+
+
+def _channel_for(vid):
+    seen = _load(os.path.join(HERE, ".cache", "seen_channels.json"), {})
+    if vid in seen:
+        return seen[vid]
+    for it in _load(SAVED, {}).get("items", []):
+        if it.get("id") == vid:
+            return it.get("channel_id")
+    return None
+
+
+# ---------------------------------------------------------------- link resolving
+
+def _fetch(url, timeout=10, accept=None):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en"})
+    if accept:
+        req.add_header("Accept", accept)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(2_000_000).decode("utf-8", "replace")
+
+
+YT_ID = re.compile(r"(?:youtube\.com/(?:watch\?(?:.*&)?v=|shorts/|live/|embed/|v/)|youtu\.be/)([A-Za-z0-9_-]{11})")
+X_ID = re.compile(r"(?:twitter\.com|x\.com)/([A-Za-z0-9_]+)/status(?:es)?/(\d+)")
+
+
+def youtube_id(url):
+    m = YT_ID.search(url)
+    return m.group(1) if m else None
+
+
+def resolve(url, title=None):
+    """Turns any link into a feed item. Never raises; unresolvable links still get an item."""
+    url = url.strip()
+    if not re.match(r"https?://", url):
+        url = "https://" + url
+    try:
+        vid = youtube_id(url)
+        if vid:
+            return _resolve_youtube(vid, url, title)
+        m = X_ID.search(url)
+        if m:
+            return _resolve_x(m.group(1), m.group(2), url, title)
+        return _resolve_web(url, title)
+    except Exception as e:
+        print("watch resolve failed for %s: %s" % (url, e), file=sys.stderr)
+        m = X_ID.search(url)
+        if m:
+            return _item("x:" + m.group(2), title or "Post by @" + m.group(1), "@" + m.group(1),
+                         "x:" + m.group(1).lower(), None, "https://x.com/%s/status/%s" % m.groups(), "x")
+        host = urllib.parse.urlparse(url).netloc
+        return _item("web:" + hashlib.sha1(url.encode()).hexdigest()[:12], title or url, host, None,
+                     None, url, "web")
+
+
+def _item(iid, title, channel, channel_id, thumb, url, kind, minutes=None, desc=""):
+    return {
+        "id": iid,
+        "title": (title or "").strip()[:300],
+        "channel": channel or "",
+        "channel_id": channel_id or "",
+        "category": "Saved",
+        "published": _now_iso(),
+        "thumb": thumb,
+        "minutes": minutes,
+        "why": "",
+        "kind": kind,
+        "url": url,
+        "description": (desc or "").strip()[:600],
+    }
+
+
+def _resolve_youtube(vid, url, title):
+    o = json.loads(_fetch("https://www.youtube.com/oembed?format=json&url=" +
+                          urllib.parse.quote("https://www.youtube.com/watch?v=" + vid, safe="")))
+    return _item(vid, title or o.get("title"), o.get("author_name"), "",
+                 o.get("thumbnail_url") or "https://i.ytimg.com/vi/%s/hqdefault.jpg" % vid,
+                 "https://www.youtube.com/watch?v=" + vid, "youtube")
+
+
+def _resolve_x(handle, sid, url, title):
+    o = json.loads(_fetch("https://publish.twitter.com/oembed?omit_script=1&dnt=true&url=" +
+                          urllib.parse.quote("https://twitter.com/%s/status/%s" % (handle, sid), safe="")))
+    text = ""
+    m = re.search(r"<p[^>]*>(.*?)</p>", o.get("html", ""), re.S)
+    if m:
+        text = re.sub(r"<br\s*/?>", " ", m.group(1))
+        text = html.unescape(re.sub(r"<[^>]+>", "", text))
+        text = re.sub(r"\s+", " ", text).strip()
+        text = re.sub(r"\s*(?:https?://)?pic\.twitter\.com/\S+$", "", text)
+    who = o.get("author_name") or handle
+    short = text if len(text) <= 140 else text[:137].rsplit(" ", 1)[0] + "..."
+    # X gives bots no preview image (no og:image on x.com, none in oEmbed), so no thumb.
+    return _item("x:" + sid, title or short or "Post by %s" % who, "%s (@%s)" % (who, handle), "x:" + handle.lower(),
+                 None, "https://x.com/%s/status/%s" % (handle, sid), "x", desc=text)
+
+
+META = re.compile(r"<meta\s+[^>]*>", re.I)
+
+
+def _meta(page):
+    out = {}
+    for tag in META.findall(page[:400_000]):
+        k = re.search(r'(?:property|name)\s*=\s*["\']([^"\']+)["\']', tag, re.I)
+        v = re.search(r'content\s*=\s*["\']([^"\']*)["\']', tag, re.I)
+        if k and v:
+            out.setdefault(k.group(1).lower(), html.unescape(v.group(1)).strip())
+    return out
+
+
+def _resolve_web(url, title):
+    page = _fetch(url, accept="text/html,application/xhtml+xml")
+    m = _meta(page)
+    t = m.get("og:title") or m.get("twitter:title")
+    if not t:
+        tm = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
+        t = html.unescape(re.sub(r"\s+", " ", tm.group(1))).strip() if tm else url
+    host = urllib.parse.urlparse(url).netloc.removeprefix("www.")
+    img = m.get("og:image") or m.get("twitter:image")
+    if img:
+        img = urllib.parse.urljoin(url, img)
+    return _item("web:" + hashlib.sha1(url.encode()).hexdigest()[:12], title or t, m.get("og:site_name") or host,
+                 "web:" + host, img, m.get("og:url") or url, "web",
+                 desc=m.get("og:description") or m.get("description") or "")
+
+
+# ---------------------------------------------------------------- saved links
+
+def save_link(body):
+    """POST /api/watch/save. Returns (status, reply)."""
+    url = str(body.get("url") or "").strip()
+    if not url:
+        return 400, {"ok": False, "error": "need url"}
+    item = resolve(url, (body.get("title") or "").strip() or None)
+    item["saved_at"] = str(body.get("ts") or "") or _now_iso()
+    item["published"] = item["saved_at"]
+    item["why"] = _fallback_why(item)
+    with _locked():
+        data = _load(SAVED, {"items": []})
+        items = [it for it in data.get("items", []) if it.get("id") != item["id"]]
+        items.insert(0, item)
+        data["items"] = items[:500]
+        _save(SAVED, data)
+    rebuild_soon()
+    return 200, {"ok": True, "item": public(item)}
+
+
+def _fallback_why(item):
+    who = item.get("channel") or "the web"
+    return "You saved this from %s." % who
+
+
+def public(item):
+    """Feed item as the app sees it (drops the build-only description)."""
+    return {k: v for k, v in item.items() if k != "description"}
+
+
+def recent_saved(days=SAVED_DAYS):
+    """Saved items from the last `days` days, newest first, minus ones marked watched or down."""
+    fb = load_feedback()
+    gone = set(fb["down"]) | set(fb["watched"])
+    cutoff = datetime.now(timezone.utc) - timedelta(days=days)
+    out = []
+    for it in _load(SAVED, {}).get("items", []):
+        try:
+            when = datetime.fromisoformat(str(it.get("saved_at")).replace("Z", "+00:00"))
+            if when.tzinfo is None:
+                when = when.replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if when >= cutoff and it.get("id") not in gone:
+            out.append((when, it))
+    out.sort(key=lambda x: x[0], reverse=True)
+    return [it for _, it in out]
+
+
+def update_saved(items_by_id):
+    """build_watch.py writes back what it filled in (minutes, channel_id, why)."""
+    with _locked():
+        data = _load(SAVED, {"items": []})
+        for it in data.get("items", []):
+            new = items_by_id.get(it.get("id"))
+            if new:
+                it.update(new)
+        _save(SAVED, data)
+
+
+def list_saved():
+    """GET /api/watch/saved."""
+    return 200, {"items": [public(it) for it in recent_saved()]}
+
+
+def rebuild_soon():
+    """Kick off a separate rebuild + push of watch.json (rebuild_soon.py coalesces bursts)."""
+    try:
+        subprocess.Popen(["/usr/bin/python3", REBUILD], stdin=subprocess.DEVNULL,
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                         start_new_session=True, close_fds=True, cwd=HERE)
+    except Exception as e:
+        print("watch rebuild kick failed: %s" % e, file=sys.stderr)
+
+
+# ---------------------------------------------------------------- one entry point for both servers
+
+def handle(method, path, body=None):
+    """Answers /api/watch/*. Returns (status, json-able dict)."""
+    p = path.split("?", 1)[0].rstrip("/")
+    try:
+        if method == "POST" and p == "/api/watch/feedback":
+            return record_feedback(body or {})
+        if method == "POST" and p == "/api/watch/save":
+            return save_link(body or {})
+        if method == "GET" and p == "/api/watch/saved":
+            return list_saved()
+    except Exception as e:
+        print("watch route %s %s failed: %s" % (method, p, e), file=sys.stderr)
+        return 500, {"ok": False, "error": str(e)}
+    return 404, {"ok": False, "error": "unknown watch route"}

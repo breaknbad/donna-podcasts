@@ -5,9 +5,14 @@ Reads watch/sources.json (channels) and watch/feedback.json (optional), pulls ea
 channel's RSS feed, drops Shorts and obvious clickbait, scores and ranks, then writes
 watch/watch.json. Publishing (git commit + push) is done by watch/cron-watch.sh.
 
-feedback.json format (all keys optional):
-  {"down": [videoId], "watched": [videoId], "down_channels": {channelId: count}}
-A thumbs-down on a video also counts against its channel. 3+ downs on a channel weights it down.
+Learning from the Watch app (feedback.json and saved.json, written by watch_store.py
+through Wit's /api/watch/* routes):
+  - thumbed-down and watched videos are dropped
+  - a channel with 3+ downs is dropped; fewer downs lower that channel and its category
+  - long videos watched to the end raise that channel and category a little
+  - saved links go on top as category "Saved"
+Every item's "why" line is written by Claude in one batched call per build (cached per
+video, so only new items cost anything); on failure the old plain line is kept.
 """
 import json
 import math
@@ -20,6 +25,9 @@ import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import watch_store  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SOURCES = os.path.join(HERE, "sources.json")
 FEEDBACK = os.path.join(HERE, "feedback.json")
@@ -27,6 +35,8 @@ OUT = os.path.join(HERE, "watch.json")
 CACHE_DIR = os.path.join(HERE, ".cache")
 DUR_CACHE = os.path.join(CACHE_DIR, "durations.json")
 SEEN_CACHE = os.path.join(CACHE_DIR, "seen_channels.json")
+WHY_CACHE = os.path.join(CACHE_DIR, "why.json")
+CLAUDE = "/opt/homebrew/bin/claude"
 YTDLP = "/opt/homebrew/bin/yt-dlp"
 
 WINDOW_DAYS = 21
@@ -119,12 +129,14 @@ def pull_rss(src):
         href = link.get("href", "") if link is not None else ""
         stats = e.find("media:group/media:community/media:statistics", NS)
         views = int(stats.get("views", "0")) if stats is not None else None
+        desc = e.findtext("media:group/media:description", default="", namespaces=NS) or ""
         items.append({
             "id": vid,
             "title": (e.findtext("a:title", default="", namespaces=NS) or "").strip(),
             "published": e.findtext("a:published", default="", namespaces=NS),
             "href": href,
             "views": views,
+            "desc": desc.strip()[:600],
         })
     return items
 
@@ -172,29 +184,162 @@ def length_fit(minutes):
     return 0.7  # multi-hour streams
 
 
+ABOUT_MATTHEW = (
+    "Matthew is CEO of BnB, a sports card company, and is building AI tools and a "
+    "card-sorting robot company. He likes AI, business and scaling, science and how "
+    "things work, history, chess and college football. He watches these while eating "
+    "and wants the time to be productive or at least semi-productive."
+)
+
+WHY_PROMPT = """%s
+
+For each video below, write ONE plain sentence (under 25 words) on why it is worth his time:
+the specific thing he would learn, see or be able to use. Work from the title, description
+and channel. Do not restate the category, the channel name or the length, and do not start
+with "This video". Be concrete, no hype, no dashes of any kind, no quotes around the line.
+
+Reply with ONLY a JSON object mapping each id to its sentence, nothing else.
+
+Videos:
+%s
+"""
+
+
+def clean_why(line):
+    line = re.sub(r"\s*[–—]\s*", ", ", str(line or "")).strip().strip('"').strip()
+    line = re.sub(r"\s+", " ", line)
+    if line and line[-1] not in ".!?":
+        line += "."
+    return line
+
+
+def write_whys(items, descs):
+    """One cheap Claude call for every item without a cached line. Returns {id: line}."""
+    cache = load_json(WHY_CACHE, {})
+    todo = [it for it in items if it["id"] not in cache]
+    if todo and os.path.exists(CLAUDE):
+        lines = []
+        for it in todo:
+            lines.append(json.dumps({
+                "id": it["id"], "title": it["title"], "channel": it["channel"],
+                "description": re.sub(r"\s+", " ", descs.get(it["id"], ""))[:400],
+            }, ensure_ascii=False))
+        prompt = WHY_PROMPT % (ABOUT_MATTHEW, "\n".join(lines))
+        try:
+            out = subprocess.run(
+                [CLAUDE, "-p", "--model", "haiku", "--max-turns", "1"],
+                input=prompt, capture_output=True, text=True, timeout=240,
+                # Same clean setup the launchd jobs (podcast curator) run claude with, so a
+                # rebuild started from Wit or a terminal doesn't inherit another login.
+                env={"HOME": os.path.expanduser("~"), "PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"},
+            ).stdout
+            m = re.search(r"\{.*\}", out, re.S)
+            got = json.loads(m.group(0)) if m else {}
+            n = 0
+            for it in todo:
+                line = clean_why(got.get(it["id"], ""))
+                if 20 <= len(line) <= 240:
+                    cache[it["id"]] = line
+                    n += 1
+            print("why lines: %d new from Claude, %d asked" % (n, len(todo)))
+        except Exception as e:
+            print("why lines failed, keeping plain ones: %s" % e, file=sys.stderr)
+    if len(cache) > 3000:
+        cache = dict(list(cache.items())[-3000:])
+    save_json(WHY_CACHE, cache)
+    return cache
+
+
+def video_details(vid):
+    """yt-dlp for one saved YouTube video: minutes, channel id, description."""
+    try:
+        out = subprocess.run(
+            [YTDLP, "--no-update", "--skip-download", "--no-warnings", "--print",
+             "%(duration)s\t%(channel_id)s\t%(channel)s\t%(description).500s",
+             "https://www.youtube.com/watch?v=" + vid],
+            capture_output=True, text=True, timeout=60,
+        ).stdout
+        d, ch, name, desc = (out.strip().split("\t", 3) + ["", "", "", ""])[:4]
+        res = {}
+        try:
+            res["minutes"] = max(1, int(round(float(d) / 60)))
+        except ValueError:
+            pass
+        if ch and ch != "NA":
+            res["channel_id"] = ch
+        if name and name != "NA":
+            res["channel"] = name
+        if desc and desc != "NA":
+            res["description"] = desc.replace("\\n", " ")[:600]
+        return res
+    except Exception as e:
+        print("yt-dlp details failed for %s: %s" % (vid, e), file=sys.stderr)
+        return {}
+
+
+def saved_items():
+    """Saved links from the last 30 days, with YouTube ones filled in by yt-dlp once."""
+    items = watch_store.recent_saved()
+    fill = [it for it in items if it.get("kind") == "youtube" and not it.get("minutes")]
+    if fill and os.path.exists(YTDLP):
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            got = dict(zip([it["id"] for it in fill], ex.map(lambda it: video_details(it["id"]), fill)))
+        for it in fill:
+            it.update(got.get(it["id"]) or {})
+        watch_store.update_saved({k: v for k, v in got.items() if v})
+    return items
+
+
+def feedback_weights(fb, seen, src_by_ch, dur_cache):
+    """Per-channel and per-category multipliers from downs (lower) and long full watches (a bit higher)."""
+    ch_w, cat_w = {}, {}
+    down_by_ch = dict((k, int(v)) for k, v in fb.get("down_channels", {}).items())
+    # A video thumbs-down counts against its channel even if the app left channel_id out.
+    derived = {}
+    for vid in fb.get("down", []):
+        ch = seen.get(vid)
+        if ch:
+            derived[ch] = derived.get(ch, 0) + 1
+    for ch, n in derived.items():
+        down_by_ch[ch] = max(down_by_ch.get(ch, 0), n)
+    for ch, n in down_by_ch.items():
+        if n <= 0:
+            continue
+        ch_w[ch] = ch_w.get(ch, 1.0) * (0.8 ** n)
+        cat = src_by_ch.get(ch, {}).get("category")
+        if cat:
+            cat_w[cat] = cat_w.get(cat, 1.0) * (0.95 ** n)
+    long_watch = {}
+    for vid in set(fb.get("watched", [])):
+        secs = dur_cache.get(vid)
+        ch = seen.get(vid)
+        if ch and secs and secs >= 20 * 60:
+            long_watch[ch] = long_watch.get(ch, 0) + 1
+    for ch, n in long_watch.items():
+        ch_w[ch] = ch_w.get(ch, 1.0) * min(1.2, 1 + 0.05 * n)
+        cat = src_by_ch.get(ch, {}).get("category")
+        if cat:
+            cat_w[cat] = cat_w.get(cat, 1.0) * min(1.15, 1 + 0.03 * n)
+    cat_w = {k: max(0.7, v) for k, v in cat_w.items()}
+    return ch_w, cat_w, down_by_ch
+
+
 def main():
     cfg = load_json(SOURCES, None)
     if not cfg:
         sys.exit("sources.json missing or invalid")
     sources = cfg["sources"]
     cat_w = cfg.get("category_weights", {})
+    src_by_ch = {s["channel_id"]: s for s in sources}
 
-    fb = load_json(FEEDBACK, {})
+    fb = watch_store.load_feedback()
     down = set(fb.get("down", []))
     watched = set(fb.get("watched", []))
-    down_channels = dict(fb.get("down_channels", {}))
 
     dur_cache = load_json(DUR_CACHE, {})
     seen = load_json(SEEN_CACHE, {})  # videoId -> channelId, lets a video thumbs-down count against its channel
-
-    # Count video thumbs-downs against their channel too (uses the larger of the two counts).
-    derived = {}
-    for vid in down:
-        ch = seen.get(vid)
-        if ch:
-            derived[ch] = derived.get(ch, 0) + 1
-    for ch, n in derived.items():
-        down_channels[ch] = max(int(down_channels.get(ch, 0)), n)
+    fb_ch_w, fb_cat_w, down_channels = feedback_weights(fb, seen, src_by_ch, dur_cache)
+    dropped_channels = {ch for ch, n in down_channels.items() if n >= 3}
 
     with ThreadPoolExecutor(max_workers=8) as ex:
         rss = list(ex.map(pull_rss, sources))
@@ -202,6 +347,7 @@ def main():
     now = datetime.now(timezone.utc)
     candidates = []
     need_dur = set()
+    descs = {}
     for src, items in zip(sources, rss):
         for it in items:
             if not it["id"]:
@@ -222,7 +368,10 @@ def main():
                 continue
             if it["id"] in down or it["id"] in watched:
                 continue
+            if src["channel_id"] in dropped_channels:
+                continue
             candidates.append((src, it, age))
+            descs[it["id"]] = it.get("desc", "")
             if it["id"] not in dur_cache:
                 need_dur.add(src["channel_id"])
 
@@ -243,19 +392,16 @@ def main():
         recency = math.exp(-age / 7.0)
         score = (
             cat_w.get(cat, 1.0)
+            * fb_cat_w.get(cat, 1.0)
             * float(src.get("weight", 1.0))
+            * fb_ch_w.get(src["channel_id"], 1.0)
             * (0.35 + 0.65 * recency)
             * length_fit(minutes)
             * hype_factor(it["title"])
         )
-        downs = int(down_channels.get(src["channel_id"], 0))
-        if downs >= 3:
-            score *= max(0.15, 0.5 ** (downs - 2))
         why = "%s, %s from %s" % (WHY_CAT.get(cat, cat), age_text(age), src["name"])
         if minutes:
             why += ", %d min" % minutes
-        if downs >= 3:
-            why += " (ranked lower, you passed on this channel)"
         scored.append((score, {
             "id": it["id"],
             "title": it["title"],
@@ -288,6 +434,21 @@ def main():
         picked.sort(key=lambda x: -x[0])
 
     items = [it for _, it in picked]
+
+    # Saved links go on top, newest first.
+    saved = saved_items()
+    for it in saved:
+        descs[it["id"]] = it.get("description", "")
+    saved_ids = {it["id"] for it in saved}
+    items = [watch_store.public(it) for it in saved] + [it for it in items if it["id"] not in saved_ids]
+
+    whys = write_whys(items, descs)
+    for it in items:
+        if whys.get(it["id"]):
+            it["why"] = whys[it["id"]]
+    # So GET /api/watch/saved shows the written line too.
+    watch_store.update_saved({i: {"why": whys[i]} for i in saved_ids if whys.get(i)})
+
     out = {"updated": now.replace(microsecond=0).isoformat().replace("+00:00", "Z"), "items": items}
     save_json(OUT, out)
 

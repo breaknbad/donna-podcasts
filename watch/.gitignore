@@ -1,3 +1,8 @@
 .cache/
 *.tmp
 watch.log
+feedback.json
+saved.json
+.state.lock
+.rebuild.lock
+.rebuild-pending
