@@ -1,0 +1,273 @@
+{
+  "note": "Channels for the watch-while-eating feed. Every channel_id was checked against the YouTube RSS feed on 2026-12-17. weight 1.0 is neutral; raise or lower to tune.",
+  "category_weights": {
+    "Business": 1.0,
+    "AI": 1.0,
+    "Interviews": 0.95,
+    "Science": 1.0,
+    "History": 0.9,
+    "Chess": 0.85,
+    "Football": 0.95
+  },
+  "sources": [
+    {
+      "name": "Liam Ottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "handle": "LiamOttley",
+      "category": "AI",
+      "weight": 0.8
+    },
+    {
+      "name": "Nate Herk",
+      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "handle": "nateherk",
+      "category": "AI",
+      "weight": 0.85
+    },
+    {
+      "name": "David Ondrej",
+      "channel_id": "UCPGrgwfbkjTIgPoOh2q1BAg",
+      "handle": "DavidOndrej",
+      "category": "AI",
+      "weight": 0.75
+    },
+    {
+      "name": "Cole Medin",
+      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "handle": "ColeMedin",
+      "category": "AI",
+      "weight": 0.85
+    },
+    {
+      "name": "IndyDevDan",
+      "channel_id": "UC_x36zCEGilGpB1m-V4gmjg",
+      "handle": "indydevdan",
+      "category": "AI",
+      "weight": 0.85
+    },
+    {
+      "name": "Alex Hormozi",
+      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "handle": "AlexHormozi",
+      "category": "Business",
+      "weight": 0.9
+    },
+    {
+      "name": "Codie Sanchez",
+      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
+      "handle": "",
+      "category": "Business",
+      "weight": 0.85
+    },
+    {
+      "name": "Y Combinator",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "handle": "ycombinator",
+      "category": "Business",
+      "weight": 1.0
+    },
+    {
+      "name": "Strange Parts",
+      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
+      "handle": "StrangeParts",
+      "category": "Science",
+      "weight": 1.0
+    },
+    {
+      "name": "Veritasium",
+      "channel_id": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "handle": "veritasium",
+      "category": "Science",
+      "weight": 1.1
+    },
+    {
+      "name": "Wendover Productions",
+      "channel_id": "UC9RM-iSvTu1uPJb8X5yp3EQ",
+      "handle": "Wendoverproductions",
+      "category": "Science",
+      "weight": 1.0
+    },
+    {
+      "name": "Johnny Harris",
+      "channel_id": "UCmGSJVG3mCRXVOP4yZrU1Dw",
+      "handle": "johnnyharris",
+      "category": "History",
+      "weight": 1.0
+    },
+    {
+      "name": "Real Engineering",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "handle": "RealEngineering",
+      "category": "Science",
+      "weight": 1.0
+    },
+    {
+      "name": "Kurzgesagt",
+      "channel_id": "UCsXVk37bltHxD1rDPwtNM8Q",
+      "handle": "kurzgesagt",
+      "category": "Science",
+      "weight": 1.0
+    },
+    {
+      "name": "Lex Fridman",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "handle": "lexfridman",
+      "category": "Interviews",
+      "weight": 1.0
+    },
+    {
+      "name": "Dwarkesh Patel",
+      "channel_id": "UCXl4i9dYBrFOabk0xGmbkRA",
+      "handle": "DwarkeshPatel",
+      "category": "Interviews",
+      "weight": 1.05
+    },
+    {
+      "name": "Acquired",
+      "channel_id": "UCyFqFYfTW2VoIQKylJ04Rtw",
+      "handle": "AcquiredFM",
+      "category": "Business",
+      "weight": 1.15
+    },
+    {
+      "name": "My First Million",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "handle": "MyFirstMillionPod",
+      "category": "Business",
+      "weight": 1.0
+    },
+    {
+      "name": "Colin and Samir",
+      "channel_id": "UCamLstJyCa-t5gfZegxsFMw",
+      "handle": "ColinandSamir",
+      "category": "Business",
+      "weight": 0.9
+    },
+    {
+      "name": "Anthropic",
+      "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
+      "handle": "anthropic-ai",
+      "category": "AI",
+      "weight": 1.1
+    },
+    {
+      "name": "AI Explained",
+      "channel_id": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+      "handle": "AIExplained-official",
+      "category": "AI",
+      "weight": 1.0
+    },
+    {
+      "name": "Two Minute Papers",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "handle": "TwoMinutePapers",
+      "category": "AI",
+      "weight": 0.8
+    },
+    {
+      "name": "Mark Rober",
+      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
+      "handle": "MarkRober",
+      "category": "Science",
+      "weight": 1.05
+    },
+    {
+      "name": "SmarterEveryDay",
+      "channel_id": "UC6107grRI4m0o2-emgoDnAA",
+      "handle": "smartereveryday",
+      "category": "Science",
+      "weight": 1.05
+    },
+    {
+      "name": "Steve Mould",
+      "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
+      "handle": "SteveMould",
+      "category": "Science",
+      "weight": 1.0
+    },
+    {
+      "name": "Practical Engineering",
+      "channel_id": "UC0wwWoiqz4cZHerPtv2EY4g",
+      "handle": "practical-engineering",
+      "category": "Science",
+      "weight": 1.0
+    },
+    {
+      "name": "Technology Connections",
+      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "handle": "TechnologyConnections",
+      "category": "Science",
+      "weight": 0.95
+    },
+    {
+      "name": "3Blue1Brown",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "handle": "3blue1brown",
+      "category": "Science",
+      "weight": 0.95
+    },
+    {
+      "name": "Kings and Generals",
+      "channel_id": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "handle": "KingsandGenerals",
+      "category": "History",
+      "weight": 0.9
+    },
+    {
+      "name": "OverSimplified",
+      "channel_id": "UCNIuvl7V8zACPpTmmNIqP2A",
+      "handle": "OverSimplified",
+      "category": "History",
+      "weight": 1.1
+    },
+    {
+      "name": "Historia Civilis",
+      "channel_id": "UCv_vLHiWVBh_FR9vbeuiY-A",
+      "handle": "HistoriaCivilis",
+      "category": "History",
+      "weight": 1.0
+    },
+    {
+      "name": "CGP Grey",
+      "channel_id": "UC2C_jShtL725hvbm1arSV9w",
+      "handle": "CGPGrey",
+      "category": "History",
+      "weight": 1.0
+    },
+    {
+      "name": "GothamChess",
+      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+      "handle": "GothamChess",
+      "category": "Chess",
+      "weight": 1.0
+    },
+    {
+      "name": "GMHikaru Clips",
+      "channel_id": "UCk9Uv2l1rXWII5i2vu1y_bA",
+      "handle": "GMHikaruClips",
+      "category": "Chess",
+      "weight": 0.85
+    },
+    {
+      "name": "GMHikaru",
+      "channel_id": "UCweCc7bSMX5J4jEH7HFImng",
+      "handle": "GMHikaru",
+      "category": "Chess",
+      "weight": 0.8
+    },
+    {
+      "name": "agadmator",
+      "channel_id": "UCL5YbN5WLFD8dLIegT5QAbA",
+      "handle": "agadmator",
+      "category": "Chess",
+      "weight": 0.9
+    },
+    {
+      "name": "Josh Pate's College Football Show",
+      "channel_id": "UCg-q_MDeWQrjizr1VPLEpYg",
+      "handle": "JoshPateCFB",
+      "category": "Football",
+      "weight": 1.1
+    }
+  ]
+}
