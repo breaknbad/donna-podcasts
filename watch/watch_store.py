@@ -84,7 +84,7 @@ def record_feedback(body):
         return 400, {"ok": False, "error": "need type down|watched|undown and id"}
     ch = str(body.get("channel_id") or "").strip()
     name = str(body.get("channel") or "").strip()
-    ts = str(body.get("ts") or "") or _now_iso()
+    ts = _ts(body.get("ts"))
     with _locked():
         fb = load_feedback()
         if not ch:  # the app may leave it out; look it up from what the build has seen
@@ -95,6 +95,9 @@ def record_feedback(body):
                 if ch:
                     fb["down_channels"][ch] = int(fb["down_channels"].get(ch, 0)) + 1
         elif typ == "undown":
+            # Undo covers both a thumbs-down and a Done (the app sends undown for either)
+            if vid in fb["watched"]:
+                fb["watched"].remove(vid)
             if vid in fb["down"]:
                 fb["down"].remove(vid)
                 if ch and int(fb["down_channels"].get(ch, 0)) > 0:
@@ -244,7 +247,7 @@ def save_link(body):
     if not url:
         return 400, {"ok": False, "error": "need url"}
     item = resolve(url, (body.get("title") or "").strip() or None)
-    item["saved_at"] = str(body.get("ts") or "") or _now_iso()
+    item["saved_at"] = _ts(body.get("ts"))
     item["published"] = item["saved_at"]
     item["why"] = _fallback_why(item)
     with _locked():
@@ -260,6 +263,16 @@ def save_link(body):
 def _fallback_why(item):
     who = item.get("channel") or "the web"
     return "You saved this from %s." % who
+
+
+def _ts(v):
+    """The app sends seconds since 1970; older callers send ISO text. Always store ISO."""
+    if v is None or v == "":
+        return _now_iso()
+    try:
+        return datetime.fromtimestamp(float(v), timezone.utc).isoformat()
+    except (TypeError, ValueError):
+        return str(v)
 
 
 def public(item):
