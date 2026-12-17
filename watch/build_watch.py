@@ -206,7 +206,7 @@ Videos:
 
 
 def clean_why(line):
-    line = re.sub(r"\s*[–—]\s*", ", ", str(line or "")).strip().strip('"').strip()
+    line = re.sub(r"\s*[\u2013\u2014]\s*", ", ", str(line or "")).strip().strip('"').strip()
     line = re.sub(r"\s+", " ", line)
     if line and line[-1] not in ".!?":
         line += "."
