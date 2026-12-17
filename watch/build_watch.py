@@ -10,7 +10,8 @@ through Wit's /api/watch/* routes):
   - thumbed-down and watched videos are dropped
   - a channel with 3+ downs is dropped; fewer downs lower that channel and its category
   - long videos watched to the end raise that channel and category a little
-  - saved links go on top as category "Saved"
+  - saved links go on top as category "Saved", kept ones (Keep button) first; kept
+    items never age out and are not dropped for watched or down
 Every item's "why" line is written by Claude in one batched call per build (cached per
 video, so only new items cost anything); on failure the old plain line is kept.
 """
@@ -251,15 +252,15 @@ def write_whys(items, descs):
 
 
 def video_details(vid):
-    """yt-dlp for one saved YouTube video: minutes, channel id, description."""
+    """yt-dlp for one saved YouTube video: minutes, channel id, description, upload date."""
     try:
         out = subprocess.run(
             [YTDLP, "--no-update", "--skip-download", "--no-warnings", "--print",
-             "%(duration)s\t%(channel_id)s\t%(channel)s\t%(description).500s",
+             "%(duration)s\t%(channel_id)s\t%(channel)s\t%(timestamp)s\t%(description).500s",
              "https://www.youtube.com/watch?v=" + vid],
             capture_output=True, text=True, timeout=60,
         ).stdout
-        d, ch, name, desc = (out.strip().split("\t", 3) + ["", "", "", ""])[:4]
+        d, ch, name, ts, desc = (out.strip().split("\t", 4) + ["", "", "", "", ""])[:5]
         res = {}
         try:
             res["minutes"] = max(1, int(round(float(d) / 60)))
@@ -269,6 +270,12 @@ def video_details(vid):
             res["channel_id"] = ch
         if name and name != "NA":
             res["channel"] = name
+        try:
+            res["published"] = datetime.fromtimestamp(int(float(ts)), timezone.utc).isoformat().replace("+00:00", "Z")
+            res["published_known"] = True
+        except (ValueError, OverflowError):
+            if out.strip():
+                res["published_known"] = False  # yt-dlp answered without a date; don't ask again
         if desc and desc != "NA":
             res["description"] = desc.replace("\\n", " ")[:600]
         return res
@@ -278,9 +285,11 @@ def video_details(vid):
 
 
 def saved_items():
-    """Saved links from the last 30 days, with YouTube ones filled in by yt-dlp once."""
+    """Kept links, then saved links from the last 30 days, with YouTube ones filled in by
+    yt-dlp once (including the original upload date for saves made before that was stored)."""
     items = watch_store.recent_saved()
-    fill = [it for it in items if it.get("kind") == "youtube" and not it.get("minutes")]
+    fill = [it for it in items if it.get("kind") == "youtube"
+            and (not it.get("minutes") or "published_known" not in it)]
     if fill and os.path.exists(YTDLP):
         with ThreadPoolExecutor(max_workers=4) as ex:
             got = dict(zip([it["id"] for it in fill], ex.map(lambda it: video_details(it["id"]), fill)))
@@ -435,8 +444,9 @@ def main():
 
     items = [it for _, it in picked]
 
-    # Saved links go on top, newest first.
+    # Saved links go on top: kept ones first, then newest first.
     saved = saved_items()
+    saved.sort(key=lambda it: not it.get("kept"))  # stable, so newest first holds inside each group
     for it in saved:
         descs[it["id"]] = it.get("description", "")
     saved_ids = {it["id"] for it in saved}

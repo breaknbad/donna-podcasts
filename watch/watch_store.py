@@ -8,6 +8,10 @@ build_watch.py. Two private files live next to it (gitignored, never published):
                   "channel_names": {channel_id: name}, "events": [{type, id, channel_id, channel, ts}]}
   saved.json     {"items": [feed item, ...]}   newest first, same shape as watch.json items
                   plus "url", "kind" ("youtube" | "x" | "web") and "saved_at".
+                  "published" is the original post date when it could be found
+                  ("published_known": true), otherwise the save time.
+                  "kept": true (the app's Keep button) means never expire and never
+                  drop for watched or down; only feedback type "unkeep" clears it.
 
 Both processes that answer the routes (Brain and the health inbox) can write, so
 every read-modify-write holds an exclusive file lock.
@@ -76,12 +80,17 @@ def load_feedback():
 
 # ---------------------------------------------------------------- feedback
 
+FEEDBACK_TYPES = ("down", "watched", "undown", "unkeep")
+
+
 def record_feedback(body):
     """POST /api/watch/feedback. Returns (status, reply)."""
     typ = str(body.get("type") or "").strip()
     vid = str(body.get("id") or "").strip()
-    if typ not in ("down", "watched", "undown") or not vid:
-        return 400, {"ok": False, "error": "need type down|watched|undown and id"}
+    if typ not in FEEDBACK_TYPES or not vid:
+        return 400, {"ok": False, "error": "need type %s and id" % "|".join(FEEDBACK_TYPES)}
+    if typ == "unkeep":
+        return unkeep(vid, str(body.get("url") or "").strip())
     ch = str(body.get("channel_id") or "").strip()
     name = str(body.get("channel") or "").strip()
     ts = _ts(body.get("ts"))
@@ -161,8 +170,10 @@ def resolve(url, title=None):
         print("watch resolve failed for %s: %s" % (url, e), file=sys.stderr)
         m = X_ID.search(url)
         if m:
-            return _item("x:" + m.group(2), title or "Post by @" + m.group(1), "@" + m.group(1),
-                         "x:" + m.group(1).lower(), None, "https://x.com/%s/status/%s" % m.groups(), "x")
+            it = _item("x:" + m.group(2), title or "Post by @" + m.group(1), "@" + m.group(1),
+                       "x:" + m.group(1).lower(), None, "https://x.com/%s/status/%s" % m.groups(), "x")
+            _set_published(it, x_published(m.group(2)))
+            return it
         host = urllib.parse.urlparse(url).netloc
         return _item("web:" + hashlib.sha1(url.encode()).hexdigest()[:12], title or url, host, None,
                      None, url, "web")
@@ -185,12 +196,55 @@ def _item(iid, title, channel, channel_id, thumb, url, kind, minutes=None, desc=
     }
 
 
+def _iso_utc(s):
+    """Any ISO date text -> UTC ISO with Z, or None."""
+    try:
+        d = datetime.fromisoformat(str(s).strip().replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return d.astimezone(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+YT_DATE = re.compile(r'itemprop="(?:datePublished|uploadDate)" content="([^"]+)"|"(?:publishDate|uploadDate)":"([^"]+)"')
+
+
+def youtube_published(vid):
+    """The video's upload date from its watch page, or None."""
+    try:
+        m = YT_DATE.search(_fetch("https://www.youtube.com/watch?v=" + vid, timeout=8))
+        return _iso_utc(m.group(1) or m.group(2)) if m else None
+    except Exception as e:
+        print("watch publish date failed for %s: %s" % (vid, e), file=sys.stderr)
+        return None
+
+
 def _resolve_youtube(vid, url, title):
     o = json.loads(_fetch("https://www.youtube.com/oembed?format=json&url=" +
                           urllib.parse.quote("https://www.youtube.com/watch?v=" + vid, safe="")))
-    return _item(vid, title or o.get("title"), o.get("author_name"), "",
-                 o.get("thumbnail_url") or "https://i.ytimg.com/vi/%s/hqdefault.jpg" % vid,
-                 "https://www.youtube.com/watch?v=" + vid, "youtube")
+    it = _item(vid, title or o.get("title"), o.get("author_name"), "",
+               o.get("thumbnail_url") or "https://i.ytimg.com/vi/%s/hqdefault.jpg" % vid,
+               "https://www.youtube.com/watch?v=" + vid, "youtube")
+    _set_published(it, youtube_published(vid))
+    return it
+
+
+def _set_published(item, when):
+    if when:
+        item["published"] = when
+        item["published_known"] = True
+
+
+def x_published(sid):
+    """An X post id carries its own time (ms since X's 2010 epoch in the top bits)."""
+    try:
+        ms = (int(sid) >> 22) + 1288834974657
+        if ms < 1288834974657 + 86400000:  # ids from before 2010 have no time in them
+            return None
+        return datetime.fromtimestamp(ms / 1000, timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    except (TypeError, ValueError, OverflowError):
+        return None
 
 
 def _resolve_x(handle, sid, url, title):
@@ -206,8 +260,10 @@ def _resolve_x(handle, sid, url, title):
     who = o.get("author_name") or handle
     short = text if len(text) <= 140 else text[:137].rsplit(" ", 1)[0] + "..."
     # X gives bots no preview image (no og:image on x.com, none in oEmbed), so no thumb.
-    return _item("x:" + sid, title or short or "Post by %s" % who, "%s (@%s)" % (who, handle), "x:" + handle.lower(),
-                 None, "https://x.com/%s/status/%s" % (handle, sid), "x", desc=text)
+    it = _item("x:" + sid, title or short or "Post by %s" % who, "%s (@%s)" % (who, handle), "x:" + handle.lower(),
+               None, "https://x.com/%s/status/%s" % (handle, sid), "x", desc=text)
+    _set_published(it, x_published(sid))
+    return it
 
 
 META = re.compile(r"<meta\s+[^>]*>", re.I)
@@ -234,9 +290,12 @@ def _resolve_web(url, title):
     img = m.get("og:image") or m.get("twitter:image")
     if img:
         img = urllib.parse.urljoin(url, img)
-    return _item("web:" + hashlib.sha1(url.encode()).hexdigest()[:12], title or t, m.get("og:site_name") or host,
-                 "web:" + host, img, m.get("og:url") or url, "web",
-                 desc=m.get("og:description") or m.get("description") or "")
+    it = _item("web:" + hashlib.sha1(url.encode()).hexdigest()[:12], title or t, m.get("og:site_name") or host,
+               "web:" + host, img, m.get("og:url") or url, "web",
+               desc=m.get("og:description") or m.get("description") or "")
+    _set_published(it, _iso_utc(m.get("article:published_time") or m.get("og:published_time")
+                                or m.get("date") or m.get("pubdate") or ""))
+    return it
 
 
 # ---------------------------------------------------------------- saved links
@@ -248,16 +307,47 @@ def save_link(body):
         return 400, {"ok": False, "error": "need url"}
     item = resolve(url, (body.get("title") or "").strip() or None)
     item["saved_at"] = _ts(body.get("ts"))
-    item["published"] = item["saved_at"]
+    if not item.get("published_known"):
+        item["published"] = item["saved_at"]
     item["why"] = _fallback_why(item)
+    keep = body.get("keep") is True or str(body.get("keep")).lower() in ("true", "1")
     with _locked():
         data = _load(SAVED, {"items": []})
+        old = [it for it in data.get("items", []) if it.get("id") == item["id"]]
+        if keep or any(it.get("kept") for it in old):
+            item["kept"] = True  # saving a kept link again does not unkeep it
         items = [it for it in data.get("items", []) if it.get("id") != item["id"]]
         items.insert(0, item)
-        data["items"] = items[:500]
+        # Cap the file, but never drop a kept item.
+        kept = [it for it in items if it.get("kept")]
+        rest = [it for it in items if not it.get("kept")][:max(0, 500 - len(kept))]
+        ids = {it.get("id") for it in kept + rest}
+        data["items"] = [it for it in items if it.get("id") in ids]
         _save(SAVED, data)
     rebuild_soon()
     return 200, {"ok": True, "item": public(item)}
+
+
+def unkeep(vid, url=""):
+    """Feedback type "unkeep": the item goes back to a plain save (30 days, Done hides it).
+    The app may only know the bare X post number or the link, so those match too."""
+    want = {vid, "x:" + vid}
+    found = False
+    with _locked():
+        data = _load(SAVED, {"items": []})
+        for it in data.get("items", []):
+            if it.get("id") in want or (url and it.get("url") == url) or (vid.startswith("http") and it.get("url") == vid):
+                if it.pop("kept", None):
+                    found = True
+        if found:
+            _save(SAVED, data)
+        fb = load_feedback()
+        fb["events"].append({"type": "unkeep", "id": vid, "channel_id": "", "channel": "", "ts": _now_iso()})
+        fb["events"] = fb["events"][-MAX_EVENTS:]
+        _save(FEEDBACK, fb)
+    if found:
+        rebuild_soon()
+    return 200, {"ok": True, "found": found}
 
 
 def _fallback_why(item):
@@ -281,7 +371,8 @@ def public(item):
 
 
 def recent_saved(days=SAVED_DAYS):
-    """Saved items from the last `days` days, newest first, minus ones marked watched or down."""
+    """Kept items first (all of them, newest first), then saved items from the last `days`
+    days, newest first, minus ones marked watched or down."""
     fb = load_feedback()
     gone = set(fb["down"]) | set(fb["watched"])
     cutoff = datetime.now(timezone.utc) - timedelta(days=days)
@@ -292,10 +383,12 @@ def recent_saved(days=SAVED_DAYS):
             if when.tzinfo is None:
                 when = when.replace(tzinfo=timezone.utc)
         except ValueError:
-            continue
-        if when >= cutoff and it.get("id") not in gone:
+            if not it.get("kept"):
+                continue
+            when = datetime.min.replace(tzinfo=timezone.utc)  # a kept item stays even with a bad date
+        if it.get("kept") or (when >= cutoff and it.get("id") not in gone):
             out.append((when, it))
-    out.sort(key=lambda x: x[0], reverse=True)
+    out.sort(key=lambda x: (bool(x[1].get("kept")), x[0]), reverse=True)
     return [it for _, it in out]
 
 
