@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:45:05Z",
+  "updated": "2026-12-18T19:00:03Z",
   "items": [
     {
       "id": "mY9lemOtqmU",
@@ -16,6 +16,28 @@
       "published_known": true,
       "saved_at": "2026-12-17T20:40:02+00:00",
       "kept": true
+    },
+    {
+      "id": "cRyJlQZumCs",
+      "title": "CFP & National Championship FINAL Predictions - Josh Pate's College Football Show",
+      "channel": "Josh Pate's College Football Show",
+      "channel_id": "UCg-q_MDeWQrjizr1VPLEpYg",
+      "category": "Football",
+      "published": "2026-12-18T16:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/cRyJlQZumCs/hqdefault.jpg",
+      "minutes": 10,
+      "why": "Pate's bracket picks show which teams he expects to win the playoff and whether Georgia meets Notre Dame for the title."
+    },
+    {
+      "id": "kUzw26RfbZs",
+      "title": "I just made $55M cash. Here’s what I’m doing with it.",
+      "channel": "My First Million",
+      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
+      "category": "Business",
+      "published": "2026-12-18T14:30:20Z",
+      "thumb": "https://i.ytimg.com/vi/kUzw26RfbZs/hqdefault.jpg",
+      "minutes": 66,
+      "why": "How a bootstrapped founder decided to sell Lemlist for $55 million, and what he plans to do with the cash."
     },
     {
       "id": "CwIWk3SXcvw",
@@ -51,17 +73,6 @@
       "why": "What the CFP's ruling means for whether Texas Tech can play Tommy Castellanos against Miami in round one."
     },
     {
-      "id": "zvSH1CXPd2Y",
-      "title": "Texas Tech vs Miami...CFP Preview & Prediction - Josh Pate's College Football Show",
-      "channel": "Josh Pate's College Football Show",
-      "channel_id": "UCg-q_MDeWQrjizr1VPLEpYg",
-      "category": "Football",
-      "published": "2026-12-16T17:00:11Z",
-      "thumb": "https://i.ytimg.com/vi/zvSH1CXPd2Y/hqdefault.jpg",
-      "minutes": 9,
-      "why": "A full preview and pick for Texas Tech against Miami, with the Joey McGuire and Mario Cristobal coaching matchup at the center."
-    },
-    {
       "id": "s03YMVDpryA",
       "title": "China’s Growing Influence in the Amazon",
       "channel": "Wendover Productions",
@@ -71,6 +82,28 @@
       "thumb": "https://i.ytimg.com/vi/s03YMVDpryA/hqdefault.jpg",
       "minutes": 19,
       "why": "How China is expanding its economic footprint across the Amazon, and the trade and resource deals behind it."
+    },
+    {
+      "id": "y8nmX6CG4CM",
+      "title": "What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)",
+      "channel": "Cole Medin",
+      "channel_id": "UCMwVTLZIRRUyyVrkjDpn4pA",
+      "category": "AI",
+      "published": "2026-12-18T16:14:34Z",
+      "thumb": "https://i.ytimg.com/vi/y8nmX6CG4CM/hqdefault.jpg",
+      "minutes": 14,
+      "why": "The four AI bets for 2027 and which skills to learn for each, including agents that drive your whole computer."
+    },
+    {
+      "id": "DjeNKby4peY",
+      "title": "n8n Founder Explains: Why n8n \"Died\"",
+      "channel": "Nate Herk",
+      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
+      "category": "AI",
+      "published": "2026-12-18T15:07:12Z",
+      "thumb": "https://i.ytimg.com/vi/DjeNKby4peY/hqdefault.jpg",
+      "minutes": 27,
+      "why": "The n8n founder's answer to the claim his tool is dying, and what it means for anyone building automations on it."
     },
     {
       "id": "PVT5a9PuYXg",
@@ -84,6 +117,17 @@
       "why": "The growth moves Stake used to become a $2.7M-a-day business, and which of them you could borrow for your own brand."
     },
     {
+      "id": "teKrzyyaEgU",
+      "title": "goodbye.",
+      "channel": "Liam Ottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "category": "AI",
+      "published": "2026-12-18T16:00:10Z",
+      "thumb": "https://i.ytimg.com/vi/teKrzyyaEgU/hqdefault.jpg",
+      "minutes": 7,
+      "why": "The full story of why he walked away from three years of company building this year, and what he's doing next."
+    },
+    {
       "id": "h_eoe--f5Jk",
       "title": "The Most Terrifying Virus on Earth",
       "channel": "Kurzgesagt",
@@ -93,6 +137,17 @@
       "thumb": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
       "minutes": 16,
       "why": "How one retrovirus gets around the immune system so effectively, and why it has been so hard to beat."
+    },
+    {
+      "id": "cg-hhrSNXtg",
+      "title": "How DoorDash Is Building For The Agentic Era",
+      "channel": "Y Combinator",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "category": "Business",
+      "published": "2026-12-15T15:00:13Z",
+      "thumb": "https://i.ytimg.com/vi/cg-hhrSNXtg/hqdefault.jpg",
+      "minutes": 29,
+      "why": "How DoorDash engineers use AI to finish migrations in two weeks that used to take a full quarter."
     },
     {
       "id": "0GFJIq8QNbY",
@@ -106,15 +161,15 @@
       "why": "Anthropic's guidelines for keeping AI agents running around the clock, and what to change in your setup to make them reliable."
     },
     {
-      "id": "cg-hhrSNXtg",
-      "title": "How DoorDash Is Building For The Agentic Era",
-      "channel": "Y Combinator",
-      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "category": "Business",
-      "published": "2026-12-15T15:00:13Z",
-      "thumb": "https://i.ytimg.com/vi/cg-hhrSNXtg/hqdefault.jpg",
-      "minutes": 29,
-      "why": "How DoorDash engineers use AI to finish migrations in two weeks that used to take a full quarter."
+      "id": "rcQA8LOY7OU",
+      "title": "\"I Think that's Completely Made up\" || Magnus vs Sina || Speed Chess Championship 2026",
+      "channel": "agadmator",
+      "channel_id": "UCL5YbN5WLFD8dLIegT5QAbA",
+      "category": "Chess",
+      "published": "2026-12-18T12:58:54Z",
+      "thumb": "https://i.ytimg.com/vi/rcQA8LOY7OU/hqdefault.jpg",
+      "minutes": 17,
+      "why": "How Carlsen plays a sacrificial Sicilian line in speed chess, with the 5.e5 pawn push and early queen raid that follow."
     },
     {
       "id": "Vqa1avJhcUI",
@@ -150,15 +205,15 @@
       "why": "How the Battle of Madrid stopped Franco's quick 1936 victory and shaped the rest of the Spanish Civil War."
     },
     {
-      "id": "COi3px3Y33g",
-      "title": "I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them)",
-      "channel": "Nate Herk",
-      "channel_id": "UC2ojq-nuP8ceeHqiroeKhBA",
-      "category": "AI",
-      "published": "2026-12-16T14:12:24Z",
-      "thumb": "https://i.ytimg.com/vi/COi3px3Y33g/hqdefault.jpg",
-      "minutes": 8,
-      "why": "What happened when Claude was told to make no mistakes 100 times, and why that instruction backfires."
+      "id": "hO22ksNdfmg",
+      "title": "NEW CHESS MOVE: \"TRICKY\"",
+      "channel": "GothamChess",
+      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+      "category": "Chess",
+      "published": "2026-12-18T18:30:15Z",
+      "thumb": "https://i.ytimg.com/vi/hO22ksNdfmg/hqdefault.jpg",
+      "minutes": 25,
+      "why": "The setup and follow-up moves of a newly named trap called Tricky, so you can spot it or play it yourself."
     },
     {
       "id": "doT2Ngir3KA",
@@ -315,17 +370,6 @@
       "why": "What happened when Claude, GPT, and Gemini were given $1,000 to try to make money, and what it shows about AI agents."
     },
     {
-      "id": "RLFX7CncawA",
-      "title": "JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS",
-      "channel": "GothamChess",
-      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
-      "category": "Chess",
-      "published": "2026-12-16T19:14:00Z",
-      "thumb": "https://i.ytimg.com/vi/RLFX7CncawA/hqdefault.jpg",
-      "minutes": 68,
-      "why": "Watch a streamer's climb toward 1000 Elo with GothamChess coaching, useful if you are working on your own rating."
-    },
-    {
       "id": "Qltb4iDnizw",
       "title": "A Pump With No Moving Parts",
       "channel": "Steve Mould",
@@ -335,6 +379,17 @@
       "thumb": "https://i.ytimg.com/vi/Qltb4iDnizw/hqdefault.jpg",
       "minutes": 12,
       "why": "How a Knudsen pump moves gas with no moving parts, using microscopic channels to beat the usual expectations."
+    },
+    {
+      "id": "RLFX7CncawA",
+      "title": "JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS",
+      "channel": "GothamChess",
+      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+      "category": "Chess",
+      "published": "2026-12-16T19:14:00Z",
+      "thumb": "https://i.ytimg.com/vi/RLFX7CncawA/hqdefault.jpg",
+      "minutes": 68,
+      "why": "Watch a streamer's climb toward 1000 Elo with GothamChess coaching, useful if you are working on your own rating."
     },
     {
       "id": "IP-6bzLLBmw",
@@ -348,17 +403,6 @@
       "why": "A way to find a profitable idea by copying proven boring businesses instead of chasing original concepts."
     },
     {
-      "id": "pcAHBLaR3jY",
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "channel": "Two Minute Papers",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "category": "AI",
-      "published": "2026-12-14T08:23:10Z",
-      "thumb": "https://i.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
-      "minutes": 6,
-      "why": "DeepMind's AlphaFold Kinome work, which maps structures for a large protein family that drug researchers rely on."
-    },
-    {
       "id": "A_5xGnBny0k",
       "title": "Stealth is so much weirder than I thought...",
       "channel": "Veritasium",
@@ -370,39 +414,6 @@
       "why": "Why stealth aircraft can hide about 20 tonnes of metal from radar, and the physics that makes it work."
     },
     {
-      "id": "2-7qShS5CE8",
-      "title": "What is Opposite of Risk-Free? || Javokhir vs Hikaru",
-      "channel": "agadmator",
-      "channel_id": "UCL5YbN5WLFD8dLIegT5QAbA",
-      "category": "Chess",
-      "published": "2026-12-14T13:50:28Z",
-      "thumb": "https://i.ytimg.com/vi/2-7qShS5CE8/hqdefault.jpg",
-      "minutes": 11,
-      "why": "Hikaru's 2025 game against Sindarov, an early Bg5 line worth studying for how to handle an unbalanced position."
-    },
-    {
-      "id": "uUoSTJjml7c",
-      "title": "GRANDMASTER GOTHAM CHESS.",
-      "channel": "GothamChess",
-      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
-      "category": "Chess",
-      "published": "2026-12-15T18:01:33Z",
-      "thumb": "https://i.ytimg.com/vi/uUoSTJjml7c/hqdefault.jpg",
-      "minutes": 34,
-      "why": "A GothamChess video framed around grandmaster-level play, with a quick look at the thinking habits behind strong chess."
-    },
-    {
-      "id": "8bcxnn6b9No",
-      "title": "You will want to steal every single business idea in this video",
-      "channel": "My First Million",
-      "channel_id": "UCyaN6mg5u8Cjy2ZI4ikWaug",
-      "category": "Business",
-      "published": "2026-12-09T14:30:26Z",
-      "thumb": "https://i.ytimg.com/vi/8bcxnn6b9No/hqdefault.jpg",
-      "minutes": 71,
-      "why": "Five business ideas, including how a board game company becomes a breakout hit and why a monthly newspaper can work."
-    },
-    {
       "id": "W0xK2jxiIx4",
       "title": "Metal 3D Printing Just Got 30x Cheaper",
       "channel": "Strange Parts",
@@ -412,17 +423,6 @@
       "thumb": "https://i.ytimg.com/vi/W0xK2jxiIx4/hqdefault.jpg",
       "minutes": 34,
       "why": "A desktop metal 3D printer that costs roughly 30 times less than the $200k industrial machines of the past."
-    },
-    {
-      "id": "hkMvZsa8s8g",
-      "title": "Director just destroyed all other AI agents… it’s insane",
-      "channel": "David Ondrej",
-      "channel_id": "UCPGrgwfbkjTIgPoOh2q1BAg",
-      "category": "AI",
-      "published": "2026-12-17T14:11:52Z",
-      "thumb": "https://i.ytimg.com/vi/hkMvZsa8s8g/hqdefault.jpg",
-      "minutes": 46,
-      "why": "Explains Director, a free open-source agent that coordinates other AI agents, and how it runs inside Cloudroom."
     },
     {
       "id": "kVrbqGu1NQM",
@@ -447,17 +447,6 @@
       "why": "Watch a top grandmaster blunder in real games, a useful reminder of the simple tactical misses to check for before every move."
     },
     {
-      "id": "A2jVyZbmw7A",
-      "title": "The Insane Engineering of Nokia 3310",
-      "channel": "Real Engineering",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "category": "Science",
-      "published": "2026-12-12T16:04:26Z",
-      "thumb": "https://i.ytimg.com/vi/A2jVyZbmw7A/hqdefault.jpg",
-      "minutes": 13,
-      "why": "Why the Nokia 3310 was so durable and long lasting, from its hardware design to its engineering tradeoffs."
-    },
-    {
       "id": "JPt21ArQ8Ec",
       "title": "Robotics Hype vs. Reality | YC Paper Club",
       "channel": "Y Combinator",
@@ -467,6 +456,17 @@
       "thumb": "https://i.ytimg.com/vi/JPt21ArQ8Ec/hqdefault.jpg",
       "minutes": 64,
       "why": "Four researchers and founders sort real robotics progress from hype, including training robot agents through online exploration."
+    },
+    {
+      "id": "A2jVyZbmw7A",
+      "title": "The Insane Engineering of Nokia 3310",
+      "channel": "Real Engineering",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "category": "Science",
+      "published": "2026-12-12T16:04:26Z",
+      "thumb": "https://i.ytimg.com/vi/A2jVyZbmw7A/hqdefault.jpg",
+      "minutes": 13,
+      "why": "Why the Nokia 3310 was so durable and long lasting, from its hardware design to its engineering tradeoffs."
     },
     {
       "id": "_wpj-7r_Exs",
