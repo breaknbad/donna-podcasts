@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:01:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:00:34 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -1452,73 +1452,6 @@ Anthropic and OpenAI have both admitted in writing that their models got worse a
       <guid isPermaLink="false">yt-BqFimJpU1g8</guid>
       <pubDate>Wed, 18 Nov 2026 21:11:08 GMT</pubDate>
       <itunes:duration>00:10:05</itunes:duration>
-      <itunes:author>Nate Herk</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Nate Herk - Nov 18 | I Tested Astra 6.2 vs. Fable 5.2. What You Need to Know.</title>
-      <description>Nate Herk: FREE Scrollcraft Website Design Skill: https://app.aiautomationsociety.ai/optin/scrollcraft/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=fable-52-vs-astra-62&amp;sl=yt_fable-52-vs-astra-62
-How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=fable-52-vs-astra-62&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
-My FREE resources: https://www.skool.com/ai-automation-society/about?el=fable-52-vs-astra-62&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
-
-My Tools💻
-FREE MONTH voice to text: https://get.glaido.com/nate
-Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
-
-I put Fable 5.2 in Claude Code head-to-head with GPT-6.2 Astra in Codex across 12 real use cases, including web design, slide decks, a Canva painting, video editing, a 3D virtual summit, trip planning, financial models, and a browser game. 
-
-Both ran on high effort with the exact same /goal prompt, and I tracked th</description>
-      <link>https://www.youtube.com/watch?v=e5b4lgf2jXE</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/e5b4lgf2jXE.m4a" length="28762916" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-e5b4lgf2jXE</guid>
-      <pubDate>Wed, 18 Nov 2026 03:11:31 GMT</pubDate>
-      <itunes:duration>00:29:38</itunes:duration>
-      <itunes:author>Nate Herk</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>David Ondrej - Nov 17 | OpenAI’s worst release ever… GPT 6.2</title>
-      <description>David Ondrej: Try Cloudroom for free: https://cloudroom.dev/try/yt-rsi-is-here-gpt-6-2-is-high-on-recursive-self-improvement 
-
-My Skills Repo: https://github.com/davidondrej/skills
-
-I&apos;M HIRING! See open positions: https://www.davidondrej.com/hiring
-
-Follow me on Instagram - https://www.instagram.com/davidondrej1/
-Follow me on Twitter - https://x.com/DavidOndrej1
-
-Subscribe if you&apos;re serious about AI.
-
-In this video, renowned AI expert David Ondrej shares his thoughts on GPT 6.2 Astra and GPT 6.2 Sol, a new releases from OpenAI targeting RSI, available in Cloudroom today, aka recursive self-improvement. However, there are major issues with this model.</description>
-      <link>https://www.youtube.com/watch?v=K81vU-gykmQ</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/david-ondrej-audio/K81vU-gykmQ.m4a" length="26361059" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-K81vU-gykmQ</guid>
-      <pubDate>Tue, 17 Nov 2026 22:37:19 GMT</pubDate>
-      <itunes:duration>00:27:10</itunes:duration>
-      <itunes:author>David Ondrej</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Nate Herk - Nov 17 | Anthropic Just Released the New Rules of Claude Code</title>
-      <description>Nate Herk: FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=claude-code-best-practices&amp;sl=yt_claude-code-best-practices
-How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=claude-code-best-practices&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
-My FREE resources: https://www.skool.com/ai-automation-society/about?el=claude-code-best-practices&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
-
-My Tools💻
-FREE MONTH voice to text: https://get.glaido.com/nate
-Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
-
-Lydia Hallie from the Claude Code team at Anthropic just gave a talk on how they use Claude Code now, and Anthropic went from about 2,500 code changes a day in May to more than 30,000 a day in September. 
-
-In this video I break down the five jobs you used to do yourself in every session (steering, approving, saying</description>
-      <link>https://www.youtube.com/watch?v=8Pg6G5h05hk</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/8Pg6G5h05hk.m4a" length="9384060" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-8Pg6G5h05hk</guid>
-      <pubDate>Tue, 17 Nov 2026 13:26:00 GMT</pubDate>
-      <itunes:duration>00:09:40</itunes:duration>
       <itunes:author>Nate Herk</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
