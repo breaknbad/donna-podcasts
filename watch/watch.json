@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-17T20:40:07Z",
+  "updated": "2026-12-18T10:45:05Z",
   "items": [
     {
       "id": "mY9lemOtqmU",
-      "title": "The latest from our biology team - YouTube",
+      "title": "The latest from our biology team",
       "channel": "Anthropic",
       "channel_id": "UCrDwWp7EBBv4NwvScIpBDOA",
       "category": "Saved",
@@ -95,17 +95,6 @@
       "why": "How one retrovirus gets around the immune system so effectively, and why it has been so hard to beat."
     },
     {
-      "id": "yrnQaijeZJc",
-      "title": "Magnus Carlsen Has Returned (It's Terrifying)",
-      "channel": "GothamChess",
-      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
-      "category": "Chess",
-      "published": "2026-12-17T18:40:00Z",
-      "thumb": "https://i.ytimg.com/vi/yrnQaijeZJc/hqdefault.jpg",
-      "minutes": 29,
-      "why": "Watch a final-boss style game for concrete tactics and planning ideas you can test in your own games."
-    },
-    {
       "id": "0GFJIq8QNbY",
       "title": "Anthropic's New Rules for Building 24/7 AI Agents",
       "channel": "Nate Herk",
@@ -139,17 +128,6 @@
       "why": "A walkthrough of Claude's new cheap AI video route, which costs about a seventh of Seedance's price."
     },
     {
-      "id": "FNEQ1i0B5pU",
-      "title": "Madrid 1936: The City That Stopped Franco - Spanish Civil War DOCUMENTARY",
-      "channel": "Kings and Generals",
-      "channel_id": "UCMmaBzfCCwZ2KqaBJjkj0fw",
-      "category": "History",
-      "published": "2026-12-17T13:59:49Z",
-      "thumb": "https://i.ytimg.com/vi/FNEQ1i0B5pU/hqdefault.jpg",
-      "minutes": 20,
-      "why": "How the Battle of Madrid stopped Franco's quick 1936 victory and shaped the rest of the Spanish Civil War."
-    },
-    {
       "id": "PZLC3WKuvK8",
       "title": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
       "channel": "Cole Medin",
@@ -159,6 +137,17 @@
       "thumb": "https://i.ytimg.com/vi/PZLC3WKuvK8/hqdefault.jpg",
       "minutes": 13,
       "why": "Why faster AI coding rarely turns into shipped apps, and what actually gets a project across the finish line."
+    },
+    {
+      "id": "FNEQ1i0B5pU",
+      "title": "Madrid 1936: The City That Stopped Franco - Spanish Civil War DOCUMENTARY",
+      "channel": "Kings and Generals",
+      "channel_id": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "category": "History",
+      "published": "2026-12-17T13:59:49Z",
+      "thumb": "https://i.ytimg.com/vi/FNEQ1i0B5pU/hqdefault.jpg",
+      "minutes": 20,
+      "why": "How the Battle of Madrid stopped Franco's quick 1936 victory and shaped the rest of the Spanish Civil War."
     },
     {
       "id": "COi3px3Y33g",
@@ -194,28 +183,6 @@
       "why": "A look at an unusually built 3D printer and the engineering choices that set it apart from standard models."
     },
     {
-      "id": "AllWWwExd4s",
-      "title": "Magnus Starts With a3 - Sindarov Finishes With a1",
-      "channel": "agadmator",
-      "channel_id": "UCL5YbN5WLFD8dLIegT5QAbA",
-      "category": "Chess",
-      "published": "2026-12-16T14:10:49Z",
-      "thumb": "https://i.ytimg.com/vi/AllWWwExd4s/hqdefault.jpg",
-      "minutes": 16,
-      "why": "Carlsen's 2025 game against Sindarov, an unusual 1.a3 opening, a good look at how strong players handle offbeat starts."
-    },
-    {
-      "id": "tHSsOquoU5U",
-      "title": "Making Money Isn't Hard. It's Misunderstood.",
-      "channel": "Alex Hormozi",
-      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "category": "Business",
-      "published": "2026-12-14T14:00:05Z",
-      "thumb": "https://i.ytimg.com/vi/tHSsOquoU5U/hqdefault.jpg",
-      "minutes": 38,
-      "why": "Hormozi's case that making money is simpler than it looks, drawn from running ten companies that bring in over $250M a year."
-    },
-    {
       "id": "eog15BLdmh4",
       "title": "What could AI help us discover?",
       "channel": "Anthropic",
@@ -236,6 +203,39 @@
       "thumb": "https://i.ytimg.com/vi/RgXOg5SzkWM/hqdefault.jpg",
       "minutes": 9,
       "why": "Jack Clark's onboarding talk on what makes Anthropic different from a normal company, straight from a cofounder."
+    },
+    {
+      "id": "tHSsOquoU5U",
+      "title": "Making Money Isn't Hard. It's Misunderstood.",
+      "channel": "Alex Hormozi",
+      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
+      "category": "Business",
+      "published": "2026-12-14T14:00:05Z",
+      "thumb": "https://i.ytimg.com/vi/tHSsOquoU5U/hqdefault.jpg",
+      "minutes": 38,
+      "why": "Hormozi's case that making money is simpler than it looks, drawn from running ten companies that bring in over $250M a year."
+    },
+    {
+      "id": "AllWWwExd4s",
+      "title": "Magnus Starts With a3 - Sindarov Finishes With a1",
+      "channel": "agadmator",
+      "channel_id": "UCL5YbN5WLFD8dLIegT5QAbA",
+      "category": "Chess",
+      "published": "2026-12-16T14:10:49Z",
+      "thumb": "https://i.ytimg.com/vi/AllWWwExd4s/hqdefault.jpg",
+      "minutes": 16,
+      "why": "Carlsen's 2025 game against Sindarov, an unusual 1.a3 opening, a good look at how strong players handle offbeat starts."
+    },
+    {
+      "id": "yrnQaijeZJc",
+      "title": "MAGNUS CARLSEN: 5000 ELO",
+      "channel": "GothamChess",
+      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+      "category": "Chess",
+      "published": "2026-12-17T18:40:00Z",
+      "thumb": "https://i.ytimg.com/vi/yrnQaijeZJc/hqdefault.jpg",
+      "minutes": 29,
+      "why": "Watch a final-boss style game for concrete tactics and planning ideas you can test in your own games."
     },
     {
       "id": "uFOj7KOjXEk",
@@ -304,17 +304,6 @@
       "why": "Taimanov's 1953 Benoni game against Bronstein, a look at basic principles applied against a stronger opponent."
     },
     {
-      "id": "RLFX7CncawA",
-      "title": "JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS",
-      "channel": "GothamChess",
-      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
-      "category": "Chess",
-      "published": "2026-12-16T19:14:00Z",
-      "thumb": "https://i.ytimg.com/vi/RLFX7CncawA/hqdefault.jpg",
-      "minutes": 68,
-      "why": "Watch a streamer's climb toward 1000 Elo with GothamChess coaching, useful if you are working on your own rating."
-    },
-    {
       "id": "L58bijT-v1E",
       "title": "Someone gave Claude, GPT, and Gemini $1,000 to get rich. Here’s what happened",
       "channel": "My First Million",
@@ -324,6 +313,17 @@
       "thumb": "https://i.ytimg.com/vi/L58bijT-v1E/hqdefault.jpg",
       "minutes": 54,
       "why": "What happened when Claude, GPT, and Gemini were given $1,000 to try to make money, and what it shows about AI agents."
+    },
+    {
+      "id": "RLFX7CncawA",
+      "title": "JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS",
+      "channel": "GothamChess",
+      "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+      "category": "Chess",
+      "published": "2026-12-16T19:14:00Z",
+      "thumb": "https://i.ytimg.com/vi/RLFX7CncawA/hqdefault.jpg",
+      "minutes": 68,
+      "why": "Watch a streamer's climb toward 1000 Elo with GothamChess coaching, useful if you are working on your own rating."
     },
     {
       "id": "Qltb4iDnizw",
@@ -359,17 +359,6 @@
       "why": "DeepMind's AlphaFold Kinome work, which maps structures for a large protein family that drug researchers rely on."
     },
     {
-      "id": "2-7qShS5CE8",
-      "title": "What is Opposite of Risk-Free? || Javokhir vs Hikaru",
-      "channel": "agadmator",
-      "channel_id": "UCL5YbN5WLFD8dLIegT5QAbA",
-      "category": "Chess",
-      "published": "2026-12-14T13:50:28Z",
-      "thumb": "https://i.ytimg.com/vi/2-7qShS5CE8/hqdefault.jpg",
-      "minutes": 11,
-      "why": "Hikaru's 2025 game against Sindarov, an early Bg5 line worth studying for how to handle an unbalanced position."
-    },
-    {
       "id": "A_5xGnBny0k",
       "title": "Stealth is so much weirder than I thought...",
       "channel": "Veritasium",
@@ -379,6 +368,17 @@
       "thumb": "https://i.ytimg.com/vi/A_5xGnBny0k/hqdefault.jpg",
       "minutes": 37,
       "why": "Why stealth aircraft can hide about 20 tonnes of metal from radar, and the physics that makes it work."
+    },
+    {
+      "id": "2-7qShS5CE8",
+      "title": "What is Opposite of Risk-Free? || Javokhir vs Hikaru",
+      "channel": "agadmator",
+      "channel_id": "UCL5YbN5WLFD8dLIegT5QAbA",
+      "category": "Chess",
+      "published": "2026-12-14T13:50:28Z",
+      "thumb": "https://i.ytimg.com/vi/2-7qShS5CE8/hqdefault.jpg",
+      "minutes": 11,
+      "why": "Hikaru's 2025 game against Sindarov, an early Bg5 line worth studying for how to handle an unbalanced position."
     },
     {
       "id": "uUoSTJjml7c",
@@ -403,17 +403,6 @@
       "why": "Five business ideas, including how a board game company becomes a breakout hit and why a monthly newspaper can work."
     },
     {
-      "id": "hkMvZsa8s8g",
-      "title": "Director just destroyed all other AI agents… it’s insane",
-      "channel": "David Ondrej",
-      "channel_id": "UCPGrgwfbkjTIgPoOh2q1BAg",
-      "category": "AI",
-      "published": "2026-12-17T14:11:52Z",
-      "thumb": "https://i.ytimg.com/vi/hkMvZsa8s8g/hqdefault.jpg",
-      "minutes": 46,
-      "why": "Explains Director, a free open-source agent that coordinates other AI agents, and how it runs inside Cloudroom."
-    },
-    {
       "id": "W0xK2jxiIx4",
       "title": "Metal 3D Printing Just Got 30x Cheaper",
       "channel": "Strange Parts",
@@ -425,15 +414,15 @@
       "why": "A desktop metal 3D printer that costs roughly 30 times less than the $200k industrial machines of the past."
     },
     {
-      "id": "w-YW_AKIHMY",
-      "title": "Slowkaru Smashes Through The 2300s",
-      "channel": "GMHikaru",
-      "channel_id": "UCweCc7bSMX5J4jEH7HFImng",
-      "category": "Chess",
-      "published": "2026-12-15T03:15:15Z",
-      "thumb": "https://i.ytimg.com/vi/w-YW_AKIHMY/hqdefault.jpg",
-      "minutes": 35,
-      "why": "Watch Hikaru's live games as he pushes past 2300, a look at practical chess thinking under pressure."
+      "id": "hkMvZsa8s8g",
+      "title": "Director just destroyed all other AI agents… it’s insane",
+      "channel": "David Ondrej",
+      "channel_id": "UCPGrgwfbkjTIgPoOh2q1BAg",
+      "category": "AI",
+      "published": "2026-12-17T14:11:52Z",
+      "thumb": "https://i.ytimg.com/vi/hkMvZsa8s8g/hqdefault.jpg",
+      "minutes": 46,
+      "why": "Explains Director, a free open-source agent that coordinates other AI agents, and how it runs inside Cloudroom."
     },
     {
       "id": "kVrbqGu1NQM",
@@ -445,6 +434,17 @@
       "thumb": "https://i.ytimg.com/vi/kVrbqGu1NQM/hqdefault.jpg",
       "minutes": 24,
       "why": "How Ollama stayed a 16-person team while serving 10 million developers, and what lean building looks like."
+    },
+    {
+      "id": "d6ctYXkNS3Y",
+      "title": "Hikaru Blunders Just Like US!! One of us, one of us, one of us!!",
+      "channel": "GMHikaru",
+      "channel_id": "UCweCc7bSMX5J4jEH7HFImng",
+      "category": "Chess",
+      "published": "2026-12-18T06:15:15Z",
+      "thumb": "https://i.ytimg.com/vi/d6ctYXkNS3Y/hqdefault.jpg",
+      "minutes": 37,
+      "why": "Watch a top grandmaster blunder in real games, a useful reminder of the simple tactical misses to check for before every move."
     },
     {
       "id": "A2jVyZbmw7A",
