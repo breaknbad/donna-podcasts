@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:00:34 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:02:57 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -21,6 +21,107 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>David Ondrej - Dec 17 | Director just destroyed all other AI agents… it’s insane</title>
+      <description>David Ondrej: Download Cloudroom for free: https://cloudroom.dev/try/director-yt
+
+GitHub: https://github.com/davidondrej/cloudroom
+
+Follow me on Twitter - https://x.com/DavidOndrej1
+
+Subscribe if you&apos;re serious about AI.
+
+In this video David Ondrej introduces Director, a new top-level AI orchestrator agent that is open-source, free, and runs natively in Cloudroom.</description>
+      <link>https://www.youtube.com/watch?v=hkMvZsa8s8g</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/david-ondrej-audio/hkMvZsa8s8g.m4a" length="44777115" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-hkMvZsa8s8g</guid>
+      <pubDate>Thu, 17 Dec 2026 14:11:52 GMT</pubDate>
+      <itunes:duration>00:46:09</itunes:duration>
+      <itunes:author>David Ondrej</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nate Herk - Dec 17 | Anthropic&apos;s New Rules for Building 24/7 AI Agents</title>
+      <description>Nate Herk: Hostinger VPS code NATEHERK for 10% off an annual plan: https://hostinger.com/nateherk10
+FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=always-on-agents&amp;sl=yt_always-on-agents
+My FREE Claude Code mods: https://www.skool.com/ai-automation-society/about?el=always-on-agents&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+Anthropic released a playbook for building AI agents that work for you 24/7, and I break down its five pieces: the event inbox, timers, memory, the outbox, and permissions. I also show how I do it in my own setup and when a simple automation is the better choice.
+
+Sponsorship Inquiries:
+📧 nate@smoothmedia.co
+
+Connect with me:
+https://www.linkedin.com/in/nateherkelman/
+https://x.com/nateherk
+https://www.instagram.com/nateherk/
+
+TIMESTAMPS
+0:</description>
+      <link>https://www.youtube.com/watch?v=0GFJIq8QNbY</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/0GFJIq8QNbY.m4a" length="11962793" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-0GFJIq8QNbY</guid>
+      <pubDate>Thu, 17 Dec 2026 14:09:58 GMT</pubDate>
+      <itunes:duration>00:12:20</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nate Herk - Dec 17 | Claude Can Now Make AI Videos 7x Cheaper Than Seedance</title>
+      <description>Nate Herk: Code HIGGSGIFT_75 for up to 75% off (Only first 1,000 users): https://higgsfield.ai/ab/phutic
+FREE prompting skill: https://www.skool.com/ai-automation-society/about?el=muse-video-2&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=muse-video-2&amp;sl=yt_muse-video-2
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=muse-video-2&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+I gave Meta&apos;s Muse Video 2, Kling 4, and Seedance 2.5 the same skating prompt to see which one I&apos;d pay for. You&apos;ll also see how to connect Higgsfield to Claude Code, what the prompts behind realistic AI acting look like, and how to turn one coffee shop clip into</description>
+      <link>https://www.youtube.com/watch?v=Vqa1avJhcUI</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/Vqa1avJhcUI.m4a" length="11619698" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-Vqa1avJhcUI</guid>
+      <pubDate>Thu, 17 Dec 2026 04:00:50 GMT</pubDate>
+      <itunes:duration>00:11:58</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cole Medin - Dec 17 | If We Can Code &quot;100x&quot; Faster With AI, Why Don’t We Ship 100x Faster?</title>
+      <description>Cole Medin: Get started with Eney: https://bit.ly/Eney_ColeMedin3
+Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+If coding agents are so powerful, why is it still so hard to actually finish an application? You can spend a weekend building something you’re excited to launch, spend another month adding features, and somehow be further away from getting it out the door.
+
+In this video I talk about what I call the slop machine, how I pick the one problem worth solving first (even when I’m my only user), and why the very top of my PRD says how I’ll measure success in production.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- The full AI Software Factory bootcamp is available in Dynamous:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- The one-problem PRD skill I show in the video:
+https://github.com/coleam00/skills/tree/main/.claude/skills/one-problem-prd
+
+- Archo</description>
+      <link>https://www.youtube.com/watch?v=PZLC3WKuvK8</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/PZLC3WKuvK8.m4a" length="12823868" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-PZLC3WKuvK8</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:10 GMT</pubDate>
+      <itunes:duration>00:13:13</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Nate Herk - Dec 16 | I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them)</title>
       <description>Nate Herk: FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=make-no-mistakes&amp;sl=yt_make-no-mistakes
