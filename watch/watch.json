@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:47:55Z",
+  "updated": "2026-12-19T10:45:05Z",
   "items": [
     {
       "id": "mY9lemOtqmU",
@@ -150,17 +150,6 @@
       "why": "The growth moves Stake used to become a $2.7M-a-day business, and which of them you could borrow for your own brand."
     },
     {
-      "id": "teKrzyyaEgU",
-      "title": "goodbye.",
-      "channel": "Liam Ottley",
-      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
-      "category": "AI",
-      "published": "2026-12-18T16:00:10Z",
-      "thumb": "https://i.ytimg.com/vi/teKrzyyaEgU/hqdefault.jpg",
-      "minutes": 7,
-      "why": "The full story of why he walked away from three years of company building this year, and what he's doing next."
-    },
-    {
       "id": "h_eoe--f5Jk",
       "title": "The Most Terrifying Virus on Earth",
       "channel": "Kurzgesagt",
@@ -170,6 +159,17 @@
       "thumb": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg",
       "minutes": 16,
       "why": "How one retrovirus gets around the immune system so effectively, and why it has been so hard to beat."
+    },
+    {
+      "id": "teKrzyyaEgU",
+      "title": "goodbye.",
+      "channel": "Liam Ottley",
+      "channel_id": "UCui4jxDaMb53Gdh-AZUTPAg",
+      "category": "AI",
+      "published": "2026-12-18T16:00:10Z",
+      "thumb": "https://i.ytimg.com/vi/teKrzyyaEgU/hqdefault.jpg",
+      "minutes": 7,
+      "why": "The full story of why he walked away from three years of company building this year, and what he's doing next."
     },
     {
       "id": "cg-hhrSNXtg",
@@ -249,17 +249,6 @@
       "why": "Inngest's founder on treating agent evals like unit tests and using durable execution so agents survive production failures."
     },
     {
-      "id": "abv1sWhdeZs",
-      "title": "You've never seen a 3d printer like this one",
-      "channel": "Strange Parts",
-      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
-      "category": "Science",
-      "published": "2026-12-12T18:15:21Z",
-      "thumb": "https://i.ytimg.com/vi/abv1sWhdeZs/hqdefault.jpg",
-      "minutes": 40,
-      "why": "A look at an unusually built 3D printer and the engineering choices that set it apart from standard models."
-    },
-    {
       "id": "eog15BLdmh4",
       "title": "What could AI help us discover?",
       "channel": "Anthropic",
@@ -282,15 +271,15 @@
       "why": "Jack Clark's onboarding talk on what makes Anthropic different from a normal company, straight from a cofounder."
     },
     {
-      "id": "tHSsOquoU5U",
-      "title": "Making Money Isn't Hard. It's Misunderstood.",
-      "channel": "Alex Hormozi",
-      "channel_id": "UCUyDOdBWhC1MCxEjC46d-zw",
-      "category": "Business",
-      "published": "2026-12-14T14:00:05Z",
-      "thumb": "https://i.ytimg.com/vi/tHSsOquoU5U/hqdefault.jpg",
-      "minutes": 38,
-      "why": "Hormozi's case that making money is simpler than it looks, drawn from running ten companies that bring in over $250M a year."
+      "id": "abv1sWhdeZs",
+      "title": "You've never seen a 3d printer like this one",
+      "channel": "Strange Parts",
+      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
+      "category": "Science",
+      "published": "2026-12-12T18:15:21Z",
+      "thumb": "https://i.ytimg.com/vi/abv1sWhdeZs/hqdefault.jpg",
+      "minutes": 40,
+      "why": "A look at an unusually built 3D printer and the engineering choices that set it apart from standard models."
     },
     {
       "id": "AllWWwExd4s",
@@ -304,6 +293,17 @@
       "why": "Carlsen's 2025 game against Sindarov, an unusual 1.a3 opening, a good look at how strong players handle offbeat starts."
     },
     {
+      "id": "uFOj7KOjXEk",
+      "title": "How Ancient Egypt Became a Civilization - The Most Ancient Origins",
+      "channel": "Kings and Generals",
+      "channel_id": "UCMmaBzfCCwZ2KqaBJjkj0fw",
+      "category": "History",
+      "published": "2026-12-15T13:59:09Z",
+      "thumb": "https://i.ytimg.com/vi/uFOj7KOjXEk/hqdefault.jpg",
+      "minutes": 19,
+      "why": "How scattered Nile communities grew into a unified Egyptian state, long before the pyramids were built."
+    },
+    {
       "id": "yrnQaijeZJc",
       "title": "MAGNUS CARLSEN: 5000 ELO",
       "channel": "GothamChess",
@@ -315,15 +315,15 @@
       "why": "Watch a final-boss style game for concrete tactics and planning ideas you can test in your own games."
     },
     {
-      "id": "uFOj7KOjXEk",
-      "title": "How Ancient Egypt Became a Civilization - The Most Ancient Origins",
-      "channel": "Kings and Generals",
-      "channel_id": "UCMmaBzfCCwZ2KqaBJjkj0fw",
-      "category": "History",
-      "published": "2026-12-15T13:59:09Z",
-      "thumb": "https://i.ytimg.com/vi/uFOj7KOjXEk/hqdefault.jpg",
-      "minutes": 19,
-      "why": "How scattered Nile communities grew into a unified Egyptian state, long before the pyramids were built."
+      "id": "OvlxQGTuwow",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "channel": "Two Minute Papers",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "category": "AI",
+      "published": "2026-12-15T12:39:27Z",
+      "thumb": "https://i.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
+      "minutes": 6,
+      "why": "What OpenAI's Astra system card reports about the model becoming harder to control, with the key safety details pulled out."
     },
     {
       "id": "uujEUQwsMME",
@@ -346,17 +346,6 @@
       "thumb": "https://i.ytimg.com/vi/5pCR68syTjg/hqdefault.jpg",
       "minutes": 4,
       "why": "Why some countries border only one other country, and what geography and history explain about borders."
-    },
-    {
-      "id": "OvlxQGTuwow",
-      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "channel": "Two Minute Papers",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "category": "AI",
-      "published": "2026-12-15T12:39:27Z",
-      "thumb": "https://i.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg",
-      "minutes": 6,
-      "why": "What OpenAI's Astra system card reports about the model becoming harder to control, with the key safety details pulled out."
     },
     {
       "id": "rOdwPZjrRAQ",
@@ -425,17 +414,6 @@
       "why": "A way to find a profitable idea by copying proven boring businesses instead of chasing original concepts."
     },
     {
-      "id": "pPYUYIqIHGg",
-      "title": "I GIVE CAEDREL PLAT ADVANTAGE - SEE HOW THAT WORKS OUT!",
-      "channel": "GMHikaru",
-      "channel_id": "UCweCc7bSMX5J4jEH7HFImng",
-      "category": "Chess",
-      "published": "2026-12-19T00:14:44Z",
-      "thumb": "https://i.ytimg.com/vi/pPYUYIqIHGg/hqdefault.jpg",
-      "minutes": 31,
-      "why": "Shows a grandmaster coaching a popular streamer, then a no clock game where you can judge how quickly the lessons show up."
-    },
-    {
       "id": "A_5xGnBny0k",
       "title": "Stealth is so much weirder than I thought...",
       "channel": "Veritasium",
@@ -445,6 +423,17 @@
       "thumb": "https://i.ytimg.com/vi/A_5xGnBny0k/hqdefault.jpg",
       "minutes": 37,
       "why": "Why stealth aircraft can hide about 20 tonnes of metal from radar, and the physics that makes it work."
+    },
+    {
+      "id": "pPYUYIqIHGg",
+      "title": "I GIVE CAEDREL PLAT ADVANTAGE - SEE HOW THAT WORKS OUT!",
+      "channel": "GMHikaru",
+      "channel_id": "UCweCc7bSMX5J4jEH7HFImng",
+      "category": "Chess",
+      "published": "2026-12-19T00:14:44Z",
+      "thumb": "https://i.ytimg.com/vi/pPYUYIqIHGg/hqdefault.jpg",
+      "minutes": 31,
+      "why": "Shows a grandmaster coaching a popular streamer, then a no clock game where you can judge how quickly the lessons show up."
     },
     {
       "id": "gdnIyuDiZ0A",
@@ -491,17 +480,6 @@
       "why": "Four researchers and founders sort real robotics progress from hype, including training robot agents through online exploration."
     },
     {
-      "id": "d6ctYXkNS3Y",
-      "title": "Hikaru Blunders Just Like US!! One of us, one of us, one of us!!",
-      "channel": "GMHikaru",
-      "channel_id": "UCweCc7bSMX5J4jEH7HFImng",
-      "category": "Chess",
-      "published": "2026-12-18T06:15:15Z",
-      "thumb": "https://i.ytimg.com/vi/d6ctYXkNS3Y/hqdefault.jpg",
-      "minutes": 37,
-      "why": "Watch a top grandmaster blunder in real games, a useful reminder of the simple tactical misses to check for before every move."
-    },
-    {
       "id": "A2jVyZbmw7A",
       "title": "The Insane Engineering of Nokia 3310",
       "channel": "Real Engineering",
@@ -511,6 +489,17 @@
       "thumb": "https://i.ytimg.com/vi/A2jVyZbmw7A/hqdefault.jpg",
       "minutes": 13,
       "why": "Why the Nokia 3310 was so durable and long lasting, from its hardware design to its engineering tradeoffs."
+    },
+    {
+      "id": "d6ctYXkNS3Y",
+      "title": "Hikaru Blunders Just Like US!! One of us, one of us, one of us!!",
+      "channel": "GMHikaru",
+      "channel_id": "UCweCc7bSMX5J4jEH7HFImng",
+      "category": "Chess",
+      "published": "2026-12-18T06:15:15Z",
+      "thumb": "https://i.ytimg.com/vi/d6ctYXkNS3Y/hqdefault.jpg",
+      "minutes": 37,
+      "why": "Watch a top grandmaster blunder in real games, a useful reminder of the simple tactical misses to check for before every move."
     },
     {
       "id": "_wpj-7r_Exs",
@@ -588,6 +577,17 @@
       "thumb": "https://i.ytimg.com/vi/i92uBelzEZc/hqdefault.jpg",
       "minutes": 41,
       "why": "How rising seas are swallowing Pacific islands, seen through Palau's fishing communities and daily life."
+    },
+    {
+      "id": "_k3mY2g0cEs",
+      "title": "Everything I Learned from Being Around the Top 0.01%",
+      "channel": "Codie Sanchez",
+      "channel_id": "UC5fI3kxC-ewZ6ZXEYgznM7g",
+      "category": "Business",
+      "published": "2026-12-06T16:15:03Z",
+      "thumb": "https://i.ytimg.com/vi/_k3mY2g0cEs/hqdefault.jpg",
+      "minutes": 23,
+      "why": "Patterns from 100 hours with top earners, and the habits that separate them from everyone else."
     }
   ]
 }
