@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/curious.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:02:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:02:48 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/curious.png?v=20261210</url>
       <title>Curious Feed</title>
@@ -320,31 +320,6 @@ Thumbnail by Simon Buckmaster</description>
       <pubDate>Sat, 21 Nov 2026 18:25:31 GMT</pubDate>
       <itunes:duration>00:19:03</itunes:duration>
       <itunes:author>Wendover Productions</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Veritasium - Nov 18 | Randomness is a lie. Let me explain</title>
-      <description>Veritasium: Is anything random? Sponsored by Hostinger. Go to https://hostinger.com/veritasium and use code VERITASIUM for an additional 10% off.
-
-For more on Bell tests, watch our video - https://www.youtube.com/watch?v=NIk_0AW5hFU
-
-You can also check out Matthew Bolan’s video on the maths behind his Minecraft exploit here -  https://www.youtube.com/watch?v=5Icj5TNmBUI
-
-To see the random numbers produced by the quantum experiment in this video, go to https://ve42.co/CURBy
-
-Last year, we launched Elements of Truth on Kickstarter. We’re now in the final stages of production, and Kickstarter rewards are shipping soon. If you missed the campaign, you can now pre-order the retail edition through our new website here - https://ve42.co/YTDEcl  
-If you backed us on Kickstarter, don’t worry, your game will ship before any pre-orders are fulfilled.
-
-If you want to try a digital version of the game you can play it here on YouTube - https://ve42.co/YouTubePlayables
-
-If you’re looking for a molecular modellin</description>
-      <link>https://www.youtube.com/watch?v=uXuQF_PPg5U</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/veritasium-audio/uXuQF_PPg5U.m4a" length="37642537" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-uXuQF_PPg5U</guid>
-      <pubDate>Wed, 18 Nov 2026 20:29:44 GMT</pubDate>
-      <itunes:duration>00:38:48</itunes:duration>
-      <itunes:author>Veritasium</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>

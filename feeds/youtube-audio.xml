@@ -6,7 +6,7 @@
     <link>https://github.com/breaknbad/donna-podcasts</link>
     <atom:link href="https://breaknbad.github.io/donna-podcasts/feeds/youtube-audio.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:02:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:02:48 GMT</lastBuildDate>
     <image>
       <url>https://breaknbad.github.io/donna-podcasts/covers/youtube-audio.png?v=20261210</url>
       <title>AI Feed</title>
@@ -21,6 +21,105 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Nate Herk - Dec 18 | OpenAI Just Changed How We Use AI Forever</title>
+      <description>Nate Herk: FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=2026-12-18-gpt-live-1-2&amp;sl=yt_2026-12-18-gpt-live-1-2
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=2026-12-18-gpt-live-1-2&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+My FREE resources: https://www.skool.com/ai-automation-society/about?el=2026-12-18-gpt-live-1-2&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+I asked GPT Live 1.2 to count my squats, then threw in a lunge to see if it would catch me. I also tested how well it could teach me a guitar chord, walk me through drawing a horse, and keep up with a Bears game.
+
+Sponsorship Inquiries:
+📧 nate@smoothmedia.co
+
+Connect with me:
+https://www.linkedin.com/in/nateherkelman/
+https:/</description>
+      <link>https://www.youtube.com/watch?v=cBf_vImVP10</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/cBf_vImVP10.m4a" length="15310189" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-cBf_vImVP10</guid>
+      <pubDate>Fri, 18 Dec 2026 19:52:09 GMT</pubDate>
+      <itunes:duration>00:15:47</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Cole Medin - Dec 18 | What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)</title>
+      <description>Cole Medin: Everyone is saying most skills aren&apos;t worth learning now with how fast AI is moving. 
+
+So here are my four big bets for AI in 2027 and the skills I think are actually worth your time for each one: software factories, one orchestrator agent you work through all day, agents that drive your entire computer, and why frontier models are going to keep their lead (I really hope I&apos;m wrong on that one!).
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- Verity, from the team behind Codacy, checks everything your coding agent does before it becomes a pull request (free to get started for one person):
+https://verity.md/cole-medin
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+- The full AI Software Factory bootcamp is available in Dynamous:
+https://dynamous.ai/ai-software-factory-bootcamp
+
+- Archon, the open source project behind my software factory:
+https://github.com/coleam00/Archon
+
+- The Archon Software Factory, my open source software factory you can try right now:
+https://github.com/dynamous-community/archon-software-factory</description>
+      <link>https://www.youtube.com/watch?v=y8nmX6CG4CM</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/y8nmX6CG4CM.m4a" length="13580903" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-y8nmX6CG4CM</guid>
+      <pubDate>Fri, 18 Dec 2026 16:14:34 GMT</pubDate>
+      <itunes:duration>00:14:00</itunes:duration>
+      <itunes:author>Cole Medin</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Liam Ottley - Dec 18 | goodbye.</title>
+      <description>Liam Ottley: Earlier this year I walked away from the companies I spent 3 years building. This is the whole story.
+
+Join my new, personal newsletter: https://liamottley.com/list
+Follow me on Instagram: https://instagram.com/liamottley</description>
+      <link>https://www.youtube.com/watch?v=teKrzyyaEgU</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/liam-ottley-audio/teKrzyyaEgU.m4a" length="6675320" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-teKrzyyaEgU</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:10 GMT</pubDate>
+      <itunes:duration>00:06:53</itunes:duration>
+      <itunes:author>Liam Ottley</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Nate Herk - Dec 18 | n8n Founder Explains: Why n8n &quot;Died&quot;</title>
+      <description>Nate Herk: FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=jan-n8n-podcast&amp;sl=yt_jan-n8n-podcast
+How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=jan-n8n-podcast&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
+My FREE resources: https://www.skool.com/ai-automation-society/about?el=jan-n8n-podcast&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
+
+My Tools💻
+FREE MONTH voice to text: https://get.glaido.com/nate
+Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
+
+I asked n8n founder and CEO Jan Oberhauser if Claude Code and Codex are killing n8n. We talked about when it still makes sense to build in n8n, especially if your client wants to see where a workflow broke and fix it themselves.
+
+Sponsorship Inquiries:
+📧 nate@smoothmedia.co
+
+Connect with me:
+https://www.linkedin.com/in/nateherkelman/
+https://x.com/nateherk</description>
+      <link>https://www.youtube.com/watch?v=DjeNKby4peY</link>
+      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/DjeNKby4peY.m4a" length="25996745" type="audio/mp4"/>
+      <guid isPermaLink="false">yt-DjeNKby4peY</guid>
+      <pubDate>Fri, 18 Dec 2026 15:07:12 GMT</pubDate>
+      <itunes:duration>00:26:47</itunes:duration>
+      <itunes:author>Nate Herk</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>David Ondrej - Dec 17 | Director just destroyed all other AI agents… it’s insane</title>
       <description>David Ondrej: Download Cloudroom for free: https://cloudroom.dev/try/director-yt
@@ -1497,62 +1596,6 @@ TIME</description>
       <guid isPermaLink="false">yt-DMdqpLr2DlQ</guid>
       <pubDate>Thu, 19 Nov 2026 13:39:42 GMT</pubDate>
       <itunes:duration>00:10:36</itunes:duration>
-      <itunes:author>Nate Herk</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Cole Medin - Nov 19 | This Skill Turns Claude Code Into an Expert Video Editor (I&apos;m Giving It Away)</title>
-      <description>Cole Medin: My AI second brain edited this entire video with a single skill, and I&apos;m giving it to you free and open source! Here&apos;s how it turns a folder of raw footage into a polished video with Claude Code or any coding agent, how to customize it for your own content, and real examples of the small mistakes it catches and fixes.
-
-The link to the skill is below!
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-OpenRouter, one API key for every model in my editing pipeline:
-https://openrouter.plug.dev/colemedin-youtube-drop-in
-
-This video is sponsored by OpenRouter. Thank you to OpenRouter for partnering on this one!
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-- Join me for the live AI Software Factory bootcamp in Dynamous on Dec 2:
-https://dynamous.ai/ai-software-factory-bootcamp
-
-- The edit-video skill (free and open source):
-https://github.com/coleam00/skills/tree/main/.claude/skills/edit-video
-
-- All the skills I share on my channel:
-https://github.com/coleam00/skills
-
-~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-0:00 Claude Code Edited This Ent</description>
-      <link>https://www.youtube.com/watch?v=a90pZ1DSyls</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/cole-medin-audio/a90pZ1DSyls.m4a" length="18759358" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-a90pZ1DSyls</guid>
-      <pubDate>Thu, 19 Nov 2026 01:00:01 GMT</pubDate>
-      <itunes:duration>00:19:20</itunes:duration>
-      <itunes:author>Cole Medin</itunes:author>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-    <item>
-      <title>Nate Herk - Nov 18 | Claude and GPT Get Nerfed After Launch (They Admitted It)</title>
-      <description>Nate Herk: FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=ai-models-nerfed&amp;sl=yt_ai-models-nerfed
-How I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=ai-models-nerfed&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group
-My FREE resources: https://www.skool.com/ai-automation-society/about?el=ai-models-nerfed&amp;hcategory=youtube-videos&amp;utm_campaign=free-group
-
-My Tools💻
-FREE MONTH voice to text: https://get.glaido.com/nate
-Code NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting
-
-Anthropic and OpenAI have both admitted in writing that their models got worse after launch, so I dug through the postmortems, the daily trackers, and the launch benchmarks to find out what&apos;s actually changing. I couldn&apos;t find proof that the model itself gets swapped, but there are four dials around it that they do turn down: effort, the ins</description>
-      <link>https://www.youtube.com/watch?v=BqFimJpU1g8</link>
-      <enclosure url="https://github.com/breaknbad/donna-podcasts/releases/download/nate-herk-audio/BqFimJpU1g8.m4a" length="9792641" type="audio/mp4"/>
-      <guid isPermaLink="false">yt-BqFimJpU1g8</guid>
-      <pubDate>Wed, 18 Nov 2026 21:11:08 GMT</pubDate>
-      <itunes:duration>00:10:05</itunes:duration>
       <itunes:author>Nate Herk</itunes:author>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
