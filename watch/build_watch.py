@@ -348,6 +348,37 @@ def feedback_weights(fb, seen, src_by_ch, dur_cache):
     return ch_w, cat_w, down_by_ch
 
 
+LESSONS = os.path.join(HERE, "lessons.json")
+LESSONS_SHOWN = 2
+
+
+def next_lessons(down, watched, skip_ids):
+    """Ordered teaching tracks (lessons.json): the next LESSONS_SHOWN videos he hasn't
+    watched or thumbed down, whatever their age, with the lesson's own line as the why."""
+    cfg = load_json(LESSONS, None)
+    if not cfg:
+        return []
+    all_l = cfg.get("lessons", [])
+    out = []
+    for n, l in enumerate(all_l, 1):
+        if l["id"] in down or l["id"] in watched or l["id"] in skip_ids:
+            continue
+        out.append({
+            "id": l["id"],
+            "title": l["title"],
+            "channel": l.get("channel") or "",
+            "channel_id": l.get("channel_id") or "",
+            "category": "Chess",
+            "published": l.get("published") or datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+            "thumb": "https://i.ytimg.com/vi/%s/hqdefault.jpg" % l["id"],
+            "minutes": l.get("minutes"),
+            "why": "%s, lesson %d of %d: %s" % (cfg.get("track", "Lesson"), n, len(all_l), l["note"]),
+        })
+        if len(out) >= LESSONS_SHOWN:
+            break
+    return out
+
+
 def main():
     cfg = load_json(SOURCES, None)
     if not cfg:
@@ -465,11 +496,14 @@ def main():
     for it in saved:
         descs[it["id"]] = it.get("description", "")
     saved_ids = {it["id"] for it in saved}
-    items = [watch_store.public(it) for it in saved] + [it for it in items if it["id"] not in saved_ids]
+    lessons = next_lessons(down, watched, saved_ids)
+    lesson_ids = {it["id"] for it in lessons}
+    items = ([watch_store.public(it) for it in saved] + lessons
+             + [it for it in items if it["id"] not in saved_ids and it["id"] not in lesson_ids])
 
-    whys = write_whys(items, descs)
+    whys = write_whys([it for it in items if it["id"] not in lesson_ids], descs)
     for it in items:
-        if whys.get(it["id"]):
+        if whys.get(it["id"]) and it["id"] not in lesson_ids:
             it["why"] = whys[it["id"]]
     # So GET /api/watch/saved shows the written line too.
     watch_store.update_saved({i: {"why": whys[i]} for i in saved_ids if whys.get(i)})

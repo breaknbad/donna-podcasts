@@ -1,0 +1,96 @@
+{
+ "note": "Chess openings track for the Watch app (2026-12-18, Matthew: 'I don't actually know what I'm doing in chess'). Plays d4/e4 then knights, c3/e3/f3, so the track teaches the London System for White plus Caro-Kann and Queen's Gambit setups for Black. In order; the next 2 he hasn't watched or thumbed down show near the top of the feed.",
+ "track": "Chess openings",
+ "lessons": [
+  {
+   "id": "8IlJ3v8I4Z8",
+   "title": "Basic Chess Openings Explained",
+   "channel": "GothamChess",
+   "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+   "minutes": 9,
+   "published": "2020-06-04T19:33:28Z",
+   "note": "Why the first moves matter: center, knights, castle. The rules your d4/e4 start already half follows."
+  },
+  {
+   "id": "49H728S_VjM",
+   "title": "Learn the London System | 10-Minute Chess Openings",
+   "channel": "GothamChess",
+   "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+   "minutes": 10,
+   "published": "2020-06-11T20:52:15Z",
+   "note": "The London System: d4, Bf4, e3, c3, Nf3. Your c3 and e3 habit, turned into a real setup."
+  },
+  {
+   "id": "ECMMct_jnEM",
+   "title": "How to WIN with the London System!",
+   "channel": "GothamChess",
+   "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+   "minutes": 30,
+   "published": "2021-09-22T17:15:00Z",
+   "note": "How to actually win from the London: the standard attack once your pieces are out."
+  },
+  {
+   "id": "baJ848UCB-0",
+   "title": "Magnus Teaches the London System (to every Elo)",
+   "channel": "Team Liquid Chess",
+   "channel_id": "UCmedXv9SrZl95G8WH1mqTfQ",
+   "minutes": 22,
+   "published": "2026-04-10T14:00:00Z",
+   "note": "Magnus shows the London at every rating, so you see the same moves played well."
+  },
+  {
+   "id": "VuuLMjYobvM",
+   "title": "Top 5 Chess Opening TRAPS in the London System!",
+   "channel": "Remote Chess Academy",
+   "channel_id": "UCsKZ2yOsgfNxln8xH5WkGvg",
+   "minutes": 19,
+   "published": "2022-07-11T14:01:04Z",
+   "note": "Five traps in the London that win games fast at club level."
+  },
+  {
+   "id": "TgQb2qVz_18",
+   "title": "London System Attacking Blueprint | Best Middlegame Plans to Win Fast",
+   "channel": "Remote Chess Academy",
+   "channel_id": "UCsKZ2yOsgfNxln8xH5WkGvg",
+   "minutes": 20,
+   "published": "2023-12-20T17:42:40Z",
+   "note": "What to do after the opening in the London: the attacking plans, step by step."
+  },
+  {
+   "id": "rmbU97iftC8",
+   "title": "Learn the Caro-Kann Defense | 10-Minute Chess Openings",
+   "channel": "GothamChess",
+   "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+   "minutes": 9,
+   "published": "2020-06-08T18:22:40Z",
+   "note": "As Black against e4: the Caro-Kann, a solid setup with the same calm feel as the London."
+  },
+  {
+   "id": "ETG8cCyvnAg",
+   "title": "Queen’s Gambit Strategy for Black | Plans, Traps, and Setup Explained",
+   "channel": "Remote Chess Academy",
+   "channel_id": "UCsKZ2yOsgfNxln8xH5WkGvg",
+   "minutes": 17,
+   "published": "2022-09-20T15:16:02Z",
+   "note": "As Black against d4: the Queen's Gambit setup, plans and traps."
+  },
+  {
+   "id": "SXrKRA_KZ5k",
+   "title": "7 MOST COMMON Chess Mistakes",
+   "channel": "GothamChess",
+   "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+   "minutes": 37,
+   "published": "2021-09-14T17:00:27Z",
+   "note": "The 7 most common mistakes, like pawn moves that open your king (f3 is one)."
+  },
+  {
+   "id": "amrehhj6WDg",
+   "title": "30 SIMPLE Chess Concepts To Crush Everyone",
+   "channel": "GothamChess",
+   "channel_id": "UCQHX6ViZmPsWiYSFAyS0a3Q",
+   "minutes": 18,
+   "published": "2021-02-26T03:45:00Z",
+   "note": "30 simple ideas that win games once the opening is done."
+  }
+ ]
+}
